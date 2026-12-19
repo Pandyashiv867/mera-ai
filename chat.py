@@ -112,7 +112,7 @@ def learn_from_chat(steps=300):
 
 
 print("=" * 58)
-print("  MeraAI ready hai - ye tumhara apna model hai. (version 5)")
+print("  MeraAI ready hai - ye tumhara apna model hai. (version 6)")
 print("  Baat karo, wo tumse seekhta bhi hai.")
 print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
 print("=" * 58)
@@ -162,7 +162,8 @@ while True:
                     if ln.startswith("Jawab:"):
                         headlines.append(ln.replace("Jawab:", "").strip())
             print("\nMeraAI: Aaj ki kuch khabrein ye hain:")
-            for h in headlines[-10:]:
+            step = max(1, len(headlines) // 10)
+            for h in headlines[::step][:10]:
                 print(" -", h)
         else:
             print("\nMeraAI: Abhi koi khabar nahi aayi hai. Menu me 7 dabakar khabrein lao.")
