@@ -112,7 +112,7 @@ def learn_from_chat(steps=300):
 
 
 print("=" * 58)
-print("  MeraAI ready hai - ye tumhara apna model hai. (version 2)")
+print("  MeraAI ready hai - ye tumhara apna model hai. (version 3)")
 print("  Baat karo, wo tumse seekhta bhi hai.")
 print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
 print("=" * 58)
@@ -141,6 +141,17 @@ while True:
             f.write(fact + "\n")
         print(f"\nMeraAI: Yaad kar liya: {fact}")
         print("Ab menu me 'Abhi train karo' dabao, main ise pakka seekh lunga.")
+        continue
+    if prompt.lower() in ("yaadein", "yaadein dikhao", "facts"):
+        print("\nMeraAI: Main is folder se chal raha hu:", os.getcwd())
+        if os.path.exists("facts.txt"):
+            with open("facts.txt", "r", encoding="utf-8") as f:
+                lines = [ln.strip() for ln in f if ln.strip()]
+            print(f"Meri pakki yaadein ({len(lines)}):")
+            for ln in lines:
+                print(" -", ln)
+        else:
+            print("Meri yaad wali file (facts.txt) is folder me hai hi nahi!")
         continue
     if prompt.lower() in ("sikhao", "learn", "seekho"):
         learn_from_chat()
