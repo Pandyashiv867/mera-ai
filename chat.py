@@ -112,7 +112,7 @@ def learn_from_chat(steps=300):
 
 
 print("=" * 58)
-print("  MeraAI ready hai - ye tumhara apna model hai. (version 4)")
+print("  MeraAI ready hai - ye tumhara apna model hai. (version 5)")
 print("  Baat karo, wo tumse seekhta bhi hai.")
 print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
 print("=" * 58)
@@ -152,6 +152,20 @@ while True:
                 print(" -", ln)
         else:
             print("Meri yaad wali file (facts.txt) is folder me hai hi nahi!")
+        continue
+    if prompt.lower() in ("khabrein", "khabar", "aaj ki khabar", "aaj ki khabrein", "news"):
+        if os.path.exists("internet_data.txt"):
+            with open("internet_data.txt", "r", encoding="utf-8") as f:
+                headlines = []
+                for ln in f:
+                    ln = ln.strip()
+                    if ln.startswith("Jawab:"):
+                        headlines.append(ln.replace("Jawab:", "").strip())
+            print("\nMeraAI: Aaj ki kuch khabrein ye hain:")
+            for h in headlines[-10:]:
+                print(" -", h)
+        else:
+            print("\nMeraAI: Abhi koi khabar nahi aayi hai. Menu me 7 dabakar khabrein lao.")
         continue
     if prompt.lower() in ("sikhao", "learn", "seekho"):
         learn_from_chat()

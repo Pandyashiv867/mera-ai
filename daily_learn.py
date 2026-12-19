@@ -73,6 +73,12 @@ def main():
         with open(SEEN_FILE, "w", encoding="utf-8") as f:
             f.write("\n".join(seen))
         print(f"Aaj {len(new_lines) // 2} nayi khabrein mili aur data me jud gayi.")
+        print("Kuch khabrein ye hain:")
+        shown = 0
+        for ln in new_lines:
+            if ln.startswith("Jawab:") and shown < 10:
+                print(" -", ln.replace("Jawab:", "").strip())
+                shown += 1
         print("Ab menu me 6 dabao, model sab data ek saath seekh lega.")
     else:
         print("Aaj koi nayi khabar nahi mili. Kal phir try karna.")
