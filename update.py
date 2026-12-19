@@ -20,7 +20,7 @@ import zipfile
 from datetime import datetime
 
 # Yahan apni online zip ka link daalo (GitHub repo ki zip sabse achhi rahegi)
-UPDATE_URL = ""
+UPDATE_URL = "https://github.com/Pandyashiv867/mera-ai/archive/refs/heads/master.zip"
 
 CODE_FILES = ["chat.py", "auto_learn.py", "START.bat", "model.py", "train.py", "update.py"]
 # Ye files kabhi nahi badli jayengi - inme tumhara model aur yaadein hain
