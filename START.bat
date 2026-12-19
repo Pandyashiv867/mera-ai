@@ -15,7 +15,7 @@ echo       (har 5 minute me khud seekhega)
 echo    4. Training log dekho
 echo       (kab kya train hua)
 echo    5. Update check karo (auto download)
-echo    6. Badi data file se train karo (big_data.txt)
+echo    6. Sab data ek saath seekho (ek hi model)
 echo    7. Band karo
 echo.
 set /p choice="Number likho aur Enter dabao: "
@@ -63,9 +63,9 @@ goto menu
 
 :bigtrain
 echo.
-echo Badi file se training shuru ho rahi hai. Isme samay lagega.
-echo Purane model ka backup pehle bana lo to achha rahega.
-python train.py --data big_data.txt --iters 3000
+echo Sab data ek saath, ek hi model me seekh raha hai.
+echo Naya model nahi banega, wahi purana model aur seekhega.
+python auto_learn.py --all
 echo.
 pause
 goto menu

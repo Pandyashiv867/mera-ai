@@ -64,7 +64,7 @@ def save_seen_size(size, revision_time=None):
         f.write(f"{size}|{revision_time if revision_time is not None else old_revision}")
 
 
-def learn(revision=False):
+def learn(revision=False, all_data=False):
     checkpoint = torch.load(MODEL_FILE, map_location="cpu", weights_only=False)
     chars = checkpoint["chars"]
     stoi = {ch: i for i, ch in enumerate(chars)}
@@ -87,7 +87,10 @@ def learn(revision=False):
     # Roz ka seekhna: sirf nayi baatcheet + purane data ka chhota sa
     # revision sample (replay). Poora data har baar nahi - time bachega.
     # Har 3 din wala revision: poora purana data ek baar dohrata hai.
-    if revision or len(base_text) <= REPLAY_CHARS:
+    if all_data and os.path.exists("big_data.txt"):
+        with open("big_data.txt", "r", encoding="utf-8") as f:
+            base_text = base_text + "\n" + f.read()
+    if revision or all_data or len(base_text) <= REPLAY_CHARS:
         base_part = base_text
     else:
         start_at = random.randint(0, len(base_text) - REPLAY_CHARS)
@@ -99,14 +102,15 @@ def learn(revision=False):
         return False
 
     shutil.copy(MODEL_FILE, BACKUP_FILE)
-    log(f"{'Revision' if revision else 'Training'} shuru: {LEARN_STEPS} steps, baatcheet {len(chat_text):,} characters, "
+    steps = 500 if all_data else LEARN_STEPS
+    log(f"{'Revision' if revision else 'Training'} shuru: {steps} steps, baatcheet {len(chat_text):,} characters, "
         f"kul data {len(text):,} characters")
     started = time.time()
     first_loss = None
     last_loss = None
     model.train()
     optimizer = torch.optim.AdamW(model.parameters(), lr=5e-4)
-    for step in range(LEARN_STEPS + 1):
+    for step in range(steps + 1):
         ix = torch.randint(len(data) - config.block_size, (16,))
         x = torch.stack([data[i : i + config.block_size] for i in ix])
         y = torch.stack([data[i + 1 : i + config.block_size + 1] for i in ix])
@@ -115,7 +119,7 @@ def learn(revision=False):
             first_loss = loss.item()
         last_loss = loss.item()
         if step % 50 == 0:
-            log(f"  seekhne ka step {step}/{LEARN_STEPS}   loss {loss.item():.3f}")
+            log(f"  seekhne ka step {step}/{steps}   loss {loss.item():.3f}")
         optimizer.zero_grad(set_to_none=True)
         loss.backward()
         optimizer.step()
@@ -134,8 +138,16 @@ def main():
         log("Model file nahi mili. Pehle training chalao: python train.py --iters 300")
         return
 
-    # "Train right now" mode: ek baar seekho aur band ho jao
+    # "Sab data ek saath" mode: ek hi model, saara data ek jagah se seekho.
+    # Naya model nahi banta, wahi purana model aur seekh jata hai.
     import sys
+    if "--all" in sys.argv:
+        log("Sab data ek saath seekhna shuru kar raha hu, ek hi model me...")
+        if learn(all_data=True):
+            log("Ho gaya. Wahi ek model ab sab data seekh chuka hai.")
+        return
+
+    # "Train right now" mode: ek baar seekho aur band ho jao
     if "--once" in sys.argv:
         if os.path.exists(LOG_FILE) and os.path.getsize(LOG_FILE) > 0:
             log("Abhi ke abhi seekhna shuru kar raha hu...")
