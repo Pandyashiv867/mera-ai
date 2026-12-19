@@ -1,0 +1,219 @@
+"""
+MeraAI - chat.py (seekhne wala version)
+Model se baat karo, aur wo tumhari baatcheet se seekhta bhi hai.
+
+Kaise kaam karta hai:
+1. Tumhari har baatcheet chat_log.txt me save hoti hai.
+2. Jab tum 'exit' likh kar band karte ho, model usi baatcheet par
+   khud chhoti si training karke seekh leta hai.
+3. Beech me seekhna hai to 'sikhao' likh do.
+
+Note: model insaan ki tarah samajh kar yaad nahi rakhta.
+Wo tumhari bhasha, style aur baar baar boli gayi baaton ka pattern seekhta hai.
+Jitna zyada baat karoge, utna wo tumhari tarah bolne lagega.
+"""
+
+import os
+import shutil
+
+import torch
+
+from model import Config, MeraAI
+
+MODEL_FILE = "mera_ai.pt"
+BACKUP_FILE = "mera_ai_backup.pt"
+LOG_FILE = "chat_log.txt"
+DATA_FILE = "data.txt"
+
+if not os.path.exists(MODEL_FILE):
+    print("Model file nahi mili. Pehle training chalao:")
+    print("    python train.py --iters 300")
+    raise SystemExit
+
+checkpoint = torch.load(MODEL_FILE, map_location="cpu", weights_only=False)
+chars = checkpoint["chars"]
+stoi = {ch: i for i, ch in enumerate(chars)}
+itos = {i: ch for ch, i in stoi.items()}
+encode = lambda s: [stoi[ch] for ch in s if ch in stoi]
+
+config = Config(**checkpoint["config"])
+model = MeraAI(config)
+model.load_state_dict(checkpoint["model_state"])
+model.eval()
+
+torch.set_num_threads(os.cpu_count() or 4)
+
+new_lines = []  # is session ki nayi baatcheet
+
+
+def save_model():
+    torch.save(
+        {"model_state": model.state_dict(), "config": config.__dict__, "chars": chars},
+        MODEL_FILE,
+    )
+
+
+def learn_from_chat(steps=300):
+    """Baatcheet se seekho: purana data + nayi baatcheet (zyada weight ke saath)."""
+    if not os.path.exists(LOG_FILE):
+        print("Seekhne ke liye abhi koi baatcheet save nahi hai.")
+        return
+
+    with open(LOG_FILE, "r", encoding="utf-8") as f:
+        chat_text = f.read()
+    base_text = ""
+    if os.path.exists(DATA_FILE):
+        with open(DATA_FILE, "r", encoding="utf-8") as f:
+            base_text = f.read()
+
+    facts_text = ""
+    if os.path.exists("facts.txt"):
+        with open("facts.txt", "r", encoding="utf-8") as f:
+            facts_text = f.read()
+    # Baatcheet 5 baar, pakki yaadein 20 baar - taaki wo bhoole nahi
+    text = base_text + "\n" + (chat_text + "\n") * 5 + (facts_text + "\n") * 20
+    data = torch.tensor(encode(text), dtype=torch.long)
+    if len(data) <= config.block_size + 1:
+        print("Data bahut chhota hai, abhi seekhna mushkil hai.")
+        return
+
+    # Pehle purane model ka backup, taaki kuch gadbad ho to wapas ja sako
+    shutil.copy(MODEL_FILE, BACKUP_FILE)
+
+    print(f"\nModel tumhari baatcheet se seekh raha hai ({steps} steps)...")
+    print("Beech me rokna ho to Ctrl+C dabao, purana model safe rahega.\n")
+
+    model.train()
+    optimizer = torch.optim.AdamW(model.parameters(), lr=5e-4)
+    batch_size = 16
+    try:
+        for step in range(steps + 1):
+            ix = torch.randint(len(data) - config.block_size, (batch_size,))
+            x = torch.stack([data[i : i + config.block_size] for i in ix])
+            y = torch.stack([data[i + 1 : i + config.block_size + 1] for i in ix])
+            _, loss = model(x, y)
+            if step % 50 == 0:
+                print(f"  seekhne ka step {step}/{steps}   loss {loss.item():.3f}")
+            optimizer.zero_grad(set_to_none=True)
+            loss.backward()
+            optimizer.step()
+    except KeyboardInterrupt:
+        print("\nSeekhna roka gaya. Purana model waisa ka waisa hai.")
+        model.load_state_dict(
+            torch.load(BACKUP_FILE, map_location="cpu", weights_only=False)["model_state"]
+        )
+        model.eval()
+        return
+
+    model.eval()
+    save_model()
+    print("\nSeekh liya! Model update ho gaya hai.")
+    print("Agli baar baat karoge to wo tumhari style ke aur kareeb hoga.")
+
+
+print("=" * 58)
+print("  MeraAI ready hai - ye tumhara apna model hai.")
+print("  Baat karo, wo tumse seekhta bhi hai.")
+print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
+print("=" * 58)
+
+while True:
+    try:
+        prompt = input("\nTum: ").strip()
+    except (EOFError, KeyboardInterrupt):
+        prompt = "exit"
+
+    if prompt.lower() in ("exit", "quit", "band"):
+        # Training yahan nahi hogi - background wala program khud seekh lega,
+        # taaki tumhari chat kabhi ruke nahi.
+        if new_lines:
+            print("\nBaatcheet save ho gayi hai. Background me model khud seekh lega.")
+        print("Alvida! Agli baar aur baat karenge.")
+        break
+    if prompt.lower().startswith(("yaad karo", "yaad rakho", "remember")):
+        # Pakki yaad: ye baat facts.txt me save hogi aur training me
+        # baaki data se zyada weight milega, taaki model bhoole nahi.
+        fact = prompt.split(":", 1)[-1].strip() if ":" in prompt else prompt.split(" ", 2)[-1].strip()
+        if not fact:
+            print("\nMeraAI: Kya yaad karna hai, wo bhi batao. Jaise: yaad karo: Mera naam Shiv hai")
+            continue
+        with open("facts.txt", "a", encoding="utf-8") as f:
+            f.write(fact + "\n")
+        print(f"\nMeraAI: Yaad kar liya: {fact}")
+        print("Ab menu me 'Abhi train karo' dabao, main ise pakka seekh lunga.")
+        continue
+    if prompt.lower() in ("sikhao", "learn", "seekho"):
+        learn_from_chat()
+        continue
+    if prompt.lower().startswith(("bhool jao", "bhul jao", "forget")):
+        # Sirf tab bhoolega jab tum khud kahoge.
+        topic = prompt.split(" ", 2)[-1].strip(" :").lower() if len(prompt.split()) > 2 else ""
+        if not topic or not os.path.exists(LOG_FILE):
+            print("\nMeraAI: Kya bhoolna hai, topic bhi batao. Jaise: bhool jao cricket")
+            continue
+        with open(LOG_FILE, "r", encoding="utf-8") as f:
+            blocks = f.read().strip().split("\nSawal: ")
+        kept, removed = [], 0
+        for block in blocks:
+            block = block.removeprefix("Sawal: ").strip()
+            if not block:
+                continue
+            if topic in block.lower():
+                removed += 1
+            else:
+                kept.append("Sawal: " + block)
+        shutil.copy(LOG_FILE, "chat_log_backup.txt")
+        with open(LOG_FILE, "w", encoding="utf-8") as f:
+            f.write("\n".join(kept) + ("\n" if kept else ""))
+        print(f"\nMeraAI: Theek hai, '{topic}' wali {removed} baatein meri yaad se hata di hain.")
+        print("Background training ke baad model us topic ko bolna bhi kam kar dega.")
+        continue
+    if not prompt:
+        continue
+
+    # Pakki yaad se seedha jawab: agar sawal facts.txt ki kisi yaad se
+    # milta hai, to wahi jawab do. Bade AI bhi memory aise hi use karte hain -
+    # har baat model ke andar ghusana zaroori nahi, yaad file se bhi jawab milta hai.
+    if os.path.exists("facts.txt"):
+        with open("facts.txt", "r", encoding="utf-8") as f:
+            fact_lines = [ln.strip() for ln in f if ln.strip()]
+        prompt_words = {w.strip("?.,!").lower() for w in prompt.split() if len(w) > 2}
+        best, best_score = None, 0
+        for line in fact_lines:
+            if "Jawab:" in line:
+                sawal, jawab = line.split("Jawab:", 1)
+                sawal_words = {w.strip("?.,!:").lower() for w in sawal.split() if len(w) > 2}
+                score = len(prompt_words & sawal_words)
+                if score > best_score:
+                    best, best_score = jawab.strip(), score
+            elif "naam" in prompt.lower() and "naam" in line.lower():
+                best, best_score = line, 99
+        if best and best_score >= 2:
+            print(f"\nMeraAI: {best}")
+            with open(LOG_FILE, "a", encoding="utf-8") as f:
+                f.write(f"Sawal: {prompt}\nJawab: {best}\n")
+            new_lines.append(f"Sawal: {prompt}\nJawab: {best}\n")
+            continue
+
+    # Sawal-jawab format me prompt banao, taaki model jawab dena seekhe
+    full_prompt = f"Sawal: {prompt}\nJawab:"
+    ids = encode(full_prompt)
+    if not ids:
+        print("MeraAI: (ye characters maine training me dekhe hi nahi)")
+        continue
+
+    idx = torch.tensor([ids], dtype=torch.long)
+    out = model.generate(idx, max_new_tokens=160, temperature=0.7, top_k=30)
+    reply_full = "".join(itos[i] for i in out[0].tolist())
+    reply = reply_full[len(full_prompt):].strip()
+    # Jawab ko pehle Sawal par rok do, taaki baatcheet saaf rahe
+    reply = reply.split("\nSawal:")[0].strip()
+    if not reply:
+        reply = "..."
+    print(f"\nMeraAI: {reply}")
+
+    # Baatcheet save karo, taaki model isse seekh sake
+    line = f"Sawal: {prompt}\nJawab: {reply}\n"
+    new_lines.append(line)
+    with open(LOG_FILE, "a", encoding="utf-8") as f:
+        f.write(line)

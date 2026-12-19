@@ -1,0 +1,12 @@
+# Ye files kabhi GitHub par upload nahi hongi
+# Inme tumhara model, data aur yaadein hain - ye sirf tumhare PC par rahengi
+mera_ai.pt
+mera_ai_backup.pt
+data.txt
+chat_log.txt
+chat_log_backup.txt
+facts.txt
+auto_learn.log
+auto_learn_state.txt
+__pycache__/
+code_backup_*/
