@@ -15,7 +15,8 @@ echo       (har 5 minute me khud seekhega)
 echo    4. Training log dekho
 echo       (kab kya train hua)
 echo    5. Update check karo (auto download)
-echo    6. Band karo
+echo    6. Badi data file se train karo (big_data.txt)
+echo    7. Band karo
 echo.
 set /p choice="Number likho aur Enter dabao: "
 
@@ -24,7 +25,8 @@ if "%choice%"=="2" goto now
 if "%choice%"=="3" goto auto
 if "%choice%"=="4" goto log
 if "%choice%"=="5" goto update
-if "%choice%"=="6" exit
+if "%choice%"=="6" goto bigtrain
+if "%choice%"=="7" exit
 goto menu
 
 :chat
@@ -55,6 +57,15 @@ goto menu
 :update
 echo.
 python update.py
+echo.
+pause
+goto menu
+
+:bigtrain
+echo.
+echo Badi file se training shuru ho rahi hai. Isme samay lagega.
+echo Purane model ka backup pehle bana lo to achha rahega.
+python train.py --data big_data.txt --iters 3000
 echo.
 pause
 goto menu
