@@ -16,7 +16,8 @@ echo    4. Training log dekho
 echo       (kab kya train hua)
 echo    5. Update check karo (auto download)
 echo    6. Sab data ek saath seekho (ek hi model)
-echo    7. Band karo
+echo    7. Internet se nayi baatein lao (roz ki khabar)
+echo    8. Band karo
 echo.
 set /p choice="Number likho aur Enter dabao: "
 
@@ -26,7 +27,8 @@ if "%choice%"=="3" goto auto
 if "%choice%"=="4" goto log
 if "%choice%"=="5" goto update
 if "%choice%"=="6" goto bigtrain
-if "%choice%"=="7" exit
+if "%choice%"=="7" goto daily
+if "%choice%"=="8" exit
 goto menu
 
 :chat
@@ -66,6 +68,13 @@ echo.
 echo Sab data ek saath, ek hi model me seekh raha hai.
 echo Naya model nahi banega, wahi purana model aur seekhega.
 python auto_learn.py --all
+echo.
+pause
+goto menu
+
+:daily
+echo.
+python daily_learn.py
 echo.
 pause
 goto menu

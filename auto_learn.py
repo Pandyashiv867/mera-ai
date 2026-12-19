@@ -87,9 +87,11 @@ def learn(revision=False, all_data=False):
     # Roz ka seekhna: sirf nayi baatcheet + purane data ka chhota sa
     # revision sample (replay). Poora data har baar nahi - time bachega.
     # Har 3 din wala revision: poora purana data ek baar dohrata hai.
-    if all_data and os.path.exists("big_data.txt"):
-        with open("big_data.txt", "r", encoding="utf-8") as f:
-            base_text = base_text + "\n" + f.read()
+    if all_data:
+        for extra in ("big_data.txt", "internet_data.txt"):
+            if os.path.exists(extra):
+                with open(extra, "r", encoding="utf-8") as f:
+                    base_text = base_text + "\n" + f.read()
     if revision or all_data or len(base_text) <= REPLAY_CHARS:
         base_part = base_text
     else:
