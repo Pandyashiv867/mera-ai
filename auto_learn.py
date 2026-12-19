@@ -102,7 +102,7 @@ def learn(revision=False, all_data=False):
         return False
 
     shutil.copy(MODEL_FILE, BACKUP_FILE)
-    steps = 2000 if all_data else LEARN_STEPS
+    steps = 40000 if all_data else LEARN_STEPS
     log(f"{'Revision' if revision else 'Training'} shuru: {steps} steps, baatcheet {len(chat_text):,} characters, "
         f"kul data {len(text):,} characters")
     started = time.time()
@@ -110,6 +110,7 @@ def learn(revision=False, all_data=False):
     last_loss = None
     model.train()
     optimizer = torch.optim.AdamW(model.parameters(), lr=5e-4)
+    scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=steps, eta_min=1e-4)
     for step in range(steps + 1):
         ix = torch.randint(len(data) - config.block_size, (16,))
         x = torch.stack([data[i : i + config.block_size] for i in ix])
@@ -123,6 +124,12 @@ def learn(revision=False, all_data=False):
         optimizer.zero_grad(set_to_none=True)
         loss.backward()
         optimizer.step()
+        scheduler.step()
+        if all_data and step > 0 and step % 500 == 0:
+            # Raat bhar wali training: har 500 steps par model save karo,
+            # taaki beech me band ho jaye to bhi seekha hua bacha rahe.
+            torch.save({"model_state": model.state_dict(), "config": config.__dict__, "chars": chars}, MODEL_FILE)
+            log(f"  checkpoint save ho gaya (step {step})")
 
     torch.save(
         {"model_state": model.state_dict(), "config": config.__dict__, "chars": chars},
