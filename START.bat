@@ -60,8 +60,10 @@ goto menu
 echo.
 python update.py
 echo.
+echo Naya menu khul raha hai, purani window band ho jayegi.
 pause
-goto menu
+start "" "%~f0"
+exit
 
 :bigtrain
 echo.
