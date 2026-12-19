@@ -112,7 +112,7 @@ def learn_from_chat(steps=300):
 
 
 print("=" * 58)
-print("  MeraAI ready hai - ye tumhara apna model hai.")
+print("  MeraAI ready hai - ye tumhara apna model hai. (version 2)")
 print("  Baat karo, wo tumse seekhta bhi hai.")
 print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
 print("=" * 58)
@@ -188,7 +188,7 @@ while True:
                     best, best_score = jawab.strip(), score
             elif "naam" in prompt.lower() and "naam" in line.lower():
                 best, best_score = line, 99
-        if best and best_score >= 2:
+        if best and best_score >= 1:
             print(f"\nMeraAI: {best}")
             with open(LOG_FILE, "a", encoding="utf-8") as f:
                 f.write(f"Sawal: {prompt}\nJawab: {best}\n")
