@@ -102,7 +102,7 @@ def learn(revision=False, all_data=False):
         return False
 
     shutil.copy(MODEL_FILE, BACKUP_FILE)
-    steps = 500 if all_data else LEARN_STEPS
+    steps = 2000 if all_data else LEARN_STEPS
     log(f"{'Revision' if revision else 'Training'} shuru: {steps} steps, baatcheet {len(chat_text):,} characters, "
         f"kul data {len(text):,} characters")
     started = time.time()
