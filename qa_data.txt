@@ -688,3 +688,539 @@ Sawal: Slow ka matlab kya hai?
 Jawab: Slow ka matlab dheere hai.
 Sawal: Love ka matlab kya hai?
 Jawab: Love ka matlab pyaar hai.
+Sawal: Apple ka matlab kya hai?
+Jawab: Apple ka matlab seb hai.
+Sawal: Banana ka matlab kya hai?
+Jawab: Banana ka matlab kela hai.
+Sawal: Cat ka matlab kya hai?
+Jawab: Cat ka matlab billi hai.
+Sawal: Dog ka matlab kya hai?
+Jawab: Dog ka matlab kutta hai.
+Sawal: House ka matlab kya hai?
+Jawab: House ka matlab ghar hai.
+Sawal: Sun ka matlab kya hai?
+Jawab: Sun ka matlab suraj hai.
+Sawal: Moon ka matlab kya hai?
+Jawab: Moon ka matlab chaand hai.
+Sawal: Star ka matlab kya hai?
+Jawab: Star ka matlab tara hai.
+Sawal: Tree ka matlab kya hai?
+Jawab: Tree ka matlab ped hai.
+Sawal: Flower ka matlab kya hai?
+Jawab: Flower ka matlab phool hai.
+Sawal: River ka matlab kya hai?
+Jawab: River ka matlab nadi hai.
+Sawal: Mountain ka matlab kya hai?
+Jawab: Mountain ka matlab pahad hai.
+Sawal: Rain ka matlab kya hai?
+Jawab: Rain ka matlab baarish hai.
+Sawal: Fire ka matlab kya hai?
+Jawab: Fire ka matlab aag hai.
+Sawal: Earth ka matlab kya hai?
+Jawab: Earth ka matlab dharti hai.
+Sawal: Sky ka matlab kya hai?
+Jawab: Sky ka matlab aasmaan hai.
+Sawal: Road ka matlab kya hai?
+Jawab: Road ka matlab sadak hai.
+Sawal: City ka matlab kya hai?
+Jawab: City ka matlab sheher hai.
+Sawal: Village ka matlab kya hai?
+Jawab: Village ka matlab gaon hai.
+Sawal: King ka matlab kya hai?
+Jawab: King ka matlab raja hai.
+Sawal: Queen ka matlab kya hai?
+Jawab: Queen ka matlab rani hai.
+Sawal: Child ka matlab kya hai?
+Jawab: Child ka matlab bachcha hai.
+Sawal: Man ka matlab kya hai?
+Jawab: Man ka matlab aadmi hai.
+Sawal: Woman ka matlab kya hai?
+Jawab: Woman ka matlab aurat hai.
+Sawal: Time ka matlab kya hai?
+Jawab: Time ka matlab samay hai.
+Sawal: Day ka matlab kya hai?
+Jawab: Day ka matlab din hai.
+Sawal: Night ka matlab kya hai?
+Jawab: Night ka matlab raat hai.
+Sawal: Morning ka matlab kya hai?
+Jawab: Morning ka matlab subah hai.
+Sawal: Evening ka matlab kya hai?
+Jawab: Evening ka matlab shaam hai.
+Sawal: Food ka matlab kya hai?
+Jawab: Food ka matlab khana hai.
+Sawal: Milk ka matlab kya hai?
+Jawab: Milk ka matlab doodh hai.
+Sawal: Egg ka matlab kya hai?
+Jawab: Egg ka matlab anda hai.
+Sawal: Fish ka matlab kya hai?
+Jawab: Fish ka matlab machhli hai.
+Sawal: Bird ka matlab kya hai?
+Jawab: Bird ka matlab pakshi hai.
+Sawal: Horse ka matlab kya hai?
+Jawab: Horse ka matlab ghoda hai.
+Sawal: Cow ka matlab kya hai?
+Jawab: Cow ka matlab gaay hai.
+Sawal: Goat ka matlab kya hai?
+Jawab: Goat ka matlab bakri hai.
+Sawal: Money ka matlab kya hai?
+Jawab: Money ka matlab paisa hai.
+Sawal: Gold ka matlab kya hai?
+Jawab: Gold ka matlab sona hai.
+Sawal: Silver ka matlab kya hai?
+Jawab: Silver ka matlab chaandi hai.
+Sawal: 5 jod 1 kitna hota hai?
+Jawab: 5 jod 1 barabar 6 hota hai.
+Sawal: 5 ghata 1 kitna hota hai?
+Jawab: 5 ghata 1 barabar 4 hota hai.
+Sawal: 5 jod 2 kitna hota hai?
+Jawab: 5 jod 2 barabar 7 hota hai.
+Sawal: 5 ghata 2 kitna hota hai?
+Jawab: 5 ghata 2 barabar 3 hota hai.
+Sawal: 5 jod 3 kitna hota hai?
+Jawab: 5 jod 3 barabar 8 hota hai.
+Sawal: 5 ghata 3 kitna hota hai?
+Jawab: 5 ghata 3 barabar 2 hota hai.
+Sawal: 5 jod 4 kitna hota hai?
+Jawab: 5 jod 4 barabar 9 hota hai.
+Sawal: 5 ghata 4 kitna hota hai?
+Jawab: 5 ghata 4 barabar 1 hota hai.
+Sawal: 5 jod 5 kitna hota hai?
+Jawab: 5 jod 5 barabar 10 hota hai.
+Sawal: 5 ghata 5 kitna hota hai?
+Jawab: 5 ghata 5 barabar 0 hota hai.
+Sawal: 5 jod 6 kitna hota hai?
+Jawab: 5 jod 6 barabar 11 hota hai.
+Sawal: 5 ghata 6 kitna hota hai?
+Jawab: 5 ghata 6 barabar -1 hota hai.
+Sawal: 5 jod 7 kitna hota hai?
+Jawab: 5 jod 7 barabar 12 hota hai.
+Sawal: 5 ghata 7 kitna hota hai?
+Jawab: 5 ghata 7 barabar -2 hota hai.
+Sawal: 5 jod 8 kitna hota hai?
+Jawab: 5 jod 8 barabar 13 hota hai.
+Sawal: 5 ghata 8 kitna hota hai?
+Jawab: 5 ghata 8 barabar -3 hota hai.
+Sawal: 5 jod 9 kitna hota hai?
+Jawab: 5 jod 9 barabar 14 hota hai.
+Sawal: 5 ghata 9 kitna hota hai?
+Jawab: 5 ghata 9 barabar -4 hota hai.
+Sawal: 5 jod 10 kitna hota hai?
+Jawab: 5 jod 10 barabar 15 hota hai.
+Sawal: 5 ghata 10 kitna hota hai?
+Jawab: 5 ghata 10 barabar -5 hota hai.
+Sawal: 10 jod 1 kitna hota hai?
+Jawab: 10 jod 1 barabar 11 hota hai.
+Sawal: 10 ghata 1 kitna hota hai?
+Jawab: 10 ghata 1 barabar 9 hota hai.
+Sawal: 10 jod 2 kitna hota hai?
+Jawab: 10 jod 2 barabar 12 hota hai.
+Sawal: 10 ghata 2 kitna hota hai?
+Jawab: 10 ghata 2 barabar 8 hota hai.
+Sawal: 10 jod 3 kitna hota hai?
+Jawab: 10 jod 3 barabar 13 hota hai.
+Sawal: 10 ghata 3 kitna hota hai?
+Jawab: 10 ghata 3 barabar 7 hota hai.
+Sawal: 10 jod 4 kitna hota hai?
+Jawab: 10 jod 4 barabar 14 hota hai.
+Sawal: 10 ghata 4 kitna hota hai?
+Jawab: 10 ghata 4 barabar 6 hota hai.
+Sawal: 10 jod 5 kitna hota hai?
+Jawab: 10 jod 5 barabar 15 hota hai.
+Sawal: 10 ghata 5 kitna hota hai?
+Jawab: 10 ghata 5 barabar 5 hota hai.
+Sawal: 10 jod 6 kitna hota hai?
+Jawab: 10 jod 6 barabar 16 hota hai.
+Sawal: 10 ghata 6 kitna hota hai?
+Jawab: 10 ghata 6 barabar 4 hota hai.
+Sawal: 10 jod 7 kitna hota hai?
+Jawab: 10 jod 7 barabar 17 hota hai.
+Sawal: 10 ghata 7 kitna hota hai?
+Jawab: 10 ghata 7 barabar 3 hota hai.
+Sawal: 10 jod 8 kitna hota hai?
+Jawab: 10 jod 8 barabar 18 hota hai.
+Sawal: 10 ghata 8 kitna hota hai?
+Jawab: 10 ghata 8 barabar 2 hota hai.
+Sawal: 10 jod 9 kitna hota hai?
+Jawab: 10 jod 9 barabar 19 hota hai.
+Sawal: 10 ghata 9 kitna hota hai?
+Jawab: 10 ghata 9 barabar 1 hota hai.
+Sawal: 10 jod 10 kitna hota hai?
+Jawab: 10 jod 10 barabar 20 hota hai.
+Sawal: 10 ghata 10 kitna hota hai?
+Jawab: 10 ghata 10 barabar 0 hota hai.
+Sawal: 15 jod 1 kitna hota hai?
+Jawab: 15 jod 1 barabar 16 hota hai.
+Sawal: 15 ghata 1 kitna hota hai?
+Jawab: 15 ghata 1 barabar 14 hota hai.
+Sawal: 15 jod 2 kitna hota hai?
+Jawab: 15 jod 2 barabar 17 hota hai.
+Sawal: 15 ghata 2 kitna hota hai?
+Jawab: 15 ghata 2 barabar 13 hota hai.
+Sawal: 15 jod 3 kitna hota hai?
+Jawab: 15 jod 3 barabar 18 hota hai.
+Sawal: 15 ghata 3 kitna hota hai?
+Jawab: 15 ghata 3 barabar 12 hota hai.
+Sawal: 15 jod 4 kitna hota hai?
+Jawab: 15 jod 4 barabar 19 hota hai.
+Sawal: 15 ghata 4 kitna hota hai?
+Jawab: 15 ghata 4 barabar 11 hota hai.
+Sawal: 15 jod 5 kitna hota hai?
+Jawab: 15 jod 5 barabar 20 hota hai.
+Sawal: 15 ghata 5 kitna hota hai?
+Jawab: 15 ghata 5 barabar 10 hota hai.
+Sawal: 15 jod 6 kitna hota hai?
+Jawab: 15 jod 6 barabar 21 hota hai.
+Sawal: 15 ghata 6 kitna hota hai?
+Jawab: 15 ghata 6 barabar 9 hota hai.
+Sawal: 15 jod 7 kitna hota hai?
+Jawab: 15 jod 7 barabar 22 hota hai.
+Sawal: 15 ghata 7 kitna hota hai?
+Jawab: 15 ghata 7 barabar 8 hota hai.
+Sawal: 15 jod 8 kitna hota hai?
+Jawab: 15 jod 8 barabar 23 hota hai.
+Sawal: 15 ghata 8 kitna hota hai?
+Jawab: 15 ghata 8 barabar 7 hota hai.
+Sawal: 15 jod 9 kitna hota hai?
+Jawab: 15 jod 9 barabar 24 hota hai.
+Sawal: 15 ghata 9 kitna hota hai?
+Jawab: 15 ghata 9 barabar 6 hota hai.
+Sawal: 15 jod 10 kitna hota hai?
+Jawab: 15 jod 10 barabar 25 hota hai.
+Sawal: 15 ghata 10 kitna hota hai?
+Jawab: 15 ghata 10 barabar 5 hota hai.
+Sawal: 20 jod 1 kitna hota hai?
+Jawab: 20 jod 1 barabar 21 hota hai.
+Sawal: 20 ghata 1 kitna hota hai?
+Jawab: 20 ghata 1 barabar 19 hota hai.
+Sawal: 20 jod 2 kitna hota hai?
+Jawab: 20 jod 2 barabar 22 hota hai.
+Sawal: 20 ghata 2 kitna hota hai?
+Jawab: 20 ghata 2 barabar 18 hota hai.
+Sawal: 20 jod 3 kitna hota hai?
+Jawab: 20 jod 3 barabar 23 hota hai.
+Sawal: 20 ghata 3 kitna hota hai?
+Jawab: 20 ghata 3 barabar 17 hota hai.
+Sawal: 20 jod 4 kitna hota hai?
+Jawab: 20 jod 4 barabar 24 hota hai.
+Sawal: 20 ghata 4 kitna hota hai?
+Jawab: 20 ghata 4 barabar 16 hota hai.
+Sawal: 20 jod 5 kitna hota hai?
+Jawab: 20 jod 5 barabar 25 hota hai.
+Sawal: 20 ghata 5 kitna hota hai?
+Jawab: 20 ghata 5 barabar 15 hota hai.
+Sawal: 20 jod 6 kitna hota hai?
+Jawab: 20 jod 6 barabar 26 hota hai.
+Sawal: 20 ghata 6 kitna hota hai?
+Jawab: 20 ghata 6 barabar 14 hota hai.
+Sawal: 20 jod 7 kitna hota hai?
+Jawab: 20 jod 7 barabar 27 hota hai.
+Sawal: 20 ghata 7 kitna hota hai?
+Jawab: 20 ghata 7 barabar 13 hota hai.
+Sawal: 20 jod 8 kitna hota hai?
+Jawab: 20 jod 8 barabar 28 hota hai.
+Sawal: 20 ghata 8 kitna hota hai?
+Jawab: 20 ghata 8 barabar 12 hota hai.
+Sawal: 20 jod 9 kitna hota hai?
+Jawab: 20 jod 9 barabar 29 hota hai.
+Sawal: 20 ghata 9 kitna hota hai?
+Jawab: 20 ghata 9 barabar 11 hota hai.
+Sawal: 20 jod 10 kitna hota hai?
+Jawab: 20 jod 10 barabar 30 hota hai.
+Sawal: 20 ghata 10 kitna hota hai?
+Jawab: 20 ghata 10 barabar 10 hota hai.
+Sawal: 25 jod 1 kitna hota hai?
+Jawab: 25 jod 1 barabar 26 hota hai.
+Sawal: 25 ghata 1 kitna hota hai?
+Jawab: 25 ghata 1 barabar 24 hota hai.
+Sawal: 25 jod 2 kitna hota hai?
+Jawab: 25 jod 2 barabar 27 hota hai.
+Sawal: 25 ghata 2 kitna hota hai?
+Jawab: 25 ghata 2 barabar 23 hota hai.
+Sawal: 25 jod 3 kitna hota hai?
+Jawab: 25 jod 3 barabar 28 hota hai.
+Sawal: 25 ghata 3 kitna hota hai?
+Jawab: 25 ghata 3 barabar 22 hota hai.
+Sawal: 25 jod 4 kitna hota hai?
+Jawab: 25 jod 4 barabar 29 hota hai.
+Sawal: 25 ghata 4 kitna hota hai?
+Jawab: 25 ghata 4 barabar 21 hota hai.
+Sawal: 25 jod 5 kitna hota hai?
+Jawab: 25 jod 5 barabar 30 hota hai.
+Sawal: 25 ghata 5 kitna hota hai?
+Jawab: 25 ghata 5 barabar 20 hota hai.
+Sawal: 25 jod 6 kitna hota hai?
+Jawab: 25 jod 6 barabar 31 hota hai.
+Sawal: 25 ghata 6 kitna hota hai?
+Jawab: 25 ghata 6 barabar 19 hota hai.
+Sawal: 25 jod 7 kitna hota hai?
+Jawab: 25 jod 7 barabar 32 hota hai.
+Sawal: 25 ghata 7 kitna hota hai?
+Jawab: 25 ghata 7 barabar 18 hota hai.
+Sawal: 25 jod 8 kitna hota hai?
+Jawab: 25 jod 8 barabar 33 hota hai.
+Sawal: 25 ghata 8 kitna hota hai?
+Jawab: 25 ghata 8 barabar 17 hota hai.
+Sawal: 25 jod 9 kitna hota hai?
+Jawab: 25 jod 9 barabar 34 hota hai.
+Sawal: 25 ghata 9 kitna hota hai?
+Jawab: 25 ghata 9 barabar 16 hota hai.
+Sawal: 25 jod 10 kitna hota hai?
+Jawab: 25 jod 10 barabar 35 hota hai.
+Sawal: 25 ghata 10 kitna hota hai?
+Jawab: 25 ghata 10 barabar 15 hota hai.
+Sawal: 30 jod 1 kitna hota hai?
+Jawab: 30 jod 1 barabar 31 hota hai.
+Sawal: 30 ghata 1 kitna hota hai?
+Jawab: 30 ghata 1 barabar 29 hota hai.
+Sawal: 30 jod 2 kitna hota hai?
+Jawab: 30 jod 2 barabar 32 hota hai.
+Sawal: 30 ghata 2 kitna hota hai?
+Jawab: 30 ghata 2 barabar 28 hota hai.
+Sawal: 30 jod 3 kitna hota hai?
+Jawab: 30 jod 3 barabar 33 hota hai.
+Sawal: 30 ghata 3 kitna hota hai?
+Jawab: 30 ghata 3 barabar 27 hota hai.
+Sawal: 30 jod 4 kitna hota hai?
+Jawab: 30 jod 4 barabar 34 hota hai.
+Sawal: 30 ghata 4 kitna hota hai?
+Jawab: 30 ghata 4 barabar 26 hota hai.
+Sawal: 30 jod 5 kitna hota hai?
+Jawab: 30 jod 5 barabar 35 hota hai.
+Sawal: 30 ghata 5 kitna hota hai?
+Jawab: 30 ghata 5 barabar 25 hota hai.
+Sawal: 30 jod 6 kitna hota hai?
+Jawab: 30 jod 6 barabar 36 hota hai.
+Sawal: 30 ghata 6 kitna hota hai?
+Jawab: 30 ghata 6 barabar 24 hota hai.
+Sawal: 30 jod 7 kitna hota hai?
+Jawab: 30 jod 7 barabar 37 hota hai.
+Sawal: 30 ghata 7 kitna hota hai?
+Jawab: 30 ghata 7 barabar 23 hota hai.
+Sawal: 30 jod 8 kitna hota hai?
+Jawab: 30 jod 8 barabar 38 hota hai.
+Sawal: 30 ghata 8 kitna hota hai?
+Jawab: 30 ghata 8 barabar 22 hota hai.
+Sawal: 30 jod 9 kitna hota hai?
+Jawab: 30 jod 9 barabar 39 hota hai.
+Sawal: 30 ghata 9 kitna hota hai?
+Jawab: 30 ghata 9 barabar 21 hota hai.
+Sawal: 30 jod 10 kitna hota hai?
+Jawab: 30 jod 10 barabar 40 hota hai.
+Sawal: 30 ghata 10 kitna hota hai?
+Jawab: 30 ghata 10 barabar 20 hota hai.
+Sawal: 35 jod 1 kitna hota hai?
+Jawab: 35 jod 1 barabar 36 hota hai.
+Sawal: 35 ghata 1 kitna hota hai?
+Jawab: 35 ghata 1 barabar 34 hota hai.
+Sawal: 35 jod 2 kitna hota hai?
+Jawab: 35 jod 2 barabar 37 hota hai.
+Sawal: 35 ghata 2 kitna hota hai?
+Jawab: 35 ghata 2 barabar 33 hota hai.
+Sawal: 35 jod 3 kitna hota hai?
+Jawab: 35 jod 3 barabar 38 hota hai.
+Sawal: 35 ghata 3 kitna hota hai?
+Jawab: 35 ghata 3 barabar 32 hota hai.
+Sawal: 35 jod 4 kitna hota hai?
+Jawab: 35 jod 4 barabar 39 hota hai.
+Sawal: 35 ghata 4 kitna hota hai?
+Jawab: 35 ghata 4 barabar 31 hota hai.
+Sawal: 35 jod 5 kitna hota hai?
+Jawab: 35 jod 5 barabar 40 hota hai.
+Sawal: 35 ghata 5 kitna hota hai?
+Jawab: 35 ghata 5 barabar 30 hota hai.
+Sawal: 35 jod 6 kitna hota hai?
+Jawab: 35 jod 6 barabar 41 hota hai.
+Sawal: 35 ghata 6 kitna hota hai?
+Jawab: 35 ghata 6 barabar 29 hota hai.
+Sawal: 35 jod 7 kitna hota hai?
+Jawab: 35 jod 7 barabar 42 hota hai.
+Sawal: 35 ghata 7 kitna hota hai?
+Jawab: 35 ghata 7 barabar 28 hota hai.
+Sawal: 35 jod 8 kitna hota hai?
+Jawab: 35 jod 8 barabar 43 hota hai.
+Sawal: 35 ghata 8 kitna hota hai?
+Jawab: 35 ghata 8 barabar 27 hota hai.
+Sawal: 35 jod 9 kitna hota hai?
+Jawab: 35 jod 9 barabar 44 hota hai.
+Sawal: 35 ghata 9 kitna hota hai?
+Jawab: 35 ghata 9 barabar 26 hota hai.
+Sawal: 35 jod 10 kitna hota hai?
+Jawab: 35 jod 10 barabar 45 hota hai.
+Sawal: 35 ghata 10 kitna hota hai?
+Jawab: 35 ghata 10 barabar 25 hota hai.
+Sawal: 40 jod 1 kitna hota hai?
+Jawab: 40 jod 1 barabar 41 hota hai.
+Sawal: 40 ghata 1 kitna hota hai?
+Jawab: 40 ghata 1 barabar 39 hota hai.
+Sawal: 40 jod 2 kitna hota hai?
+Jawab: 40 jod 2 barabar 42 hota hai.
+Sawal: 40 ghata 2 kitna hota hai?
+Jawab: 40 ghata 2 barabar 38 hota hai.
+Sawal: 40 jod 3 kitna hota hai?
+Jawab: 40 jod 3 barabar 43 hota hai.
+Sawal: 40 ghata 3 kitna hota hai?
+Jawab: 40 ghata 3 barabar 37 hota hai.
+Sawal: 40 jod 4 kitna hota hai?
+Jawab: 40 jod 4 barabar 44 hota hai.
+Sawal: 40 ghata 4 kitna hota hai?
+Jawab: 40 ghata 4 barabar 36 hota hai.
+Sawal: 40 jod 5 kitna hota hai?
+Jawab: 40 jod 5 barabar 45 hota hai.
+Sawal: 40 ghata 5 kitna hota hai?
+Jawab: 40 ghata 5 barabar 35 hota hai.
+Sawal: 40 jod 6 kitna hota hai?
+Jawab: 40 jod 6 barabar 46 hota hai.
+Sawal: 40 ghata 6 kitna hota hai?
+Jawab: 40 ghata 6 barabar 34 hota hai.
+Sawal: 40 jod 7 kitna hota hai?
+Jawab: 40 jod 7 barabar 47 hota hai.
+Sawal: 40 ghata 7 kitna hota hai?
+Jawab: 40 ghata 7 barabar 33 hota hai.
+Sawal: 40 jod 8 kitna hota hai?
+Jawab: 40 jod 8 barabar 48 hota hai.
+Sawal: 40 ghata 8 kitna hota hai?
+Jawab: 40 ghata 8 barabar 32 hota hai.
+Sawal: 40 jod 9 kitna hota hai?
+Jawab: 40 jod 9 barabar 49 hota hai.
+Sawal: 40 ghata 9 kitna hota hai?
+Jawab: 40 ghata 9 barabar 31 hota hai.
+Sawal: 40 jod 10 kitna hota hai?
+Jawab: 40 jod 10 barabar 50 hota hai.
+Sawal: 40 ghata 10 kitna hota hai?
+Jawab: 40 ghata 10 barabar 30 hota hai.
+Sawal: 45 jod 1 kitna hota hai?
+Jawab: 45 jod 1 barabar 46 hota hai.
+Sawal: 45 ghata 1 kitna hota hai?
+Jawab: 45 ghata 1 barabar 44 hota hai.
+Sawal: 45 jod 2 kitna hota hai?
+Jawab: 45 jod 2 barabar 47 hota hai.
+Sawal: 45 ghata 2 kitna hota hai?
+Jawab: 45 ghata 2 barabar 43 hota hai.
+Sawal: 45 jod 3 kitna hota hai?
+Jawab: 45 jod 3 barabar 48 hota hai.
+Sawal: 45 ghata 3 kitna hota hai?
+Jawab: 45 ghata 3 barabar 42 hota hai.
+Sawal: 45 jod 4 kitna hota hai?
+Jawab: 45 jod 4 barabar 49 hota hai.
+Sawal: 45 ghata 4 kitna hota hai?
+Jawab: 45 ghata 4 barabar 41 hota hai.
+Sawal: 45 jod 5 kitna hota hai?
+Jawab: 45 jod 5 barabar 50 hota hai.
+Sawal: 45 ghata 5 kitna hota hai?
+Jawab: 45 ghata 5 barabar 40 hota hai.
+Sawal: 45 jod 6 kitna hota hai?
+Jawab: 45 jod 6 barabar 51 hota hai.
+Sawal: 45 ghata 6 kitna hota hai?
+Jawab: 45 ghata 6 barabar 39 hota hai.
+Sawal: 45 jod 7 kitna hota hai?
+Jawab: 45 jod 7 barabar 52 hota hai.
+Sawal: 45 ghata 7 kitna hota hai?
+Jawab: 45 ghata 7 barabar 38 hota hai.
+Sawal: 45 jod 8 kitna hota hai?
+Jawab: 45 jod 8 barabar 53 hota hai.
+Sawal: 45 ghata 8 kitna hota hai?
+Jawab: 45 ghata 8 barabar 37 hota hai.
+Sawal: 45 jod 9 kitna hota hai?
+Jawab: 45 jod 9 barabar 54 hota hai.
+Sawal: 45 ghata 9 kitna hota hai?
+Jawab: 45 ghata 9 barabar 36 hota hai.
+Sawal: 45 jod 10 kitna hota hai?
+Jawab: 45 jod 10 barabar 55 hota hai.
+Sawal: 45 ghata 10 kitna hota hai?
+Jawab: 45 ghata 10 barabar 35 hota hai.
+Sawal: 50 jod 1 kitna hota hai?
+Jawab: 50 jod 1 barabar 51 hota hai.
+Sawal: 50 ghata 1 kitna hota hai?
+Jawab: 50 ghata 1 barabar 49 hota hai.
+Sawal: 50 jod 2 kitna hota hai?
+Jawab: 50 jod 2 barabar 52 hota hai.
+Sawal: 50 ghata 2 kitna hota hai?
+Jawab: 50 ghata 2 barabar 48 hota hai.
+Sawal: 50 jod 3 kitna hota hai?
+Jawab: 50 jod 3 barabar 53 hota hai.
+Sawal: 50 ghata 3 kitna hota hai?
+Jawab: 50 ghata 3 barabar 47 hota hai.
+Sawal: 50 jod 4 kitna hota hai?
+Jawab: 50 jod 4 barabar 54 hota hai.
+Sawal: 50 ghata 4 kitna hota hai?
+Jawab: 50 ghata 4 barabar 46 hota hai.
+Sawal: 50 jod 5 kitna hota hai?
+Jawab: 50 jod 5 barabar 55 hota hai.
+Sawal: 50 ghata 5 kitna hota hai?
+Jawab: 50 ghata 5 barabar 45 hota hai.
+Sawal: 50 jod 6 kitna hota hai?
+Jawab: 50 jod 6 barabar 56 hota hai.
+Sawal: 50 ghata 6 kitna hota hai?
+Jawab: 50 ghata 6 barabar 44 hota hai.
+Sawal: 50 jod 7 kitna hota hai?
+Jawab: 50 jod 7 barabar 57 hota hai.
+Sawal: 50 ghata 7 kitna hota hai?
+Jawab: 50 ghata 7 barabar 43 hota hai.
+Sawal: 50 jod 8 kitna hota hai?
+Jawab: 50 jod 8 barabar 58 hota hai.
+Sawal: 50 ghata 8 kitna hota hai?
+Jawab: 50 ghata 8 barabar 42 hota hai.
+Sawal: 50 jod 9 kitna hota hai?
+Jawab: 50 jod 9 barabar 59 hota hai.
+Sawal: 50 ghata 9 kitna hota hai?
+Jawab: 50 ghata 9 barabar 41 hota hai.
+Sawal: 50 jod 10 kitna hota hai?
+Jawab: 50 jod 10 barabar 60 hota hai.
+Sawal: 50 ghata 10 kitna hota hai?
+Jawab: 50 ghata 10 barabar 40 hota hai.
+Sawal: January me kitne din hote hain?
+Jawab: January me 31 din hote hain.
+Sawal: February me kitne din hote hain?
+Jawab: February me 28 din hote hain.
+Sawal: March me kitne din hote hain?
+Jawab: March me 31 din hote hain.
+Sawal: April me kitne din hote hain?
+Jawab: April me 30 din hote hain.
+Sawal: May me kitne din hote hain?
+Jawab: May me 31 din hote hain.
+Sawal: June me kitne din hote hain?
+Jawab: June me 30 din hote hain.
+Sawal: July me kitne din hote hain?
+Jawab: July me 31 din hote hain.
+Sawal: August me kitne din hote hain?
+Jawab: August me 31 din hote hain.
+Sawal: September me kitne din hote hain?
+Jawab: September me 30 din hote hain.
+Sawal: October me kitne din hote hain?
+Jawab: October me 31 din hote hain.
+Sawal: November me kitne din hote hain?
+Jawab: November me 30 din hote hain.
+Sawal: December me kitne din hote hain?
+Jawab: December me 31 din hote hain.
+Sawal: Bharat ka sabse bada rajya kaun sa hai?
+Jawab: Bharat ka sabse bada rajya Rajasthan hai.
+Sawal: Bharat ki sabse lambi nadi kaun si hai?
+Jawab: Bharat ki sabse lambi nadi Ganga hai.
+Sawal: Duniya ka sabse bada desh kaun sa hai?
+Jawab: Duniya ka sabse bada desh Russia hai.
+Sawal: Duniya ki sabse unchi choti kaun si hai?
+Jawab: Duniya ki sabse unchi choti Mount Everest hai.
+Sawal: Bharat ke pehle pradhan mantri kaun the?
+Jawab: Bharat ke pehle pradhan mantri Jawaharlal Nehru the.
+Sawal: Bharat ke pehle rashtrapati kaun the?
+Jawab: Bharat ke pehle rashtrapati Dr Rajendra Prasad the.
+Sawal: Taj Mahal kahan hai?
+Jawab: Taj Mahal Agra me hai.
+Sawal: Qutub Minar kahan hai?
+Jawab: Qutub Minar Delhi me hai.
+Sawal: Bharat ka rashtriya phool kaun sa hai?
+Jawab: Bharat ka rashtriya phool kamal hai.
+Sawal: Bharat ka rashtriya phal kaun sa hai?
+Jawab: Bharat ka rashtriya phal aam hai.
+Sawal: Bharat ka rashtriya geet kaun sa hai?
+Jawab: Bharat ka rashtriya geet Jana Gana Mana hai.
+Sawal: Ek rupaye me kitne paise hote hain?
+Jawab: Ek rupaye me 100 paise hote hain.
+Sawal: Ek kilo me kitne gram hote hain?
+Jawab: Ek kilo me 1000 gram hote hain.
+Sawal: Ek litre me kitne millilitre hote hain?
+Jawab: Ek litre me 1000 millilitre hote hain.
+Sawal: Ek metre me kitne centimetre hote hain?
+Jawab: Ek metre me 100 centimetre hote hain.
+Sawal: Ek kilometre me kitne metre hote hain?
+Jawab: Ek kilometre me 1000 metre hote hain.
