@@ -17,7 +17,8 @@ echo       (kab kya train hua)
 echo    5. Update check karo (auto download)
 echo    6. Sab data ek saath seekho (ek hi model)
 echo    7. Internet se nayi baatein lao (roz ki khabar)
-echo    8. Band karo
+echo    8. Photo wali yaad me photo jodo
+echo    9. Band karo
 echo.
 set /p choice="Number likho aur Enter dabao: "
 
@@ -28,7 +29,8 @@ if "%choice%"=="4" goto log
 if "%choice%"=="5" goto update
 if "%choice%"=="6" goto bigtrain
 if "%choice%"=="7" goto daily
-if "%choice%"=="8" exit
+if "%choice%"=="8" goto photo
+if "%choice%"=="9" exit
 goto menu
 
 :chat
@@ -89,6 +91,13 @@ if exist auto_learn.log (
     echo Abhi tak koi training log nahi hai.
     echo Pehle menu se 3 dabakar background seekhna chalu karo.
 )
+echo.
+pause
+goto menu
+
+:photo
+echo.
+python photo_memory.py
 echo.
 pause
 goto menu

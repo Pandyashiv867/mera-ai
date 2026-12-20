@@ -113,7 +113,7 @@ def learn_from_chat(steps=300):
 
 
 print("=" * 58)
-print("  MeraAI ready hai - ye tumhara apna model hai. (version 14)")
+print("  MeraAI ready hai - ye tumhara apna model hai. (version 15)")
 print("  Baat karo, wo tumse seekhta bhi hai.")
 print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
 print("=" * 58)
@@ -142,6 +142,18 @@ while True:
             f.write(fact + "\n")
         print(f"\nMeraAI: Yaad kar liya: {fact}")
         print("Ab menu me 'Abhi train karo' dabao, main ise pakka seekh lunga.")
+        continue
+    if prompt.lower() in ("photos", "photo", "photo yaadein", "meri photos"):
+        index = os.path.join("memory", "photo_index.txt")
+        if os.path.exists(index):
+            with open(index, encoding="utf-8") as f:
+                rows = [l.strip() for l in f if l.strip()]
+            print(f"\nMeraAI: Meri photo wali yaad me {len(rows)} photos hain:")
+            for row in rows[-10:]:
+                parts = row.split("|")
+                print(" -", parts[-1].strip() if parts else row)
+        else:
+            print("\nMeraAI: Abhi photo wali yaad khaali hai. Menu me 8 dabakar photo jodo.")
         continue
     if prompt.lower() in ("yaadein", "yaadein dikhao", "facts"):
         print("\nMeraAI: Main is folder se chal raha hu:", os.getcwd())
