@@ -44,6 +44,7 @@ import re
 import subprocess
 import sys
 import threading
+import time
 import urllib.parse
 import urllib.request
 from datetime import datetime
@@ -953,6 +954,7 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main():
+    threading.Thread(target=auto_restart_watch, daemon=True).start()
     server = ThreadingHTTPServer((HOST, PORT), Handler)
     print("=" * 52)
     print("  MeraAI browser page tayyar hai")
@@ -965,6 +967,22 @@ def main():
     except KeyboardInterrupt:
         print("\nMeraAI page band ho gaya.")
 
+
+
+def auto_restart_watch():
+    """File badle to page khud restart ho jaye - Ctrl+C ki zaroorat nahi."""
+    try:
+        start_mtime = os.path.getmtime(__file__)
+    except OSError:
+        return
+    while True:
+        time.sleep(2)
+        try:
+            if os.path.getmtime(__file__) != start_mtime:
+                print("Naya code mila, page khud restart ho raha hai...")
+                os.execv(sys.executable, [sys.executable] + sys.argv)
+        except OSError:
+            pass
 
 if __name__ == "__main__":
     main()

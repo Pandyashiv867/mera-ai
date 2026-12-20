@@ -127,7 +127,9 @@ goto menu
 echo.
 echo Browser me http://localhost:8765 kholo
 start "" http://localhost:8765
+:webloop
 python web_chat.py
+goto webloop
 echo.
 pause
 goto menu
