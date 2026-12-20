@@ -112,7 +112,7 @@ def learn_from_chat(steps=300):
 
 
 print("=" * 58)
-print("  MeraAI ready hai - ye tumhara apna model hai. (version 10)")
+print("  MeraAI ready hai - ye tumhara apna model hai. (version 11)")
 print("  Baat karo, wo tumse seekhta bhi hai.")
 print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
 print("=" * 58)
@@ -204,7 +204,7 @@ while True:
                     "year": "saal", "days": "din", "brain": "dimaag"}
         stop_qa = {"hai", "kya", "ka", "ki", "ke", "me", "kahan", "kitne", "kise"}
         def qa_words(text):
-            words = {w.strip("?.,!").lower() for w in text.split() if len(w) > 2} - stop_qa
+            words = {w.strip("?.,!").lower() for w in text.split() if len(w) > 2 or w.strip("?.,!").isdigit()} - stop_qa
             return {synonyms.get(w, w) for w in words}
         prompt_qa_words = qa_words(prompt)
         with open("qa_data.txt", encoding="utf-8") as f:
