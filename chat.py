@@ -14,6 +14,7 @@ Jitna zyada baat karoge, utna wo tumhari tarah bolne lagega.
 """
 
 import os
+import difflib
 import shutil
 
 import torch
@@ -112,7 +113,7 @@ def learn_from_chat(steps=300):
 
 
 print("=" * 58)
-print("  MeraAI ready hai - ye tumhara apna model hai. (version 11)")
+print("  MeraAI ready hai - ye tumhara apna model hai. (version 12)")
 print("  Baat karo, wo tumse seekhta bhi hai.")
 print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
 print("=" * 58)
@@ -207,6 +208,21 @@ while True:
             words = {w.strip("?.,!").lower() for w in text.split() if len(w) > 2 or w.strip("?.,!").isdigit()} - stop_qa
             return {synonyms.get(w, w) for w in words}
         prompt_qa_words = qa_words(prompt)
+        # Spelling galti sudharo: gujarattt -> gujarat, rajjdhaniii -> rajdhani
+        if os.path.exists("qa_data.txt"):
+            with open("qa_data.txt", encoding="utf-8") as f:
+                vocab = set()
+                for line in f:
+                    if line.lower().startswith("sawal:"):
+                        vocab |= qa_words(line[6:])
+            fixed = set()
+            for w in prompt_qa_words:
+                if w in vocab or w.isdigit():
+                    fixed.add(w)
+                else:
+                    close = difflib.get_close_matches(w, vocab, n=1, cutoff=0.7)
+                    fixed.add(close[0] if close else w)
+            prompt_qa_words = fixed
         with open("qa_data.txt", encoding="utf-8") as f:
             qa_lines = [l.strip() for l in f if l.strip()]
         qa_answer, qa_best = None, 0
