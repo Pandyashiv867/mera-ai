@@ -54,9 +54,15 @@ class BPETokenizer:
         return [self.vocab[t] for t in s if t in self.vocab]
 
     def encode(self, text):
+        # Ek shabd ek baar encode karo, phir yaad rakho - bahut tez hoga
+        cache = getattr(self, "_encode_cache", None)
+        if cache is None:
+            cache = self._encode_cache = {}
         ids = []
         for w in re.findall(r"\S+|\s+", text):
-            ids.extend(self.encode_word(w))
+            if w not in cache:
+                cache[w] = self.encode_word(w)
+            ids.extend(cache[w])
         return ids
 
     def decode(self, ids):
