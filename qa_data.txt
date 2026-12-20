@@ -1224,3 +1224,149 @@ Sawal: Ek metre me kitne centimetre hote hain?
 Jawab: Ek metre me 100 centimetre hote hain.
 Sawal: Ek kilometre me kitne metre hote hain?
 Jawab: Ek kilometre me 1000 metre hote hain.
+Sawal: Function kya hota hai?
+Jawab: Function ek naam wala kaam hai jo baar baar bulaya ja sakta hai.
+Sawal: String kya hoti hai?
+Jawab: String aksharon ki mala hoti hai, jaise koi naam ya vaakya.
+Sawal: Integer kya hota hai?
+Jawab: Integer poora number hota hai, jaise 5 ya 100.
+Sawal: Bug kya hota hai?
+Jawab: Bug program ki galti ko kehte hain.
+Sawal: Debug ka matlab kya hai?
+Jawab: Debug ka matlab program ki galti dhundh kar theek karna hai.
+Sawal: GitHub kya hai?
+Jawab: GitHub code rakhne aur baantne ki website hai.
+Sawal: Python kis kaam aati hai?
+Jawab: Python coding, AI aur website banane ke kaam aati hai.
+Sawal: JavaScript kis kaam aati hai?
+Jawab: JavaScript website ko chalne-phirne wala banati hai.
+Sawal: Database kya hai?
+Jawab: Database jaankari ko sajaa kar rakhne ki jagah hai.
+Sawal: Server kya hai?
+Jawab: Server woh computer hai jo doosron ko seva deta hai.
+Sawal: Subah jaldi uthne ke fayde kya hain?
+Jawab: Subah jaldi uthne se din lamba milta hai aur mann taaza rehta hai.
+Sawal: Paani kitna peena chahiye?
+Jawab: Roz lagbhag 2 se 3 litre paani peena chahiye.
+Sawal: Neend kitni leni chahiye?
+Jawab: Roz 7 se 8 ghante ki neend leni chahiye.
+Sawal: Exercise kyun karni chahiye?
+Jawab: Exercise se shareer mazboot aur mann khush rehta hai.
+Sawal: Phone zyada chalane se kya hota hai?
+Jawab: Phone zyada chalane se aankhein aur dhyaan kharab hota hai.
+Sawal: 2 ka dugna kitna hai?
+Jawab: 2 ka dugna 4 hai.
+Sawal: 2 ka aadha kitna hai?
+Jawab: 2 ka aadha 1 hai.
+Sawal: 3 ka dugna kitna hai?
+Jawab: 3 ka dugna 6 hai.
+Sawal: 3 ka aadha kitna hai?
+Jawab: 3 ka aadha 1.5 hai.
+Sawal: 4 ka dugna kitna hai?
+Jawab: 4 ka dugna 8 hai.
+Sawal: 4 ka aadha kitna hai?
+Jawab: 4 ka aadha 2 hai.
+Sawal: 5 ka dugna kitna hai?
+Jawab: 5 ka dugna 10 hai.
+Sawal: 5 ka aadha kitna hai?
+Jawab: 5 ka aadha 2.5 hai.
+Sawal: 6 ka dugna kitna hai?
+Jawab: 6 ka dugna 12 hai.
+Sawal: 6 ka aadha kitna hai?
+Jawab: 6 ka aadha 3 hai.
+Sawal: 7 ka dugna kitna hai?
+Jawab: 7 ka dugna 14 hai.
+Sawal: 7 ka aadha kitna hai?
+Jawab: 7 ka aadha 3.5 hai.
+Sawal: 8 ka dugna kitna hai?
+Jawab: 8 ka dugna 16 hai.
+Sawal: 8 ka aadha kitna hai?
+Jawab: 8 ka aadha 4 hai.
+Sawal: 9 ka dugna kitna hai?
+Jawab: 9 ka dugna 18 hai.
+Sawal: 9 ka aadha kitna hai?
+Jawab: 9 ka aadha 4.5 hai.
+Sawal: 10 ka dugna kitna hai?
+Jawab: 10 ka dugna 20 hai.
+Sawal: 10 ka aadha kitna hai?
+Jawab: 10 ka aadha 5 hai.
+Sawal: 11 ka dugna kitna hai?
+Jawab: 11 ka dugna 22 hai.
+Sawal: 11 ka aadha kitna hai?
+Jawab: 11 ka aadha 5.5 hai.
+Sawal: 12 ka dugna kitna hai?
+Jawab: 12 ka dugna 24 hai.
+Sawal: 12 ka aadha kitna hai?
+Jawab: 12 ka aadha 6 hai.
+Sawal: 13 ka dugna kitna hai?
+Jawab: 13 ka dugna 26 hai.
+Sawal: 13 ka aadha kitna hai?
+Jawab: 13 ka aadha 6.5 hai.
+Sawal: 14 ka dugna kitna hai?
+Jawab: 14 ka dugna 28 hai.
+Sawal: 14 ka aadha kitna hai?
+Jawab: 14 ka aadha 7 hai.
+Sawal: 15 ka dugna kitna hai?
+Jawab: 15 ka dugna 30 hai.
+Sawal: 15 ka aadha kitna hai?
+Jawab: 15 ka aadha 7.5 hai.
+Sawal: 16 ka dugna kitna hai?
+Jawab: 16 ka dugna 32 hai.
+Sawal: 16 ka aadha kitna hai?
+Jawab: 16 ka aadha 8 hai.
+Sawal: 17 ka dugna kitna hai?
+Jawab: 17 ka dugna 34 hai.
+Sawal: 17 ka aadha kitna hai?
+Jawab: 17 ka aadha 8.5 hai.
+Sawal: 18 ka dugna kitna hai?
+Jawab: 18 ka dugna 36 hai.
+Sawal: 18 ka aadha kitna hai?
+Jawab: 18 ka aadha 9 hai.
+Sawal: 19 ka dugna kitna hai?
+Jawab: 19 ka dugna 38 hai.
+Sawal: 19 ka aadha kitna hai?
+Jawab: 19 ka aadha 9.5 hai.
+Sawal: 20 ka dugna kitna hai?
+Jawab: 20 ka dugna 40 hai.
+Sawal: 20 ka aadha kitna hai?
+Jawab: 20 ka aadha 10 hai.
+Sawal: 21 ka dugna kitna hai?
+Jawab: 21 ka dugna 42 hai.
+Sawal: 21 ka aadha kitna hai?
+Jawab: 21 ka aadha 10.5 hai.
+Sawal: 22 ka dugna kitna hai?
+Jawab: 22 ka dugna 44 hai.
+Sawal: 22 ka aadha kitna hai?
+Jawab: 22 ka aadha 11 hai.
+Sawal: 23 ka dugna kitna hai?
+Jawab: 23 ka dugna 46 hai.
+Sawal: 23 ka aadha kitna hai?
+Jawab: 23 ka aadha 11.5 hai.
+Sawal: 24 ka dugna kitna hai?
+Jawab: 24 ka dugna 48 hai.
+Sawal: 24 ka aadha kitna hai?
+Jawab: 24 ka aadha 12 hai.
+Sawal: 25 ka dugna kitna hai?
+Jawab: 25 ka dugna 50 hai.
+Sawal: 25 ka aadha kitna hai?
+Jawab: 25 ka aadha 12.5 hai.
+Sawal: 26 ka dugna kitna hai?
+Jawab: 26 ka dugna 52 hai.
+Sawal: 26 ka aadha kitna hai?
+Jawab: 26 ka aadha 13 hai.
+Sawal: 27 ka dugna kitna hai?
+Jawab: 27 ka dugna 54 hai.
+Sawal: 27 ka aadha kitna hai?
+Jawab: 27 ka aadha 13.5 hai.
+Sawal: 28 ka dugna kitna hai?
+Jawab: 28 ka dugna 56 hai.
+Sawal: 28 ka aadha kitna hai?
+Jawab: 28 ka aadha 14 hai.
+Sawal: 29 ka dugna kitna hai?
+Jawab: 29 ka dugna 58 hai.
+Sawal: 29 ka aadha kitna hai?
+Jawab: 29 ka aadha 14.5 hai.
+Sawal: 30 ka dugna kitna hai?
+Jawab: 30 ka dugna 60 hai.
+Sawal: 30 ka aadha kitna hai?
+Jawab: 30 ka aadha 15 hai.

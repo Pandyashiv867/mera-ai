@@ -113,7 +113,7 @@ def learn_from_chat(steps=300):
 
 
 print("=" * 58)
-print("  MeraAI ready hai - ye tumhara apna model hai. (version 12)")
+print("  MeraAI ready hai - ye tumhara apna model hai. (version 13)")
 print("  Baat karo, wo tumse seekhta bhi hai.")
 print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
 print("=" * 58)
@@ -202,7 +202,7 @@ while True:
     # Sawal-jawab file se exact jawab: qa_data.txt me sawal mile to wahi do.
     if os.path.exists("qa_data.txt"):
         synonyms = {"capital": "rajdhani", "india": "bharat", "water": "paani",
-                    "year": "saal", "days": "din", "brain": "dimaag"}
+                    "year": "saal", "days": "din", "brain": "dimaag", "meaning": "matlab", "multiply": "guna", "add": "jod", "subtract": "ghata", "capital": "rajdhani"}
         stop_qa = {"hai", "kya", "ka", "ki", "ke", "me", "kahan", "kitne", "kise"}
         def qa_words(text):
             words = {w.strip("?.,!").lower() for w in text.split() if len(w) > 2 or w.strip("?.,!").isdigit()} - stop_qa
@@ -263,6 +263,15 @@ while True:
                 f.write(f"Sawal: {prompt}\nJawab: {best}\n")
             new_lines.append(f"Sawal: {prompt}\nJawab: {best}\n")
             continue
+
+    # Anjaan sawal: gibberish ki jagah imaandari se bolo
+    if prompt.strip().endswith("?") and len(prompt.split()) >= 4:
+        reply = "Ye sawal abhi meri yaad me nahi hai. Tum mujhe 'yaad karo:' likh kar sikha sakte ho, phir main hamesha yaad rakhunga."
+        print(f"\nMeraAI: {reply}")
+        with open(LOG_FILE, "a", encoding="utf-8") as f:
+            f.write(f"Sawal: {prompt}\nJawab: {reply}\n")
+        new_lines.append(f"Sawal: {prompt}\nJawab: {reply}\n")
+        continue
 
     # Sawal-jawab format me prompt banao, taaki model jawab dena seekhe
     full_prompt = f"Sawal: {prompt}\nJawab:"
