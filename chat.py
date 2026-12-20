@@ -113,7 +113,7 @@ def learn_from_chat(steps=300):
 
 
 print("=" * 58)
-print("  MeraAI ready hai - ye tumhara apna model hai. (version 17)")
+print("  MeraAI ready hai - ye tumhara apna model hai. (version 18)")
 print("  Baat karo, wo tumse seekhta bhi hai.")
 print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
 print("=" * 58)
@@ -218,10 +218,19 @@ while True:
         synonyms = {"capital": "rajdhani", "india": "bharat", "water": "paani",
                     "year": "saal", "days": "din", "brain": "dimaag", "meaning": "matlab", "multiply": "guna", "add": "jod", "subtract": "ghata", "capital": "rajdhani"}
         stop_qa = {"hai", "kya", "ka", "ki", "ke", "me", "kahan", "kitne", "kise", "mera", "mujhe"}
+        def qa_seq(text):
+            # Shabdon ka kram bhi rakho: "10 ghata 5" aur "5 ghata 10"
+            # ke shabd ek jaise hain, sirf kram alag hai.
+            seq = []
+            for w in text.split():
+                w = w.strip("?.,!:").lower()
+                if (len(w) >= 2 or w.isdigit()) and w not in stop_qa:
+                    seq.append(synonyms.get(w, w))
+            return seq
         def qa_words(text):
-            words = {w.strip("?.,!:").lower() for w in text.split() if len(w.strip("?.,!:")) >= 2 or w.strip("?.,!:").isdigit()} - stop_qa
-            return {synonyms.get(w, w) for w in words}
-        prompt_qa_words = qa_words(prompt)
+            return set(qa_seq(text))
+        prompt_qa_seq = qa_seq(prompt)
+        prompt_qa_words = set(prompt_qa_seq)
         # Spelling galti sudharo: gujarattt -> gujarat, rajjdhaniii -> rajdhani
         if os.path.exists("qa_data.txt"):
             with open("qa_data.txt", encoding="utf-8") as f:
@@ -229,14 +238,15 @@ while True:
                 for line in f:
                     if line.lower().startswith("sawal:"):
                         vocab |= qa_words(line[6:])
-            fixed = set()
-            for w in prompt_qa_words:
+            fixed_seq = []
+            for w in prompt_qa_seq:
                 if w in vocab or w.isdigit():
-                    fixed.add(w)
+                    fixed_seq.append(w)
                 else:
                     close = difflib.get_close_matches(w, vocab, n=1, cutoff=0.8)
-                    fixed.add(close[0] if close else w)
-            prompt_qa_words = fixed
+                    fixed_seq.append(close[0] if close else w)
+            prompt_qa_seq = fixed_seq
+            prompt_qa_words = set(fixed_seq)
         # QA file ek baar padh kar yaad rakho, har sawal par dobara nahi
         qa_mtime = os.path.getmtime("qa_data.txt")
         if globals().get("_qa_cache_mtime") != qa_mtime:
@@ -244,17 +254,20 @@ while True:
                 globals()["_qa_cache"] = [l.strip() for l in f if l.strip()]
             globals()["_qa_cache_mtime"] = qa_mtime
         qa_lines = globals()["_qa_cache"]
-        qa_answer, qa_best = None, (0, 0.0, 0)
+        qa_answer, qa_best = None, (0, 0, 0.0, 0)
         for i in range(len(qa_lines) - 1):
             if qa_lines[i].lower().startswith("sawal:") and qa_lines[i + 1].lower().startswith("jawab:"):
-                q_words = qa_words(qa_lines[i][6:])
+                q_seq = qa_seq(qa_lines[i][6:])
+                q_words = set(q_seq)
                 score = len(prompt_qa_words & q_words)
                 # Ek-shabd wale sawal ("Pratishat kya hai?") bhi chalein:
                 # wahan score 1 hi hota hai, isliye use alag se allow karo.
                 if score >= 2 or (score == 1 and len(prompt_qa_words) == 1 and len(q_words) == 1):
-                    # Barabar score par chhota/sateek sawal jeete
-                    # (2 guna 2 ka jawab 2 guna 1 wala na aaye).
-                    rank = (score, score / max(1, len(q_words)), -len(q_words))
+                    # Bilkul wahi sawal, usi kram me, sabse pehle jeete
+                    # ("10 ghata 5" ka jawab "5 ghata 10" wala na aaye).
+                    # Uske baad barabar score par chhota/sateek sawal jeete.
+                    exact = 1 if q_seq == prompt_qa_seq else 0
+                    rank = (exact, score, score / max(1, len(q_words)), -len(q_words))
                     if rank > qa_best:
                         qa_answer, qa_best = qa_lines[i + 1][6:].strip(), rank
         if qa_answer:
@@ -281,7 +294,15 @@ while True:
                 if score > best_score:
                     best, best_score = jawab.strip(), score
             elif best is None and "naam" in prompt.lower() and "naam" in line.lower() and "Sawal" not in line:
-                best, best_score = line, 1
+                # "Mera naam Shiv hai" yaad hai, lekin jawab me
+                # "Tumhara naam Shiv hai" bolna hai.
+                jawab_line = line
+                for purana, naya in (("Mera ", "Tumhara "), ("mera ", "tumhara "),
+                                     ("Meri ", "Tumhari "), ("meri ", "tumhari ")):
+                    if jawab_line.startswith(purana):
+                        jawab_line = naya + jawab_line[len(purana):]
+                        break
+                best, best_score = jawab_line, 1
         if best and best_score >= 1:
             print(f"\nMeraAI: {best}")
             with open(LOG_FILE, "a", encoding="utf-8") as f:
