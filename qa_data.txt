@@ -1,0 +1,1280 @@
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
+Sawal: Bharat ki rajdhani kahan hai?
+Jawab: Bharat ki rajdhani New Delhi hai.
+Sawal: Paani ka chemical formula kya hai?
+Jawab: Paani ka chemical formula H2O hai, matlab do hydrogen aur ek oxygen.
+Sawal: Ek saal me kitne din hote hain?
+Jawab: Ek saal me 365 din hote hain, leap year me 366 din hote hain.
+Sawal: Suraj purab se kyun nikalta hai?
+Jawab: Dharti apni dhuri par ghumti hai, isliye suraj purab se nikalta hua lagta hai.
+Sawal: Computer ka dimaag kise kehte hain?
+Jawab: CPU ko computer ka dimaag kehte hain.
+Sawal: Padhai me dhyaan kaise lagayein?
+Jawab: Phone door rakho, chhota target banao aur 25 minute bina ruke padho.
+Sawal: Python me list kya hoti hai?
+Jawab: List ek aisi cheez hai jisme kai values ek saath rakhi ja sakti hain.
+Sawal: Loop ka matlab kya hai?
+Jawab: Loop ka matlab hai ek hi kaam ko baar baar dohrana, jab tak shart poori na ho.
+Sawal: Variable kya hota hai?
+Jawab: Variable ek naam wala dabba hai jisme value rakhi jati hai.
+Sawal: HTML kis kaam aata hai?
+Jawab: HTML web page ka dhacha banane ke kaam aata hai.
+Sawal: Bharat ka rashtriya pashu kaun hai?
+Jawab: Bharat ka rashtriya pashu baagh hai.
+Sawal: Bharat ka rashtriya pakshi kaun hai?
+Jawab: Bharat ka rashtriya pakshi mor hai.
+Sawal: Sabse bada grah kaun sa hai?
+Jawab: Sabse bada grah Jupiter hai.
+Sawal: Dharti ke sabse paas wala tara kaun hai?
+Jawab: Dharti ke sabse paas wala tara Suraj hai.
+Sawal: Chaand par pehla kadam kisne rakha?
+Jawab: Chaand par pehla kadam Neil Armstrong ne rakha tha.
+Sawal: Bharat kab azaad hua?
+Jawab: Bharat 15 August 1947 ko azaad hua.
+Sawal: Gandhiji ka poora naam kya hai?
+Jawab: Gandhiji ka poora naam Mohandas Karamchand Gandhi hai.
+Sawal: Ek hafte me kitne din hote hain?
+Jawab: Ek hafte me saat din hote hain.
+Sawal: Ek ghante me kitne minute hote hain?
+Jawab: Ek ghante me 60 minute hote hain.
+Sawal: Barf kis tapmaan par pighalti hai?
+Jawab: Barf 0 degree Celsius par pighalti hai.
+Sawal: Insaan ke shareer me kitni haddiyan hoti hain?
+Jawab: Bade insaan ke shareer me 206 haddiyan hoti hain.
+Sawal: Sabse tez daudne wala jaanwar kaun hai?
+Jawab: Sabse tez daudne wala jaanwar cheetah hai.
+Sawal: Ped paudhe khana kaise banate hain?
+Jawab: Ped paudhe suraj ki roshni, paani aur hawa se khana banate hain, ise photosynthesis kehte hain.
+Sawal: Bijli kis se banti hai?
+Jawab: Bijli paani, koyla, suraj aur hawa jaise sroton se banayi jati hai.
+Sawal: Internet kya hai?
+Jawab: Internet duniya bhar ke computers ka joda hua jaal hai.
+Sawal: AI ka matlab kya hai?
+Jawab: AI ka matlab hai Artificial Intelligence, matlab machine ko seekhna sikhana.
+Sawal: Model training me loss kya hai?
+Jawab: Loss model ki galti ka number hai, loss kam matlab model behtar.
+Sawal: RAM kya hoti hai?
+Jawab: RAM computer ki kaam wali yaad hai, band karne par saaf ho jati hai.
+Sawal: SSD kya hai?
+Jawab: SSD ek tez storage hai jisme filein rakhi jati hain.
+Sawal: Tum kaun ho?
+Jawab: Main MeraAI hu, ek chhota language model jo tumhare computer par chalta hai.
+Sawal: Tum kahan rehte ho?
+Jawab: Main tumhare computer ke andar rehta hu. Meri file ka naam mera_ai.pt hai.
+Sawal: Tumhe kisne banaya hai?
+Jawab: Mujhe Shiv ne banaya hai, apne computer par, scratch se.
