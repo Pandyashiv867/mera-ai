@@ -112,7 +112,7 @@ def learn_from_chat(steps=300):
 
 
 print("=" * 58)
-print("  MeraAI ready hai - ye tumhara apna model hai. (version 7)")
+print("  MeraAI ready hai - ye tumhara apna model hai. (version 8)")
 print("  Baat karo, wo tumse seekhta bhi hai.")
 print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
 print("=" * 58)
