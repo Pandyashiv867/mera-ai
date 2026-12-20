@@ -1370,3 +1370,2631 @@ Sawal: 30 ka dugna kitna hai?
 Jawab: 30 ka dugna 60 hai.
 Sawal: 30 ka aadha kitna hai?
 Jawab: 30 ka aadha 15 hai.
+Sawal: 21 guna 1 kitna hota hai?
+Jawab: 21 guna 1 barabar 21 hota hai.
+Sawal: 21 guna 2 kitna hota hai?
+Jawab: 21 guna 2 barabar 42 hota hai.
+Sawal: 21 guna 3 kitna hota hai?
+Jawab: 21 guna 3 barabar 63 hota hai.
+Sawal: 21 guna 4 kitna hota hai?
+Jawab: 21 guna 4 barabar 84 hota hai.
+Sawal: 21 guna 5 kitna hota hai?
+Jawab: 21 guna 5 barabar 105 hota hai.
+Sawal: 21 guna 6 kitna hota hai?
+Jawab: 21 guna 6 barabar 126 hota hai.
+Sawal: 21 guna 7 kitna hota hai?
+Jawab: 21 guna 7 barabar 147 hota hai.
+Sawal: 21 guna 8 kitna hota hai?
+Jawab: 21 guna 8 barabar 168 hota hai.
+Sawal: 21 guna 9 kitna hota hai?
+Jawab: 21 guna 9 barabar 189 hota hai.
+Sawal: 21 guna 10 kitna hota hai?
+Jawab: 21 guna 10 barabar 210 hota hai.
+Sawal: 22 guna 1 kitna hota hai?
+Jawab: 22 guna 1 barabar 22 hota hai.
+Sawal: 22 guna 2 kitna hota hai?
+Jawab: 22 guna 2 barabar 44 hota hai.
+Sawal: 22 guna 3 kitna hota hai?
+Jawab: 22 guna 3 barabar 66 hota hai.
+Sawal: 22 guna 4 kitna hota hai?
+Jawab: 22 guna 4 barabar 88 hota hai.
+Sawal: 22 guna 5 kitna hota hai?
+Jawab: 22 guna 5 barabar 110 hota hai.
+Sawal: 22 guna 6 kitna hota hai?
+Jawab: 22 guna 6 barabar 132 hota hai.
+Sawal: 22 guna 7 kitna hota hai?
+Jawab: 22 guna 7 barabar 154 hota hai.
+Sawal: 22 guna 8 kitna hota hai?
+Jawab: 22 guna 8 barabar 176 hota hai.
+Sawal: 22 guna 9 kitna hota hai?
+Jawab: 22 guna 9 barabar 198 hota hai.
+Sawal: 22 guna 10 kitna hota hai?
+Jawab: 22 guna 10 barabar 220 hota hai.
+Sawal: 23 guna 1 kitna hota hai?
+Jawab: 23 guna 1 barabar 23 hota hai.
+Sawal: 23 guna 2 kitna hota hai?
+Jawab: 23 guna 2 barabar 46 hota hai.
+Sawal: 23 guna 3 kitna hota hai?
+Jawab: 23 guna 3 barabar 69 hota hai.
+Sawal: 23 guna 4 kitna hota hai?
+Jawab: 23 guna 4 barabar 92 hota hai.
+Sawal: 23 guna 5 kitna hota hai?
+Jawab: 23 guna 5 barabar 115 hota hai.
+Sawal: 23 guna 6 kitna hota hai?
+Jawab: 23 guna 6 barabar 138 hota hai.
+Sawal: 23 guna 7 kitna hota hai?
+Jawab: 23 guna 7 barabar 161 hota hai.
+Sawal: 23 guna 8 kitna hota hai?
+Jawab: 23 guna 8 barabar 184 hota hai.
+Sawal: 23 guna 9 kitna hota hai?
+Jawab: 23 guna 9 barabar 207 hota hai.
+Sawal: 23 guna 10 kitna hota hai?
+Jawab: 23 guna 10 barabar 230 hota hai.
+Sawal: 24 guna 1 kitna hota hai?
+Jawab: 24 guna 1 barabar 24 hota hai.
+Sawal: 24 guna 2 kitna hota hai?
+Jawab: 24 guna 2 barabar 48 hota hai.
+Sawal: 24 guna 3 kitna hota hai?
+Jawab: 24 guna 3 barabar 72 hota hai.
+Sawal: 24 guna 4 kitna hota hai?
+Jawab: 24 guna 4 barabar 96 hota hai.
+Sawal: 24 guna 5 kitna hota hai?
+Jawab: 24 guna 5 barabar 120 hota hai.
+Sawal: 24 guna 6 kitna hota hai?
+Jawab: 24 guna 6 barabar 144 hota hai.
+Sawal: 24 guna 7 kitna hota hai?
+Jawab: 24 guna 7 barabar 168 hota hai.
+Sawal: 24 guna 8 kitna hota hai?
+Jawab: 24 guna 8 barabar 192 hota hai.
+Sawal: 24 guna 9 kitna hota hai?
+Jawab: 24 guna 9 barabar 216 hota hai.
+Sawal: 24 guna 10 kitna hota hai?
+Jawab: 24 guna 10 barabar 240 hota hai.
+Sawal: 25 guna 1 kitna hota hai?
+Jawab: 25 guna 1 barabar 25 hota hai.
+Sawal: 25 guna 2 kitna hota hai?
+Jawab: 25 guna 2 barabar 50 hota hai.
+Sawal: 25 guna 3 kitna hota hai?
+Jawab: 25 guna 3 barabar 75 hota hai.
+Sawal: 25 guna 4 kitna hota hai?
+Jawab: 25 guna 4 barabar 100 hota hai.
+Sawal: 25 guna 5 kitna hota hai?
+Jawab: 25 guna 5 barabar 125 hota hai.
+Sawal: 25 guna 6 kitna hota hai?
+Jawab: 25 guna 6 barabar 150 hota hai.
+Sawal: 25 guna 7 kitna hota hai?
+Jawab: 25 guna 7 barabar 175 hota hai.
+Sawal: 25 guna 8 kitna hota hai?
+Jawab: 25 guna 8 barabar 200 hota hai.
+Sawal: 25 guna 9 kitna hota hai?
+Jawab: 25 guna 9 barabar 225 hota hai.
+Sawal: 25 guna 10 kitna hota hai?
+Jawab: 25 guna 10 barabar 250 hota hai.
+Sawal: 26 guna 1 kitna hota hai?
+Jawab: 26 guna 1 barabar 26 hota hai.
+Sawal: 26 guna 2 kitna hota hai?
+Jawab: 26 guna 2 barabar 52 hota hai.
+Sawal: 26 guna 3 kitna hota hai?
+Jawab: 26 guna 3 barabar 78 hota hai.
+Sawal: 26 guna 4 kitna hota hai?
+Jawab: 26 guna 4 barabar 104 hota hai.
+Sawal: 26 guna 5 kitna hota hai?
+Jawab: 26 guna 5 barabar 130 hota hai.
+Sawal: 26 guna 6 kitna hota hai?
+Jawab: 26 guna 6 barabar 156 hota hai.
+Sawal: 26 guna 7 kitna hota hai?
+Jawab: 26 guna 7 barabar 182 hota hai.
+Sawal: 26 guna 8 kitna hota hai?
+Jawab: 26 guna 8 barabar 208 hota hai.
+Sawal: 26 guna 9 kitna hota hai?
+Jawab: 26 guna 9 barabar 234 hota hai.
+Sawal: 26 guna 10 kitna hota hai?
+Jawab: 26 guna 10 barabar 260 hota hai.
+Sawal: 27 guna 1 kitna hota hai?
+Jawab: 27 guna 1 barabar 27 hota hai.
+Sawal: 27 guna 2 kitna hota hai?
+Jawab: 27 guna 2 barabar 54 hota hai.
+Sawal: 27 guna 3 kitna hota hai?
+Jawab: 27 guna 3 barabar 81 hota hai.
+Sawal: 27 guna 4 kitna hota hai?
+Jawab: 27 guna 4 barabar 108 hota hai.
+Sawal: 27 guna 5 kitna hota hai?
+Jawab: 27 guna 5 barabar 135 hota hai.
+Sawal: 27 guna 6 kitna hota hai?
+Jawab: 27 guna 6 barabar 162 hota hai.
+Sawal: 27 guna 7 kitna hota hai?
+Jawab: 27 guna 7 barabar 189 hota hai.
+Sawal: 27 guna 8 kitna hota hai?
+Jawab: 27 guna 8 barabar 216 hota hai.
+Sawal: 27 guna 9 kitna hota hai?
+Jawab: 27 guna 9 barabar 243 hota hai.
+Sawal: 27 guna 10 kitna hota hai?
+Jawab: 27 guna 10 barabar 270 hota hai.
+Sawal: 28 guna 1 kitna hota hai?
+Jawab: 28 guna 1 barabar 28 hota hai.
+Sawal: 28 guna 2 kitna hota hai?
+Jawab: 28 guna 2 barabar 56 hota hai.
+Sawal: 28 guna 3 kitna hota hai?
+Jawab: 28 guna 3 barabar 84 hota hai.
+Sawal: 28 guna 4 kitna hota hai?
+Jawab: 28 guna 4 barabar 112 hota hai.
+Sawal: 28 guna 5 kitna hota hai?
+Jawab: 28 guna 5 barabar 140 hota hai.
+Sawal: 28 guna 6 kitna hota hai?
+Jawab: 28 guna 6 barabar 168 hota hai.
+Sawal: 28 guna 7 kitna hota hai?
+Jawab: 28 guna 7 barabar 196 hota hai.
+Sawal: 28 guna 8 kitna hota hai?
+Jawab: 28 guna 8 barabar 224 hota hai.
+Sawal: 28 guna 9 kitna hota hai?
+Jawab: 28 guna 9 barabar 252 hota hai.
+Sawal: 28 guna 10 kitna hota hai?
+Jawab: 28 guna 10 barabar 280 hota hai.
+Sawal: 29 guna 1 kitna hota hai?
+Jawab: 29 guna 1 barabar 29 hota hai.
+Sawal: 29 guna 2 kitna hota hai?
+Jawab: 29 guna 2 barabar 58 hota hai.
+Sawal: 29 guna 3 kitna hota hai?
+Jawab: 29 guna 3 barabar 87 hota hai.
+Sawal: 29 guna 4 kitna hota hai?
+Jawab: 29 guna 4 barabar 116 hota hai.
+Sawal: 29 guna 5 kitna hota hai?
+Jawab: 29 guna 5 barabar 145 hota hai.
+Sawal: 29 guna 6 kitna hota hai?
+Jawab: 29 guna 6 barabar 174 hota hai.
+Sawal: 29 guna 7 kitna hota hai?
+Jawab: 29 guna 7 barabar 203 hota hai.
+Sawal: 29 guna 8 kitna hota hai?
+Jawab: 29 guna 8 barabar 232 hota hai.
+Sawal: 29 guna 9 kitna hota hai?
+Jawab: 29 guna 9 barabar 261 hota hai.
+Sawal: 29 guna 10 kitna hota hai?
+Jawab: 29 guna 10 barabar 290 hota hai.
+Sawal: 30 guna 1 kitna hota hai?
+Jawab: 30 guna 1 barabar 30 hota hai.
+Sawal: 30 guna 2 kitna hota hai?
+Jawab: 30 guna 2 barabar 60 hota hai.
+Sawal: 30 guna 3 kitna hota hai?
+Jawab: 30 guna 3 barabar 90 hota hai.
+Sawal: 30 guna 4 kitna hota hai?
+Jawab: 30 guna 4 barabar 120 hota hai.
+Sawal: 30 guna 5 kitna hota hai?
+Jawab: 30 guna 5 barabar 150 hota hai.
+Sawal: 30 guna 6 kitna hota hai?
+Jawab: 30 guna 6 barabar 180 hota hai.
+Sawal: 30 guna 7 kitna hota hai?
+Jawab: 30 guna 7 barabar 210 hota hai.
+Sawal: 30 guna 8 kitna hota hai?
+Jawab: 30 guna 8 barabar 240 hota hai.
+Sawal: 30 guna 9 kitna hota hai?
+Jawab: 30 guna 9 barabar 270 hota hai.
+Sawal: 30 guna 10 kitna hota hai?
+Jawab: 30 guna 10 barabar 300 hota hai.
+Sawal: 31 guna 1 kitna hota hai?
+Jawab: 31 guna 1 barabar 31 hota hai.
+Sawal: 31 guna 2 kitna hota hai?
+Jawab: 31 guna 2 barabar 62 hota hai.
+Sawal: 31 guna 3 kitna hota hai?
+Jawab: 31 guna 3 barabar 93 hota hai.
+Sawal: 31 guna 4 kitna hota hai?
+Jawab: 31 guna 4 barabar 124 hota hai.
+Sawal: 31 guna 5 kitna hota hai?
+Jawab: 31 guna 5 barabar 155 hota hai.
+Sawal: 31 guna 6 kitna hota hai?
+Jawab: 31 guna 6 barabar 186 hota hai.
+Sawal: 31 guna 7 kitna hota hai?
+Jawab: 31 guna 7 barabar 217 hota hai.
+Sawal: 31 guna 8 kitna hota hai?
+Jawab: 31 guna 8 barabar 248 hota hai.
+Sawal: 31 guna 9 kitna hota hai?
+Jawab: 31 guna 9 barabar 279 hota hai.
+Sawal: 31 guna 10 kitna hota hai?
+Jawab: 31 guna 10 barabar 310 hota hai.
+Sawal: 32 guna 1 kitna hota hai?
+Jawab: 32 guna 1 barabar 32 hota hai.
+Sawal: 32 guna 2 kitna hota hai?
+Jawab: 32 guna 2 barabar 64 hota hai.
+Sawal: 32 guna 3 kitna hota hai?
+Jawab: 32 guna 3 barabar 96 hota hai.
+Sawal: 32 guna 4 kitna hota hai?
+Jawab: 32 guna 4 barabar 128 hota hai.
+Sawal: 32 guna 5 kitna hota hai?
+Jawab: 32 guna 5 barabar 160 hota hai.
+Sawal: 32 guna 6 kitna hota hai?
+Jawab: 32 guna 6 barabar 192 hota hai.
+Sawal: 32 guna 7 kitna hota hai?
+Jawab: 32 guna 7 barabar 224 hota hai.
+Sawal: 32 guna 8 kitna hota hai?
+Jawab: 32 guna 8 barabar 256 hota hai.
+Sawal: 32 guna 9 kitna hota hai?
+Jawab: 32 guna 9 barabar 288 hota hai.
+Sawal: 32 guna 10 kitna hota hai?
+Jawab: 32 guna 10 barabar 320 hota hai.
+Sawal: 33 guna 1 kitna hota hai?
+Jawab: 33 guna 1 barabar 33 hota hai.
+Sawal: 33 guna 2 kitna hota hai?
+Jawab: 33 guna 2 barabar 66 hota hai.
+Sawal: 33 guna 3 kitna hota hai?
+Jawab: 33 guna 3 barabar 99 hota hai.
+Sawal: 33 guna 4 kitna hota hai?
+Jawab: 33 guna 4 barabar 132 hota hai.
+Sawal: 33 guna 5 kitna hota hai?
+Jawab: 33 guna 5 barabar 165 hota hai.
+Sawal: 33 guna 6 kitna hota hai?
+Jawab: 33 guna 6 barabar 198 hota hai.
+Sawal: 33 guna 7 kitna hota hai?
+Jawab: 33 guna 7 barabar 231 hota hai.
+Sawal: 33 guna 8 kitna hota hai?
+Jawab: 33 guna 8 barabar 264 hota hai.
+Sawal: 33 guna 9 kitna hota hai?
+Jawab: 33 guna 9 barabar 297 hota hai.
+Sawal: 33 guna 10 kitna hota hai?
+Jawab: 33 guna 10 barabar 330 hota hai.
+Sawal: 34 guna 1 kitna hota hai?
+Jawab: 34 guna 1 barabar 34 hota hai.
+Sawal: 34 guna 2 kitna hota hai?
+Jawab: 34 guna 2 barabar 68 hota hai.
+Sawal: 34 guna 3 kitna hota hai?
+Jawab: 34 guna 3 barabar 102 hota hai.
+Sawal: 34 guna 4 kitna hota hai?
+Jawab: 34 guna 4 barabar 136 hota hai.
+Sawal: 34 guna 5 kitna hota hai?
+Jawab: 34 guna 5 barabar 170 hota hai.
+Sawal: 34 guna 6 kitna hota hai?
+Jawab: 34 guna 6 barabar 204 hota hai.
+Sawal: 34 guna 7 kitna hota hai?
+Jawab: 34 guna 7 barabar 238 hota hai.
+Sawal: 34 guna 8 kitna hota hai?
+Jawab: 34 guna 8 barabar 272 hota hai.
+Sawal: 34 guna 9 kitna hota hai?
+Jawab: 34 guna 9 barabar 306 hota hai.
+Sawal: 34 guna 10 kitna hota hai?
+Jawab: 34 guna 10 barabar 340 hota hai.
+Sawal: 35 guna 1 kitna hota hai?
+Jawab: 35 guna 1 barabar 35 hota hai.
+Sawal: 35 guna 2 kitna hota hai?
+Jawab: 35 guna 2 barabar 70 hota hai.
+Sawal: 35 guna 3 kitna hota hai?
+Jawab: 35 guna 3 barabar 105 hota hai.
+Sawal: 35 guna 4 kitna hota hai?
+Jawab: 35 guna 4 barabar 140 hota hai.
+Sawal: 35 guna 5 kitna hota hai?
+Jawab: 35 guna 5 barabar 175 hota hai.
+Sawal: 35 guna 6 kitna hota hai?
+Jawab: 35 guna 6 barabar 210 hota hai.
+Sawal: 35 guna 7 kitna hota hai?
+Jawab: 35 guna 7 barabar 245 hota hai.
+Sawal: 35 guna 8 kitna hota hai?
+Jawab: 35 guna 8 barabar 280 hota hai.
+Sawal: 35 guna 9 kitna hota hai?
+Jawab: 35 guna 9 barabar 315 hota hai.
+Sawal: 35 guna 10 kitna hota hai?
+Jawab: 35 guna 10 barabar 350 hota hai.
+Sawal: 36 guna 1 kitna hota hai?
+Jawab: 36 guna 1 barabar 36 hota hai.
+Sawal: 36 guna 2 kitna hota hai?
+Jawab: 36 guna 2 barabar 72 hota hai.
+Sawal: 36 guna 3 kitna hota hai?
+Jawab: 36 guna 3 barabar 108 hota hai.
+Sawal: 36 guna 4 kitna hota hai?
+Jawab: 36 guna 4 barabar 144 hota hai.
+Sawal: 36 guna 5 kitna hota hai?
+Jawab: 36 guna 5 barabar 180 hota hai.
+Sawal: 36 guna 6 kitna hota hai?
+Jawab: 36 guna 6 barabar 216 hota hai.
+Sawal: 36 guna 7 kitna hota hai?
+Jawab: 36 guna 7 barabar 252 hota hai.
+Sawal: 36 guna 8 kitna hota hai?
+Jawab: 36 guna 8 barabar 288 hota hai.
+Sawal: 36 guna 9 kitna hota hai?
+Jawab: 36 guna 9 barabar 324 hota hai.
+Sawal: 36 guna 10 kitna hota hai?
+Jawab: 36 guna 10 barabar 360 hota hai.
+Sawal: 37 guna 1 kitna hota hai?
+Jawab: 37 guna 1 barabar 37 hota hai.
+Sawal: 37 guna 2 kitna hota hai?
+Jawab: 37 guna 2 barabar 74 hota hai.
+Sawal: 37 guna 3 kitna hota hai?
+Jawab: 37 guna 3 barabar 111 hota hai.
+Sawal: 37 guna 4 kitna hota hai?
+Jawab: 37 guna 4 barabar 148 hota hai.
+Sawal: 37 guna 5 kitna hota hai?
+Jawab: 37 guna 5 barabar 185 hota hai.
+Sawal: 37 guna 6 kitna hota hai?
+Jawab: 37 guna 6 barabar 222 hota hai.
+Sawal: 37 guna 7 kitna hota hai?
+Jawab: 37 guna 7 barabar 259 hota hai.
+Sawal: 37 guna 8 kitna hota hai?
+Jawab: 37 guna 8 barabar 296 hota hai.
+Sawal: 37 guna 9 kitna hota hai?
+Jawab: 37 guna 9 barabar 333 hota hai.
+Sawal: 37 guna 10 kitna hota hai?
+Jawab: 37 guna 10 barabar 370 hota hai.
+Sawal: 38 guna 1 kitna hota hai?
+Jawab: 38 guna 1 barabar 38 hota hai.
+Sawal: 38 guna 2 kitna hota hai?
+Jawab: 38 guna 2 barabar 76 hota hai.
+Sawal: 38 guna 3 kitna hota hai?
+Jawab: 38 guna 3 barabar 114 hota hai.
+Sawal: 38 guna 4 kitna hota hai?
+Jawab: 38 guna 4 barabar 152 hota hai.
+Sawal: 38 guna 5 kitna hota hai?
+Jawab: 38 guna 5 barabar 190 hota hai.
+Sawal: 38 guna 6 kitna hota hai?
+Jawab: 38 guna 6 barabar 228 hota hai.
+Sawal: 38 guna 7 kitna hota hai?
+Jawab: 38 guna 7 barabar 266 hota hai.
+Sawal: 38 guna 8 kitna hota hai?
+Jawab: 38 guna 8 barabar 304 hota hai.
+Sawal: 38 guna 9 kitna hota hai?
+Jawab: 38 guna 9 barabar 342 hota hai.
+Sawal: 38 guna 10 kitna hota hai?
+Jawab: 38 guna 10 barabar 380 hota hai.
+Sawal: 39 guna 1 kitna hota hai?
+Jawab: 39 guna 1 barabar 39 hota hai.
+Sawal: 39 guna 2 kitna hota hai?
+Jawab: 39 guna 2 barabar 78 hota hai.
+Sawal: 39 guna 3 kitna hota hai?
+Jawab: 39 guna 3 barabar 117 hota hai.
+Sawal: 39 guna 4 kitna hota hai?
+Jawab: 39 guna 4 barabar 156 hota hai.
+Sawal: 39 guna 5 kitna hota hai?
+Jawab: 39 guna 5 barabar 195 hota hai.
+Sawal: 39 guna 6 kitna hota hai?
+Jawab: 39 guna 6 barabar 234 hota hai.
+Sawal: 39 guna 7 kitna hota hai?
+Jawab: 39 guna 7 barabar 273 hota hai.
+Sawal: 39 guna 8 kitna hota hai?
+Jawab: 39 guna 8 barabar 312 hota hai.
+Sawal: 39 guna 9 kitna hota hai?
+Jawab: 39 guna 9 barabar 351 hota hai.
+Sawal: 39 guna 10 kitna hota hai?
+Jawab: 39 guna 10 barabar 390 hota hai.
+Sawal: 40 guna 1 kitna hota hai?
+Jawab: 40 guna 1 barabar 40 hota hai.
+Sawal: 40 guna 2 kitna hota hai?
+Jawab: 40 guna 2 barabar 80 hota hai.
+Sawal: 40 guna 3 kitna hota hai?
+Jawab: 40 guna 3 barabar 120 hota hai.
+Sawal: 40 guna 4 kitna hota hai?
+Jawab: 40 guna 4 barabar 160 hota hai.
+Sawal: 40 guna 5 kitna hota hai?
+Jawab: 40 guna 5 barabar 200 hota hai.
+Sawal: 40 guna 6 kitna hota hai?
+Jawab: 40 guna 6 barabar 240 hota hai.
+Sawal: 40 guna 7 kitna hota hai?
+Jawab: 40 guna 7 barabar 280 hota hai.
+Sawal: 40 guna 8 kitna hota hai?
+Jawab: 40 guna 8 barabar 320 hota hai.
+Sawal: 40 guna 9 kitna hota hai?
+Jawab: 40 guna 9 barabar 360 hota hai.
+Sawal: 40 guna 10 kitna hota hai?
+Jawab: 40 guna 10 barabar 400 hota hai.
+Sawal: 11 jod 10 kitna hota hai?
+Jawab: 11 jod 10 barabar 21 hota hai.
+Sawal: 11 ghata 10 kitna hota hai?
+Jawab: 11 ghata 10 barabar 1 hota hai.
+Sawal: 12 jod 10 kitna hota hai?
+Jawab: 12 jod 10 barabar 22 hota hai.
+Sawal: 12 ghata 10 kitna hota hai?
+Jawab: 12 ghata 10 barabar 2 hota hai.
+Sawal: 13 jod 10 kitna hota hai?
+Jawab: 13 jod 10 barabar 23 hota hai.
+Sawal: 13 ghata 10 kitna hota hai?
+Jawab: 13 ghata 10 barabar 3 hota hai.
+Sawal: 14 jod 10 kitna hota hai?
+Jawab: 14 jod 10 barabar 24 hota hai.
+Sawal: 14 ghata 10 kitna hota hai?
+Jawab: 14 ghata 10 barabar 4 hota hai.
+Sawal: 16 jod 10 kitna hota hai?
+Jawab: 16 jod 10 barabar 26 hota hai.
+Sawal: 16 ghata 10 kitna hota hai?
+Jawab: 16 ghata 10 barabar 6 hota hai.
+Sawal: 17 jod 10 kitna hota hai?
+Jawab: 17 jod 10 barabar 27 hota hai.
+Sawal: 17 ghata 10 kitna hota hai?
+Jawab: 17 ghata 10 barabar 7 hota hai.
+Sawal: 18 jod 10 kitna hota hai?
+Jawab: 18 jod 10 barabar 28 hota hai.
+Sawal: 18 ghata 10 kitna hota hai?
+Jawab: 18 ghata 10 barabar 8 hota hai.
+Sawal: 19 jod 10 kitna hota hai?
+Jawab: 19 jod 10 barabar 29 hota hai.
+Sawal: 19 ghata 10 kitna hota hai?
+Jawab: 19 ghata 10 barabar 9 hota hai.
+Sawal: 21 jod 10 kitna hota hai?
+Jawab: 21 jod 10 barabar 31 hota hai.
+Sawal: 21 ghata 10 kitna hota hai?
+Jawab: 21 ghata 10 barabar 11 hota hai.
+Sawal: 22 jod 10 kitna hota hai?
+Jawab: 22 jod 10 barabar 32 hota hai.
+Sawal: 22 ghata 10 kitna hota hai?
+Jawab: 22 ghata 10 barabar 12 hota hai.
+Sawal: 23 jod 10 kitna hota hai?
+Jawab: 23 jod 10 barabar 33 hota hai.
+Sawal: 23 ghata 10 kitna hota hai?
+Jawab: 23 ghata 10 barabar 13 hota hai.
+Sawal: 24 jod 10 kitna hota hai?
+Jawab: 24 jod 10 barabar 34 hota hai.
+Sawal: 24 ghata 10 kitna hota hai?
+Jawab: 24 ghata 10 barabar 14 hota hai.
+Sawal: 26 jod 10 kitna hota hai?
+Jawab: 26 jod 10 barabar 36 hota hai.
+Sawal: 26 ghata 10 kitna hota hai?
+Jawab: 26 ghata 10 barabar 16 hota hai.
+Sawal: 27 jod 10 kitna hota hai?
+Jawab: 27 jod 10 barabar 37 hota hai.
+Sawal: 27 ghata 10 kitna hota hai?
+Jawab: 27 ghata 10 barabar 17 hota hai.
+Sawal: 28 jod 10 kitna hota hai?
+Jawab: 28 jod 10 barabar 38 hota hai.
+Sawal: 28 ghata 10 kitna hota hai?
+Jawab: 28 ghata 10 barabar 18 hota hai.
+Sawal: 29 jod 10 kitna hota hai?
+Jawab: 29 jod 10 barabar 39 hota hai.
+Sawal: 29 ghata 10 kitna hota hai?
+Jawab: 29 ghata 10 barabar 19 hota hai.
+Sawal: 31 jod 10 kitna hota hai?
+Jawab: 31 jod 10 barabar 41 hota hai.
+Sawal: 31 ghata 10 kitna hota hai?
+Jawab: 31 ghata 10 barabar 21 hota hai.
+Sawal: 32 jod 10 kitna hota hai?
+Jawab: 32 jod 10 barabar 42 hota hai.
+Sawal: 32 ghata 10 kitna hota hai?
+Jawab: 32 ghata 10 barabar 22 hota hai.
+Sawal: 33 jod 10 kitna hota hai?
+Jawab: 33 jod 10 barabar 43 hota hai.
+Sawal: 33 ghata 10 kitna hota hai?
+Jawab: 33 ghata 10 barabar 23 hota hai.
+Sawal: 34 jod 10 kitna hota hai?
+Jawab: 34 jod 10 barabar 44 hota hai.
+Sawal: 34 ghata 10 kitna hota hai?
+Jawab: 34 ghata 10 barabar 24 hota hai.
+Sawal: 36 jod 10 kitna hota hai?
+Jawab: 36 jod 10 barabar 46 hota hai.
+Sawal: 36 ghata 10 kitna hota hai?
+Jawab: 36 ghata 10 barabar 26 hota hai.
+Sawal: 37 jod 10 kitna hota hai?
+Jawab: 37 jod 10 barabar 47 hota hai.
+Sawal: 37 ghata 10 kitna hota hai?
+Jawab: 37 ghata 10 barabar 27 hota hai.
+Sawal: 38 jod 10 kitna hota hai?
+Jawab: 38 jod 10 barabar 48 hota hai.
+Sawal: 38 ghata 10 kitna hota hai?
+Jawab: 38 ghata 10 barabar 28 hota hai.
+Sawal: 39 jod 10 kitna hota hai?
+Jawab: 39 jod 10 barabar 49 hota hai.
+Sawal: 39 ghata 10 kitna hota hai?
+Jawab: 39 ghata 10 barabar 29 hota hai.
+Sawal: 41 jod 10 kitna hota hai?
+Jawab: 41 jod 10 barabar 51 hota hai.
+Sawal: 41 ghata 10 kitna hota hai?
+Jawab: 41 ghata 10 barabar 31 hota hai.
+Sawal: 42 jod 10 kitna hota hai?
+Jawab: 42 jod 10 barabar 52 hota hai.
+Sawal: 42 ghata 10 kitna hota hai?
+Jawab: 42 ghata 10 barabar 32 hota hai.
+Sawal: 43 jod 10 kitna hota hai?
+Jawab: 43 jod 10 barabar 53 hota hai.
+Sawal: 43 ghata 10 kitna hota hai?
+Jawab: 43 ghata 10 barabar 33 hota hai.
+Sawal: 44 jod 10 kitna hota hai?
+Jawab: 44 jod 10 barabar 54 hota hai.
+Sawal: 44 ghata 10 kitna hota hai?
+Jawab: 44 ghata 10 barabar 34 hota hai.
+Sawal: 46 jod 10 kitna hota hai?
+Jawab: 46 jod 10 barabar 56 hota hai.
+Sawal: 46 ghata 10 kitna hota hai?
+Jawab: 46 ghata 10 barabar 36 hota hai.
+Sawal: 47 jod 10 kitna hota hai?
+Jawab: 47 jod 10 barabar 57 hota hai.
+Sawal: 47 ghata 10 kitna hota hai?
+Jawab: 47 ghata 10 barabar 37 hota hai.
+Sawal: 48 jod 10 kitna hota hai?
+Jawab: 48 jod 10 barabar 58 hota hai.
+Sawal: 48 ghata 10 kitna hota hai?
+Jawab: 48 ghata 10 barabar 38 hota hai.
+Sawal: 49 jod 10 kitna hota hai?
+Jawab: 49 jod 10 barabar 59 hota hai.
+Sawal: 49 ghata 10 kitna hota hai?
+Jawab: 49 ghata 10 barabar 39 hota hai.
+Sawal: 51 jod 10 kitna hota hai?
+Jawab: 51 jod 10 barabar 61 hota hai.
+Sawal: 51 ghata 10 kitna hota hai?
+Jawab: 51 ghata 10 barabar 41 hota hai.
+Sawal: 52 jod 10 kitna hota hai?
+Jawab: 52 jod 10 barabar 62 hota hai.
+Sawal: 52 ghata 10 kitna hota hai?
+Jawab: 52 ghata 10 barabar 42 hota hai.
+Sawal: 53 jod 10 kitna hota hai?
+Jawab: 53 jod 10 barabar 63 hota hai.
+Sawal: 53 ghata 10 kitna hota hai?
+Jawab: 53 ghata 10 barabar 43 hota hai.
+Sawal: 54 jod 10 kitna hota hai?
+Jawab: 54 jod 10 barabar 64 hota hai.
+Sawal: 54 ghata 10 kitna hota hai?
+Jawab: 54 ghata 10 barabar 44 hota hai.
+Sawal: 55 jod 10 kitna hota hai?
+Jawab: 55 jod 10 barabar 65 hota hai.
+Sawal: 55 ghata 10 kitna hota hai?
+Jawab: 55 ghata 10 barabar 45 hota hai.
+Sawal: 56 jod 10 kitna hota hai?
+Jawab: 56 jod 10 barabar 66 hota hai.
+Sawal: 56 ghata 10 kitna hota hai?
+Jawab: 56 ghata 10 barabar 46 hota hai.
+Sawal: 57 jod 10 kitna hota hai?
+Jawab: 57 jod 10 barabar 67 hota hai.
+Sawal: 57 ghata 10 kitna hota hai?
+Jawab: 57 ghata 10 barabar 47 hota hai.
+Sawal: 58 jod 10 kitna hota hai?
+Jawab: 58 jod 10 barabar 68 hota hai.
+Sawal: 58 ghata 10 kitna hota hai?
+Jawab: 58 ghata 10 barabar 48 hota hai.
+Sawal: 59 jod 10 kitna hota hai?
+Jawab: 59 jod 10 barabar 69 hota hai.
+Sawal: 59 ghata 10 kitna hota hai?
+Jawab: 59 ghata 10 barabar 49 hota hai.
+Sawal: 60 jod 10 kitna hota hai?
+Jawab: 60 jod 10 barabar 70 hota hai.
+Sawal: 60 ghata 10 kitna hota hai?
+Jawab: 60 ghata 10 barabar 50 hota hai.
+Sawal: 61 jod 10 kitna hota hai?
+Jawab: 61 jod 10 barabar 71 hota hai.
+Sawal: 61 ghata 10 kitna hota hai?
+Jawab: 61 ghata 10 barabar 51 hota hai.
+Sawal: 62 jod 10 kitna hota hai?
+Jawab: 62 jod 10 barabar 72 hota hai.
+Sawal: 62 ghata 10 kitna hota hai?
+Jawab: 62 ghata 10 barabar 52 hota hai.
+Sawal: 63 jod 10 kitna hota hai?
+Jawab: 63 jod 10 barabar 73 hota hai.
+Sawal: 63 ghata 10 kitna hota hai?
+Jawab: 63 ghata 10 barabar 53 hota hai.
+Sawal: 64 jod 10 kitna hota hai?
+Jawab: 64 jod 10 barabar 74 hota hai.
+Sawal: 64 ghata 10 kitna hota hai?
+Jawab: 64 ghata 10 barabar 54 hota hai.
+Sawal: 65 jod 10 kitna hota hai?
+Jawab: 65 jod 10 barabar 75 hota hai.
+Sawal: 65 ghata 10 kitna hota hai?
+Jawab: 65 ghata 10 barabar 55 hota hai.
+Sawal: 66 jod 10 kitna hota hai?
+Jawab: 66 jod 10 barabar 76 hota hai.
+Sawal: 66 ghata 10 kitna hota hai?
+Jawab: 66 ghata 10 barabar 56 hota hai.
+Sawal: 67 jod 10 kitna hota hai?
+Jawab: 67 jod 10 barabar 77 hota hai.
+Sawal: 67 ghata 10 kitna hota hai?
+Jawab: 67 ghata 10 barabar 57 hota hai.
+Sawal: 68 jod 10 kitna hota hai?
+Jawab: 68 jod 10 barabar 78 hota hai.
+Sawal: 68 ghata 10 kitna hota hai?
+Jawab: 68 ghata 10 barabar 58 hota hai.
+Sawal: 69 jod 10 kitna hota hai?
+Jawab: 69 jod 10 barabar 79 hota hai.
+Sawal: 69 ghata 10 kitna hota hai?
+Jawab: 69 ghata 10 barabar 59 hota hai.
+Sawal: 70 jod 10 kitna hota hai?
+Jawab: 70 jod 10 barabar 80 hota hai.
+Sawal: 70 ghata 10 kitna hota hai?
+Jawab: 70 ghata 10 barabar 60 hota hai.
+Sawal: 71 jod 10 kitna hota hai?
+Jawab: 71 jod 10 barabar 81 hota hai.
+Sawal: 71 ghata 10 kitna hota hai?
+Jawab: 71 ghata 10 barabar 61 hota hai.
+Sawal: 72 jod 10 kitna hota hai?
+Jawab: 72 jod 10 barabar 82 hota hai.
+Sawal: 72 ghata 10 kitna hota hai?
+Jawab: 72 ghata 10 barabar 62 hota hai.
+Sawal: 73 jod 10 kitna hota hai?
+Jawab: 73 jod 10 barabar 83 hota hai.
+Sawal: 73 ghata 10 kitna hota hai?
+Jawab: 73 ghata 10 barabar 63 hota hai.
+Sawal: 74 jod 10 kitna hota hai?
+Jawab: 74 jod 10 barabar 84 hota hai.
+Sawal: 74 ghata 10 kitna hota hai?
+Jawab: 74 ghata 10 barabar 64 hota hai.
+Sawal: 75 jod 10 kitna hota hai?
+Jawab: 75 jod 10 barabar 85 hota hai.
+Sawal: 75 ghata 10 kitna hota hai?
+Jawab: 75 ghata 10 barabar 65 hota hai.
+Sawal: 76 jod 10 kitna hota hai?
+Jawab: 76 jod 10 barabar 86 hota hai.
+Sawal: 76 ghata 10 kitna hota hai?
+Jawab: 76 ghata 10 barabar 66 hota hai.
+Sawal: 77 jod 10 kitna hota hai?
+Jawab: 77 jod 10 barabar 87 hota hai.
+Sawal: 77 ghata 10 kitna hota hai?
+Jawab: 77 ghata 10 barabar 67 hota hai.
+Sawal: 78 jod 10 kitna hota hai?
+Jawab: 78 jod 10 barabar 88 hota hai.
+Sawal: 78 ghata 10 kitna hota hai?
+Jawab: 78 ghata 10 barabar 68 hota hai.
+Sawal: 79 jod 10 kitna hota hai?
+Jawab: 79 jod 10 barabar 89 hota hai.
+Sawal: 79 ghata 10 kitna hota hai?
+Jawab: 79 ghata 10 barabar 69 hota hai.
+Sawal: 80 jod 10 kitna hota hai?
+Jawab: 80 jod 10 barabar 90 hota hai.
+Sawal: 80 ghata 10 kitna hota hai?
+Jawab: 80 ghata 10 barabar 70 hota hai.
+Sawal: 81 jod 10 kitna hota hai?
+Jawab: 81 jod 10 barabar 91 hota hai.
+Sawal: 81 ghata 10 kitna hota hai?
+Jawab: 81 ghata 10 barabar 71 hota hai.
+Sawal: 82 jod 10 kitna hota hai?
+Jawab: 82 jod 10 barabar 92 hota hai.
+Sawal: 82 ghata 10 kitna hota hai?
+Jawab: 82 ghata 10 barabar 72 hota hai.
+Sawal: 83 jod 10 kitna hota hai?
+Jawab: 83 jod 10 barabar 93 hota hai.
+Sawal: 83 ghata 10 kitna hota hai?
+Jawab: 83 ghata 10 barabar 73 hota hai.
+Sawal: 84 jod 10 kitna hota hai?
+Jawab: 84 jod 10 barabar 94 hota hai.
+Sawal: 84 ghata 10 kitna hota hai?
+Jawab: 84 ghata 10 barabar 74 hota hai.
+Sawal: 85 jod 10 kitna hota hai?
+Jawab: 85 jod 10 barabar 95 hota hai.
+Sawal: 85 ghata 10 kitna hota hai?
+Jawab: 85 ghata 10 barabar 75 hota hai.
+Sawal: 86 jod 10 kitna hota hai?
+Jawab: 86 jod 10 barabar 96 hota hai.
+Sawal: 86 ghata 10 kitna hota hai?
+Jawab: 86 ghata 10 barabar 76 hota hai.
+Sawal: 87 jod 10 kitna hota hai?
+Jawab: 87 jod 10 barabar 97 hota hai.
+Sawal: 87 ghata 10 kitna hota hai?
+Jawab: 87 ghata 10 barabar 77 hota hai.
+Sawal: 88 jod 10 kitna hota hai?
+Jawab: 88 jod 10 barabar 98 hota hai.
+Sawal: 88 ghata 10 kitna hota hai?
+Jawab: 88 ghata 10 barabar 78 hota hai.
+Sawal: 89 jod 10 kitna hota hai?
+Jawab: 89 jod 10 barabar 99 hota hai.
+Sawal: 89 ghata 10 kitna hota hai?
+Jawab: 89 ghata 10 barabar 79 hota hai.
+Sawal: 90 jod 10 kitna hota hai?
+Jawab: 90 jod 10 barabar 100 hota hai.
+Sawal: 90 ghata 10 kitna hota hai?
+Jawab: 90 ghata 10 barabar 80 hota hai.
+Sawal: 91 jod 10 kitna hota hai?
+Jawab: 91 jod 10 barabar 101 hota hai.
+Sawal: 91 ghata 10 kitna hota hai?
+Jawab: 91 ghata 10 barabar 81 hota hai.
+Sawal: 92 jod 10 kitna hota hai?
+Jawab: 92 jod 10 barabar 102 hota hai.
+Sawal: 92 ghata 10 kitna hota hai?
+Jawab: 92 ghata 10 barabar 82 hota hai.
+Sawal: 93 jod 10 kitna hota hai?
+Jawab: 93 jod 10 barabar 103 hota hai.
+Sawal: 93 ghata 10 kitna hota hai?
+Jawab: 93 ghata 10 barabar 83 hota hai.
+Sawal: 94 jod 10 kitna hota hai?
+Jawab: 94 jod 10 barabar 104 hota hai.
+Sawal: 94 ghata 10 kitna hota hai?
+Jawab: 94 ghata 10 barabar 84 hota hai.
+Sawal: 95 jod 10 kitna hota hai?
+Jawab: 95 jod 10 barabar 105 hota hai.
+Sawal: 95 ghata 10 kitna hota hai?
+Jawab: 95 ghata 10 barabar 85 hota hai.
+Sawal: 96 jod 10 kitna hota hai?
+Jawab: 96 jod 10 barabar 106 hota hai.
+Sawal: 96 ghata 10 kitna hota hai?
+Jawab: 96 ghata 10 barabar 86 hota hai.
+Sawal: 97 jod 10 kitna hota hai?
+Jawab: 97 jod 10 barabar 107 hota hai.
+Sawal: 97 ghata 10 kitna hota hai?
+Jawab: 97 ghata 10 barabar 87 hota hai.
+Sawal: 98 jod 10 kitna hota hai?
+Jawab: 98 jod 10 barabar 108 hota hai.
+Sawal: 98 ghata 10 kitna hota hai?
+Jawab: 98 ghata 10 barabar 88 hota hai.
+Sawal: 99 jod 10 kitna hota hai?
+Jawab: 99 jod 10 barabar 109 hota hai.
+Sawal: 99 ghata 10 kitna hota hai?
+Jawab: 99 ghata 10 barabar 89 hota hai.
+Sawal: 100 jod 10 kitna hota hai?
+Jawab: 100 jod 10 barabar 110 hota hai.
+Sawal: 100 ghata 10 kitna hota hai?
+Jawab: 100 ghata 10 barabar 90 hota hai.
+Sawal: 51 ka varg kitna hai?
+Jawab: 51 ka varg 2601 hai.
+Sawal: 52 ka varg kitna hai?
+Jawab: 52 ka varg 2704 hai.
+Sawal: 53 ka varg kitna hai?
+Jawab: 53 ka varg 2809 hai.
+Sawal: 54 ka varg kitna hai?
+Jawab: 54 ka varg 2916 hai.
+Sawal: 55 ka varg kitna hai?
+Jawab: 55 ka varg 3025 hai.
+Sawal: 56 ka varg kitna hai?
+Jawab: 56 ka varg 3136 hai.
+Sawal: 57 ka varg kitna hai?
+Jawab: 57 ka varg 3249 hai.
+Sawal: 58 ka varg kitna hai?
+Jawab: 58 ka varg 3364 hai.
+Sawal: 59 ka varg kitna hai?
+Jawab: 59 ka varg 3481 hai.
+Sawal: 60 ka varg kitna hai?
+Jawab: 60 ka varg 3600 hai.
+Sawal: 61 ka varg kitna hai?
+Jawab: 61 ka varg 3721 hai.
+Sawal: 62 ka varg kitna hai?
+Jawab: 62 ka varg 3844 hai.
+Sawal: 63 ka varg kitna hai?
+Jawab: 63 ka varg 3969 hai.
+Sawal: 64 ka varg kitna hai?
+Jawab: 64 ka varg 4096 hai.
+Sawal: 65 ka varg kitna hai?
+Jawab: 65 ka varg 4225 hai.
+Sawal: 66 ka varg kitna hai?
+Jawab: 66 ka varg 4356 hai.
+Sawal: 67 ka varg kitna hai?
+Jawab: 67 ka varg 4489 hai.
+Sawal: 68 ka varg kitna hai?
+Jawab: 68 ka varg 4624 hai.
+Sawal: 69 ka varg kitna hai?
+Jawab: 69 ka varg 4761 hai.
+Sawal: 70 ka varg kitna hai?
+Jawab: 70 ka varg 4900 hai.
+Sawal: 71 ka varg kitna hai?
+Jawab: 71 ka varg 5041 hai.
+Sawal: 72 ka varg kitna hai?
+Jawab: 72 ka varg 5184 hai.
+Sawal: 73 ka varg kitna hai?
+Jawab: 73 ka varg 5329 hai.
+Sawal: 74 ka varg kitna hai?
+Jawab: 74 ka varg 5476 hai.
+Sawal: 75 ka varg kitna hai?
+Jawab: 75 ka varg 5625 hai.
+Sawal: 76 ka varg kitna hai?
+Jawab: 76 ka varg 5776 hai.
+Sawal: 77 ka varg kitna hai?
+Jawab: 77 ka varg 5929 hai.
+Sawal: 78 ka varg kitna hai?
+Jawab: 78 ka varg 6084 hai.
+Sawal: 79 ka varg kitna hai?
+Jawab: 79 ka varg 6241 hai.
+Sawal: 80 ka varg kitna hai?
+Jawab: 80 ka varg 6400 hai.
+Sawal: 81 ka varg kitna hai?
+Jawab: 81 ka varg 6561 hai.
+Sawal: 82 ka varg kitna hai?
+Jawab: 82 ka varg 6724 hai.
+Sawal: 83 ka varg kitna hai?
+Jawab: 83 ka varg 6889 hai.
+Sawal: 84 ka varg kitna hai?
+Jawab: 84 ka varg 7056 hai.
+Sawal: 85 ka varg kitna hai?
+Jawab: 85 ka varg 7225 hai.
+Sawal: 86 ka varg kitna hai?
+Jawab: 86 ka varg 7396 hai.
+Sawal: 87 ka varg kitna hai?
+Jawab: 87 ka varg 7569 hai.
+Sawal: 88 ka varg kitna hai?
+Jawab: 88 ka varg 7744 hai.
+Sawal: 89 ka varg kitna hai?
+Jawab: 89 ka varg 7921 hai.
+Sawal: 90 ka varg kitna hai?
+Jawab: 90 ka varg 8100 hai.
+Sawal: 91 ka varg kitna hai?
+Jawab: 91 ka varg 8281 hai.
+Sawal: 92 ka varg kitna hai?
+Jawab: 92 ka varg 8464 hai.
+Sawal: 93 ka varg kitna hai?
+Jawab: 93 ka varg 8649 hai.
+Sawal: 94 ka varg kitna hai?
+Jawab: 94 ka varg 8836 hai.
+Sawal: 95 ka varg kitna hai?
+Jawab: 95 ka varg 9025 hai.
+Sawal: 96 ka varg kitna hai?
+Jawab: 96 ka varg 9216 hai.
+Sawal: 97 ka varg kitna hai?
+Jawab: 97 ka varg 9409 hai.
+Sawal: 98 ka varg kitna hai?
+Jawab: 98 ka varg 9604 hai.
+Sawal: 99 ka varg kitna hai?
+Jawab: 99 ka varg 9801 hai.
+Sawal: 100 ka varg kitna hai?
+Jawab: 100 ka varg 10000 hai.
+Sawal: 1 ka ghan kitna hai?
+Jawab: 1 ka ghan 1 hai.
+Sawal: 2 ka ghan kitna hai?
+Jawab: 2 ka ghan 8 hai.
+Sawal: 3 ka ghan kitna hai?
+Jawab: 3 ka ghan 27 hai.
+Sawal: 4 ka ghan kitna hai?
+Jawab: 4 ka ghan 64 hai.
+Sawal: 5 ka ghan kitna hai?
+Jawab: 5 ka ghan 125 hai.
+Sawal: 6 ka ghan kitna hai?
+Jawab: 6 ka ghan 216 hai.
+Sawal: 7 ka ghan kitna hai?
+Jawab: 7 ka ghan 343 hai.
+Sawal: 8 ka ghan kitna hai?
+Jawab: 8 ka ghan 512 hai.
+Sawal: 9 ka ghan kitna hai?
+Jawab: 9 ka ghan 729 hai.
+Sawal: 10 ka ghan kitna hai?
+Jawab: 10 ka ghan 1000 hai.
+Sawal: 11 ka ghan kitna hai?
+Jawab: 11 ka ghan 1331 hai.
+Sawal: 12 ka ghan kitna hai?
+Jawab: 12 ka ghan 1728 hai.
+Sawal: 13 ka ghan kitna hai?
+Jawab: 13 ka ghan 2197 hai.
+Sawal: 14 ka ghan kitna hai?
+Jawab: 14 ka ghan 2744 hai.
+Sawal: 15 ka ghan kitna hai?
+Jawab: 15 ka ghan 3375 hai.
+Sawal: 16 ka ghan kitna hai?
+Jawab: 16 ka ghan 4096 hai.
+Sawal: 17 ka ghan kitna hai?
+Jawab: 17 ka ghan 4913 hai.
+Sawal: 18 ka ghan kitna hai?
+Jawab: 18 ka ghan 5832 hai.
+Sawal: 19 ka ghan kitna hai?
+Jawab: 19 ka ghan 6859 hai.
+Sawal: 20 ka ghan kitna hai?
+Jawab: 20 ka ghan 8000 hai.
+Sawal: 21 ka ghan kitna hai?
+Jawab: 21 ka ghan 9261 hai.
+Sawal: 22 ka ghan kitna hai?
+Jawab: 22 ka ghan 10648 hai.
+Sawal: 23 ka ghan kitna hai?
+Jawab: 23 ka ghan 12167 hai.
+Sawal: 24 ka ghan kitna hai?
+Jawab: 24 ka ghan 13824 hai.
+Sawal: 25 ka ghan kitna hai?
+Jawab: 25 ka ghan 15625 hai.
+Sawal: 26 ka ghan kitna hai?
+Jawab: 26 ka ghan 17576 hai.
+Sawal: 27 ka ghan kitna hai?
+Jawab: 27 ka ghan 19683 hai.
+Sawal: 28 ka ghan kitna hai?
+Jawab: 28 ka ghan 21952 hai.
+Sawal: 29 ka ghan kitna hai?
+Jawab: 29 ka ghan 24389 hai.
+Sawal: 30 ka ghan kitna hai?
+Jawab: 30 ka ghan 27000 hai.
+Sawal: Red ka matlab kya hai?
+Jawab: Red ka matlab laal hai.
+Sawal: Blue ka matlab kya hai?
+Jawab: Blue ka matlab neela hai.
+Sawal: Green ka matlab kya hai?
+Jawab: Green ka matlab hara hai.
+Sawal: Yellow ka matlab kya hai?
+Jawab: Yellow ka matlab peela hai.
+Sawal: Black ka matlab kya hai?
+Jawab: Black ka matlab kaala hai.
+Sawal: White ka matlab kya hai?
+Jawab: White ka matlab safed hai.
+Sawal: Hand ka matlab kya hai?
+Jawab: Hand ka matlab haath hai.
+Sawal: Eye ka matlab kya hai?
+Jawab: Eye ka matlab aankh hai.
+Sawal: Ear ka matlab kya hai?
+Jawab: Ear ka matlab kaan hai.
+Sawal: Nose ka matlab kya hai?
+Jawab: Nose ka matlab naak hai.
+Sawal: Mouth ka matlab kya hai?
+Jawab: Mouth ka matlab munh hai.
+Sawal: Head ka matlab kya hai?
+Jawab: Head ka matlab sir hai.
+Sawal: Leg ka matlab kya hai?
+Jawab: Leg ka matlab taang hai.
+Sawal: Heart ka matlab kya hai?
+Jawab: Heart ka matlab dil hai.
+Sawal: Blood ka matlab kya hai?
+Jawab: Blood ka matlab khoon hai.
+Sawal: Bone ka matlab kya hai?
+Jawab: Bone ka matlab haddi hai.
+Sawal: Hair ka matlab kya hai?
+Jawab: Hair ka matlab baal hai.
+Sawal: Tooth ka matlab kya hai?
+Jawab: Tooth ka matlab daant hai.
+Sawal: Tongue ka matlab kya hai?
+Jawab: Tongue ka matlab jeebh hai.
+Sawal: Neck ka matlab kya hai?
+Jawab: Neck ka matlab gardan hai.
+Sawal: Shoulder ka matlab kya hai?
+Jawab: Shoulder ka matlab kandha hai.
+Sawal: Finger ka matlab kya hai?
+Jawab: Finger ka matlab ungli hai.
+Sawal: Foot ka matlab kya hai?
+Jawab: Foot ka matlab pair hai.
+Sawal: Back ka matlab kya hai?
+Jawab: Back ka matlab peeth hai.
+Sawal: Chest ka matlab kya hai?
+Jawab: Chest ka matlab chhaati hai.
+Sawal: Stomach ka matlab kya hai?
+Jawab: Stomach ka matlab pet hai.
+Sawal: Brain ka matlab kya hai?
+Jawab: Brain ka matlab dimaag hai.
+Sawal: Skin ka matlab kya hai?
+Jawab: Skin ka matlab twacha hai.
+Sawal: Teacher ka matlab kya hai?
+Jawab: Teacher ka matlab shikshak hai.
+Sawal: Student ka matlab kya hai?
+Jawab: Student ka matlab vidyarthi hai.
+Sawal: Doctor ka matlab kya hai?
+Jawab: Doctor ka matlab doctor hai.
+Sawal: Farmer ka matlab kya hai?
+Jawab: Farmer ka matlab kisaan hai.
+Sawal: Driver ka matlab kya hai?
+Jawab: Driver ka matlab chaalak hai.
+Sawal: Cook ka matlab kya hai?
+Jawab: Cook ka matlab bawarchi hai.
+Sawal: Singer ka matlab kya hai?
+Jawab: Singer ka matlab gaayak hai.
+Sawal: Player ka matlab kya hai?
+Jawab: Player ka matlab khiladi hai.
+Sawal: Writer ka matlab kya hai?
+Jawab: Writer ka matlab lekhak hai.
+Sawal: Artist ka matlab kya hai?
+Jawab: Artist ka matlab kalaakaar hai.
+Sawal: Leader ka matlab kya hai?
+Jawab: Leader ka matlab neta hai.
+Sawal: Soldier ka matlab kya hai?
+Jawab: Soldier ka matlab sainik hai.
+Sawal: 41 guna 1 kitna hota hai?
+Jawab: 41 guna 1 barabar 41 hota hai.
+Sawal: 41 guna 2 kitna hota hai?
+Jawab: 41 guna 2 barabar 82 hota hai.
+Sawal: 41 guna 3 kitna hota hai?
+Jawab: 41 guna 3 barabar 123 hota hai.
+Sawal: 41 guna 4 kitna hota hai?
+Jawab: 41 guna 4 barabar 164 hota hai.
+Sawal: 41 guna 5 kitna hota hai?
+Jawab: 41 guna 5 barabar 205 hota hai.
+Sawal: 41 guna 6 kitna hota hai?
+Jawab: 41 guna 6 barabar 246 hota hai.
+Sawal: 41 guna 7 kitna hota hai?
+Jawab: 41 guna 7 barabar 287 hota hai.
+Sawal: 41 guna 8 kitna hota hai?
+Jawab: 41 guna 8 barabar 328 hota hai.
+Sawal: 41 guna 9 kitna hota hai?
+Jawab: 41 guna 9 barabar 369 hota hai.
+Sawal: 41 guna 10 kitna hota hai?
+Jawab: 41 guna 10 barabar 410 hota hai.
+Sawal: 42 guna 1 kitna hota hai?
+Jawab: 42 guna 1 barabar 42 hota hai.
+Sawal: 42 guna 2 kitna hota hai?
+Jawab: 42 guna 2 barabar 84 hota hai.
+Sawal: 42 guna 3 kitna hota hai?
+Jawab: 42 guna 3 barabar 126 hota hai.
+Sawal: 42 guna 4 kitna hota hai?
+Jawab: 42 guna 4 barabar 168 hota hai.
+Sawal: 42 guna 5 kitna hota hai?
+Jawab: 42 guna 5 barabar 210 hota hai.
+Sawal: 42 guna 6 kitna hota hai?
+Jawab: 42 guna 6 barabar 252 hota hai.
+Sawal: 42 guna 7 kitna hota hai?
+Jawab: 42 guna 7 barabar 294 hota hai.
+Sawal: 42 guna 8 kitna hota hai?
+Jawab: 42 guna 8 barabar 336 hota hai.
+Sawal: 42 guna 9 kitna hota hai?
+Jawab: 42 guna 9 barabar 378 hota hai.
+Sawal: 42 guna 10 kitna hota hai?
+Jawab: 42 guna 10 barabar 420 hota hai.
+Sawal: 43 guna 1 kitna hota hai?
+Jawab: 43 guna 1 barabar 43 hota hai.
+Sawal: 43 guna 2 kitna hota hai?
+Jawab: 43 guna 2 barabar 86 hota hai.
+Sawal: 43 guna 3 kitna hota hai?
+Jawab: 43 guna 3 barabar 129 hota hai.
+Sawal: 43 guna 4 kitna hota hai?
+Jawab: 43 guna 4 barabar 172 hota hai.
+Sawal: 43 guna 5 kitna hota hai?
+Jawab: 43 guna 5 barabar 215 hota hai.
+Sawal: 43 guna 6 kitna hota hai?
+Jawab: 43 guna 6 barabar 258 hota hai.
+Sawal: 43 guna 7 kitna hota hai?
+Jawab: 43 guna 7 barabar 301 hota hai.
+Sawal: 43 guna 8 kitna hota hai?
+Jawab: 43 guna 8 barabar 344 hota hai.
+Sawal: 43 guna 9 kitna hota hai?
+Jawab: 43 guna 9 barabar 387 hota hai.
+Sawal: 43 guna 10 kitna hota hai?
+Jawab: 43 guna 10 barabar 430 hota hai.
+Sawal: 44 guna 1 kitna hota hai?
+Jawab: 44 guna 1 barabar 44 hota hai.
+Sawal: 44 guna 2 kitna hota hai?
+Jawab: 44 guna 2 barabar 88 hota hai.
+Sawal: 44 guna 3 kitna hota hai?
+Jawab: 44 guna 3 barabar 132 hota hai.
+Sawal: 44 guna 4 kitna hota hai?
+Jawab: 44 guna 4 barabar 176 hota hai.
+Sawal: 44 guna 5 kitna hota hai?
+Jawab: 44 guna 5 barabar 220 hota hai.
+Sawal: 44 guna 6 kitna hota hai?
+Jawab: 44 guna 6 barabar 264 hota hai.
+Sawal: 44 guna 7 kitna hota hai?
+Jawab: 44 guna 7 barabar 308 hota hai.
+Sawal: 44 guna 8 kitna hota hai?
+Jawab: 44 guna 8 barabar 352 hota hai.
+Sawal: 44 guna 9 kitna hota hai?
+Jawab: 44 guna 9 barabar 396 hota hai.
+Sawal: 44 guna 10 kitna hota hai?
+Jawab: 44 guna 10 barabar 440 hota hai.
+Sawal: 45 guna 1 kitna hota hai?
+Jawab: 45 guna 1 barabar 45 hota hai.
+Sawal: 45 guna 2 kitna hota hai?
+Jawab: 45 guna 2 barabar 90 hota hai.
+Sawal: 45 guna 3 kitna hota hai?
+Jawab: 45 guna 3 barabar 135 hota hai.
+Sawal: 45 guna 4 kitna hota hai?
+Jawab: 45 guna 4 barabar 180 hota hai.
+Sawal: 45 guna 5 kitna hota hai?
+Jawab: 45 guna 5 barabar 225 hota hai.
+Sawal: 45 guna 6 kitna hota hai?
+Jawab: 45 guna 6 barabar 270 hota hai.
+Sawal: 45 guna 7 kitna hota hai?
+Jawab: 45 guna 7 barabar 315 hota hai.
+Sawal: 45 guna 8 kitna hota hai?
+Jawab: 45 guna 8 barabar 360 hota hai.
+Sawal: 45 guna 9 kitna hota hai?
+Jawab: 45 guna 9 barabar 405 hota hai.
+Sawal: 45 guna 10 kitna hota hai?
+Jawab: 45 guna 10 barabar 450 hota hai.
+Sawal: 46 guna 1 kitna hota hai?
+Jawab: 46 guna 1 barabar 46 hota hai.
+Sawal: 46 guna 2 kitna hota hai?
+Jawab: 46 guna 2 barabar 92 hota hai.
+Sawal: 46 guna 3 kitna hota hai?
+Jawab: 46 guna 3 barabar 138 hota hai.
+Sawal: 46 guna 4 kitna hota hai?
+Jawab: 46 guna 4 barabar 184 hota hai.
+Sawal: 46 guna 5 kitna hota hai?
+Jawab: 46 guna 5 barabar 230 hota hai.
+Sawal: 46 guna 6 kitna hota hai?
+Jawab: 46 guna 6 barabar 276 hota hai.
+Sawal: 46 guna 7 kitna hota hai?
+Jawab: 46 guna 7 barabar 322 hota hai.
+Sawal: 46 guna 8 kitna hota hai?
+Jawab: 46 guna 8 barabar 368 hota hai.
+Sawal: 46 guna 9 kitna hota hai?
+Jawab: 46 guna 9 barabar 414 hota hai.
+Sawal: 46 guna 10 kitna hota hai?
+Jawab: 46 guna 10 barabar 460 hota hai.
+Sawal: 47 guna 1 kitna hota hai?
+Jawab: 47 guna 1 barabar 47 hota hai.
+Sawal: 47 guna 2 kitna hota hai?
+Jawab: 47 guna 2 barabar 94 hota hai.
+Sawal: 47 guna 3 kitna hota hai?
+Jawab: 47 guna 3 barabar 141 hota hai.
+Sawal: 47 guna 4 kitna hota hai?
+Jawab: 47 guna 4 barabar 188 hota hai.
+Sawal: 47 guna 5 kitna hota hai?
+Jawab: 47 guna 5 barabar 235 hota hai.
+Sawal: 47 guna 6 kitna hota hai?
+Jawab: 47 guna 6 barabar 282 hota hai.
+Sawal: 47 guna 7 kitna hota hai?
+Jawab: 47 guna 7 barabar 329 hota hai.
+Sawal: 47 guna 8 kitna hota hai?
+Jawab: 47 guna 8 barabar 376 hota hai.
+Sawal: 47 guna 9 kitna hota hai?
+Jawab: 47 guna 9 barabar 423 hota hai.
+Sawal: 47 guna 10 kitna hota hai?
+Jawab: 47 guna 10 barabar 470 hota hai.
+Sawal: 48 guna 1 kitna hota hai?
+Jawab: 48 guna 1 barabar 48 hota hai.
+Sawal: 48 guna 2 kitna hota hai?
+Jawab: 48 guna 2 barabar 96 hota hai.
+Sawal: 48 guna 3 kitna hota hai?
+Jawab: 48 guna 3 barabar 144 hota hai.
+Sawal: 48 guna 4 kitna hota hai?
+Jawab: 48 guna 4 barabar 192 hota hai.
+Sawal: 48 guna 5 kitna hota hai?
+Jawab: 48 guna 5 barabar 240 hota hai.
+Sawal: 48 guna 6 kitna hota hai?
+Jawab: 48 guna 6 barabar 288 hota hai.
+Sawal: 48 guna 7 kitna hota hai?
+Jawab: 48 guna 7 barabar 336 hota hai.
+Sawal: 48 guna 8 kitna hota hai?
+Jawab: 48 guna 8 barabar 384 hota hai.
+Sawal: 48 guna 9 kitna hota hai?
+Jawab: 48 guna 9 barabar 432 hota hai.
+Sawal: 48 guna 10 kitna hota hai?
+Jawab: 48 guna 10 barabar 480 hota hai.
+Sawal: 49 guna 1 kitna hota hai?
+Jawab: 49 guna 1 barabar 49 hota hai.
+Sawal: 49 guna 2 kitna hota hai?
+Jawab: 49 guna 2 barabar 98 hota hai.
+Sawal: 49 guna 3 kitna hota hai?
+Jawab: 49 guna 3 barabar 147 hota hai.
+Sawal: 49 guna 4 kitna hota hai?
+Jawab: 49 guna 4 barabar 196 hota hai.
+Sawal: 49 guna 5 kitna hota hai?
+Jawab: 49 guna 5 barabar 245 hota hai.
+Sawal: 49 guna 6 kitna hota hai?
+Jawab: 49 guna 6 barabar 294 hota hai.
+Sawal: 49 guna 7 kitna hota hai?
+Jawab: 49 guna 7 barabar 343 hota hai.
+Sawal: 49 guna 8 kitna hota hai?
+Jawab: 49 guna 8 barabar 392 hota hai.
+Sawal: 49 guna 9 kitna hota hai?
+Jawab: 49 guna 9 barabar 441 hota hai.
+Sawal: 49 guna 10 kitna hota hai?
+Jawab: 49 guna 10 barabar 490 hota hai.
+Sawal: 50 guna 1 kitna hota hai?
+Jawab: 50 guna 1 barabar 50 hota hai.
+Sawal: 50 guna 2 kitna hota hai?
+Jawab: 50 guna 2 barabar 100 hota hai.
+Sawal: 50 guna 3 kitna hota hai?
+Jawab: 50 guna 3 barabar 150 hota hai.
+Sawal: 50 guna 4 kitna hota hai?
+Jawab: 50 guna 4 barabar 200 hota hai.
+Sawal: 50 guna 5 kitna hota hai?
+Jawab: 50 guna 5 barabar 250 hota hai.
+Sawal: 50 guna 6 kitna hota hai?
+Jawab: 50 guna 6 barabar 300 hota hai.
+Sawal: 50 guna 7 kitna hota hai?
+Jawab: 50 guna 7 barabar 350 hota hai.
+Sawal: 50 guna 8 kitna hota hai?
+Jawab: 50 guna 8 barabar 400 hota hai.
+Sawal: 50 guna 9 kitna hota hai?
+Jawab: 50 guna 9 barabar 450 hota hai.
+Sawal: 50 guna 10 kitna hota hai?
+Jawab: 50 guna 10 barabar 500 hota hai.
+Sawal: 51 guna 1 kitna hota hai?
+Jawab: 51 guna 1 barabar 51 hota hai.
+Sawal: 51 guna 2 kitna hota hai?
+Jawab: 51 guna 2 barabar 102 hota hai.
+Sawal: 51 guna 3 kitna hota hai?
+Jawab: 51 guna 3 barabar 153 hota hai.
+Sawal: 51 guna 4 kitna hota hai?
+Jawab: 51 guna 4 barabar 204 hota hai.
+Sawal: 51 guna 5 kitna hota hai?
+Jawab: 51 guna 5 barabar 255 hota hai.
+Sawal: 51 guna 6 kitna hota hai?
+Jawab: 51 guna 6 barabar 306 hota hai.
+Sawal: 51 guna 7 kitna hota hai?
+Jawab: 51 guna 7 barabar 357 hota hai.
+Sawal: 51 guna 8 kitna hota hai?
+Jawab: 51 guna 8 barabar 408 hota hai.
+Sawal: 51 guna 9 kitna hota hai?
+Jawab: 51 guna 9 barabar 459 hota hai.
+Sawal: 51 guna 10 kitna hota hai?
+Jawab: 51 guna 10 barabar 510 hota hai.
+Sawal: 52 guna 1 kitna hota hai?
+Jawab: 52 guna 1 barabar 52 hota hai.
+Sawal: 52 guna 2 kitna hota hai?
+Jawab: 52 guna 2 barabar 104 hota hai.
+Sawal: 52 guna 3 kitna hota hai?
+Jawab: 52 guna 3 barabar 156 hota hai.
+Sawal: 52 guna 4 kitna hota hai?
+Jawab: 52 guna 4 barabar 208 hota hai.
+Sawal: 52 guna 5 kitna hota hai?
+Jawab: 52 guna 5 barabar 260 hota hai.
+Sawal: 52 guna 6 kitna hota hai?
+Jawab: 52 guna 6 barabar 312 hota hai.
+Sawal: 52 guna 7 kitna hota hai?
+Jawab: 52 guna 7 barabar 364 hota hai.
+Sawal: 52 guna 8 kitna hota hai?
+Jawab: 52 guna 8 barabar 416 hota hai.
+Sawal: 52 guna 9 kitna hota hai?
+Jawab: 52 guna 9 barabar 468 hota hai.
+Sawal: 52 guna 10 kitna hota hai?
+Jawab: 52 guna 10 barabar 520 hota hai.
+Sawal: 53 guna 1 kitna hota hai?
+Jawab: 53 guna 1 barabar 53 hota hai.
+Sawal: 53 guna 2 kitna hota hai?
+Jawab: 53 guna 2 barabar 106 hota hai.
+Sawal: 53 guna 3 kitna hota hai?
+Jawab: 53 guna 3 barabar 159 hota hai.
+Sawal: 53 guna 4 kitna hota hai?
+Jawab: 53 guna 4 barabar 212 hota hai.
+Sawal: 53 guna 5 kitna hota hai?
+Jawab: 53 guna 5 barabar 265 hota hai.
+Sawal: 53 guna 6 kitna hota hai?
+Jawab: 53 guna 6 barabar 318 hota hai.
+Sawal: 53 guna 7 kitna hota hai?
+Jawab: 53 guna 7 barabar 371 hota hai.
+Sawal: 53 guna 8 kitna hota hai?
+Jawab: 53 guna 8 barabar 424 hota hai.
+Sawal: 53 guna 9 kitna hota hai?
+Jawab: 53 guna 9 barabar 477 hota hai.
+Sawal: 53 guna 10 kitna hota hai?
+Jawab: 53 guna 10 barabar 530 hota hai.
+Sawal: 54 guna 1 kitna hota hai?
+Jawab: 54 guna 1 barabar 54 hota hai.
+Sawal: 54 guna 2 kitna hota hai?
+Jawab: 54 guna 2 barabar 108 hota hai.
+Sawal: 54 guna 3 kitna hota hai?
+Jawab: 54 guna 3 barabar 162 hota hai.
+Sawal: 54 guna 4 kitna hota hai?
+Jawab: 54 guna 4 barabar 216 hota hai.
+Sawal: 54 guna 5 kitna hota hai?
+Jawab: 54 guna 5 barabar 270 hota hai.
+Sawal: 54 guna 6 kitna hota hai?
+Jawab: 54 guna 6 barabar 324 hota hai.
+Sawal: 54 guna 7 kitna hota hai?
+Jawab: 54 guna 7 barabar 378 hota hai.
+Sawal: 54 guna 8 kitna hota hai?
+Jawab: 54 guna 8 barabar 432 hota hai.
+Sawal: 54 guna 9 kitna hota hai?
+Jawab: 54 guna 9 barabar 486 hota hai.
+Sawal: 54 guna 10 kitna hota hai?
+Jawab: 54 guna 10 barabar 540 hota hai.
+Sawal: 55 guna 1 kitna hota hai?
+Jawab: 55 guna 1 barabar 55 hota hai.
+Sawal: 55 guna 2 kitna hota hai?
+Jawab: 55 guna 2 barabar 110 hota hai.
+Sawal: 55 guna 3 kitna hota hai?
+Jawab: 55 guna 3 barabar 165 hota hai.
+Sawal: 55 guna 4 kitna hota hai?
+Jawab: 55 guna 4 barabar 220 hota hai.
+Sawal: 55 guna 5 kitna hota hai?
+Jawab: 55 guna 5 barabar 275 hota hai.
+Sawal: 55 guna 6 kitna hota hai?
+Jawab: 55 guna 6 barabar 330 hota hai.
+Sawal: 55 guna 7 kitna hota hai?
+Jawab: 55 guna 7 barabar 385 hota hai.
+Sawal: 55 guna 8 kitna hota hai?
+Jawab: 55 guna 8 barabar 440 hota hai.
+Sawal: 55 guna 9 kitna hota hai?
+Jawab: 55 guna 9 barabar 495 hota hai.
+Sawal: 55 guna 10 kitna hota hai?
+Jawab: 55 guna 10 barabar 550 hota hai.
+Sawal: 56 guna 1 kitna hota hai?
+Jawab: 56 guna 1 barabar 56 hota hai.
+Sawal: 56 guna 2 kitna hota hai?
+Jawab: 56 guna 2 barabar 112 hota hai.
+Sawal: 56 guna 3 kitna hota hai?
+Jawab: 56 guna 3 barabar 168 hota hai.
+Sawal: 56 guna 4 kitna hota hai?
+Jawab: 56 guna 4 barabar 224 hota hai.
+Sawal: 56 guna 5 kitna hota hai?
+Jawab: 56 guna 5 barabar 280 hota hai.
+Sawal: 56 guna 6 kitna hota hai?
+Jawab: 56 guna 6 barabar 336 hota hai.
+Sawal: 56 guna 7 kitna hota hai?
+Jawab: 56 guna 7 barabar 392 hota hai.
+Sawal: 56 guna 8 kitna hota hai?
+Jawab: 56 guna 8 barabar 448 hota hai.
+Sawal: 56 guna 9 kitna hota hai?
+Jawab: 56 guna 9 barabar 504 hota hai.
+Sawal: 56 guna 10 kitna hota hai?
+Jawab: 56 guna 10 barabar 560 hota hai.
+Sawal: 57 guna 1 kitna hota hai?
+Jawab: 57 guna 1 barabar 57 hota hai.
+Sawal: 57 guna 2 kitna hota hai?
+Jawab: 57 guna 2 barabar 114 hota hai.
+Sawal: 57 guna 3 kitna hota hai?
+Jawab: 57 guna 3 barabar 171 hota hai.
+Sawal: 57 guna 4 kitna hota hai?
+Jawab: 57 guna 4 barabar 228 hota hai.
+Sawal: 57 guna 5 kitna hota hai?
+Jawab: 57 guna 5 barabar 285 hota hai.
+Sawal: 57 guna 6 kitna hota hai?
+Jawab: 57 guna 6 barabar 342 hota hai.
+Sawal: 57 guna 7 kitna hota hai?
+Jawab: 57 guna 7 barabar 399 hota hai.
+Sawal: 57 guna 8 kitna hota hai?
+Jawab: 57 guna 8 barabar 456 hota hai.
+Sawal: 57 guna 9 kitna hota hai?
+Jawab: 57 guna 9 barabar 513 hota hai.
+Sawal: 57 guna 10 kitna hota hai?
+Jawab: 57 guna 10 barabar 570 hota hai.
+Sawal: 58 guna 1 kitna hota hai?
+Jawab: 58 guna 1 barabar 58 hota hai.
+Sawal: 58 guna 2 kitna hota hai?
+Jawab: 58 guna 2 barabar 116 hota hai.
+Sawal: 58 guna 3 kitna hota hai?
+Jawab: 58 guna 3 barabar 174 hota hai.
+Sawal: 58 guna 4 kitna hota hai?
+Jawab: 58 guna 4 barabar 232 hota hai.
+Sawal: 58 guna 5 kitna hota hai?
+Jawab: 58 guna 5 barabar 290 hota hai.
+Sawal: 58 guna 6 kitna hota hai?
+Jawab: 58 guna 6 barabar 348 hota hai.
+Sawal: 58 guna 7 kitna hota hai?
+Jawab: 58 guna 7 barabar 406 hota hai.
+Sawal: 58 guna 8 kitna hota hai?
+Jawab: 58 guna 8 barabar 464 hota hai.
+Sawal: 58 guna 9 kitna hota hai?
+Jawab: 58 guna 9 barabar 522 hota hai.
+Sawal: 58 guna 10 kitna hota hai?
+Jawab: 58 guna 10 barabar 580 hota hai.
+Sawal: 59 guna 1 kitna hota hai?
+Jawab: 59 guna 1 barabar 59 hota hai.
+Sawal: 59 guna 2 kitna hota hai?
+Jawab: 59 guna 2 barabar 118 hota hai.
+Sawal: 59 guna 3 kitna hota hai?
+Jawab: 59 guna 3 barabar 177 hota hai.
+Sawal: 59 guna 4 kitna hota hai?
+Jawab: 59 guna 4 barabar 236 hota hai.
+Sawal: 59 guna 5 kitna hota hai?
+Jawab: 59 guna 5 barabar 295 hota hai.
+Sawal: 59 guna 6 kitna hota hai?
+Jawab: 59 guna 6 barabar 354 hota hai.
+Sawal: 59 guna 7 kitna hota hai?
+Jawab: 59 guna 7 barabar 413 hota hai.
+Sawal: 59 guna 8 kitna hota hai?
+Jawab: 59 guna 8 barabar 472 hota hai.
+Sawal: 59 guna 9 kitna hota hai?
+Jawab: 59 guna 9 barabar 531 hota hai.
+Sawal: 59 guna 10 kitna hota hai?
+Jawab: 59 guna 10 barabar 590 hota hai.
+Sawal: 60 guna 1 kitna hota hai?
+Jawab: 60 guna 1 barabar 60 hota hai.
+Sawal: 60 guna 2 kitna hota hai?
+Jawab: 60 guna 2 barabar 120 hota hai.
+Sawal: 60 guna 3 kitna hota hai?
+Jawab: 60 guna 3 barabar 180 hota hai.
+Sawal: 60 guna 4 kitna hota hai?
+Jawab: 60 guna 4 barabar 240 hota hai.
+Sawal: 60 guna 5 kitna hota hai?
+Jawab: 60 guna 5 barabar 300 hota hai.
+Sawal: 60 guna 6 kitna hota hai?
+Jawab: 60 guna 6 barabar 360 hota hai.
+Sawal: 60 guna 7 kitna hota hai?
+Jawab: 60 guna 7 barabar 420 hota hai.
+Sawal: 60 guna 8 kitna hota hai?
+Jawab: 60 guna 8 barabar 480 hota hai.
+Sawal: 60 guna 9 kitna hota hai?
+Jawab: 60 guna 9 barabar 540 hota hai.
+Sawal: 60 guna 10 kitna hota hai?
+Jawab: 60 guna 10 barabar 600 hota hai.
+Sawal: 61 guna 1 kitna hota hai?
+Jawab: 61 guna 1 barabar 61 hota hai.
+Sawal: 61 guna 2 kitna hota hai?
+Jawab: 61 guna 2 barabar 122 hota hai.
+Sawal: 61 guna 3 kitna hota hai?
+Jawab: 61 guna 3 barabar 183 hota hai.
+Sawal: 61 guna 4 kitna hota hai?
+Jawab: 61 guna 4 barabar 244 hota hai.
+Sawal: 61 guna 5 kitna hota hai?
+Jawab: 61 guna 5 barabar 305 hota hai.
+Sawal: 61 guna 6 kitna hota hai?
+Jawab: 61 guna 6 barabar 366 hota hai.
+Sawal: 61 guna 7 kitna hota hai?
+Jawab: 61 guna 7 barabar 427 hota hai.
+Sawal: 61 guna 8 kitna hota hai?
+Jawab: 61 guna 8 barabar 488 hota hai.
+Sawal: 61 guna 9 kitna hota hai?
+Jawab: 61 guna 9 barabar 549 hota hai.
+Sawal: 61 guna 10 kitna hota hai?
+Jawab: 61 guna 10 barabar 610 hota hai.
+Sawal: 62 guna 1 kitna hota hai?
+Jawab: 62 guna 1 barabar 62 hota hai.
+Sawal: 62 guna 2 kitna hota hai?
+Jawab: 62 guna 2 barabar 124 hota hai.
+Sawal: 62 guna 3 kitna hota hai?
+Jawab: 62 guna 3 barabar 186 hota hai.
+Sawal: 62 guna 4 kitna hota hai?
+Jawab: 62 guna 4 barabar 248 hota hai.
+Sawal: 62 guna 5 kitna hota hai?
+Jawab: 62 guna 5 barabar 310 hota hai.
+Sawal: 62 guna 6 kitna hota hai?
+Jawab: 62 guna 6 barabar 372 hota hai.
+Sawal: 62 guna 7 kitna hota hai?
+Jawab: 62 guna 7 barabar 434 hota hai.
+Sawal: 62 guna 8 kitna hota hai?
+Jawab: 62 guna 8 barabar 496 hota hai.
+Sawal: 62 guna 9 kitna hota hai?
+Jawab: 62 guna 9 barabar 558 hota hai.
+Sawal: 62 guna 10 kitna hota hai?
+Jawab: 62 guna 10 barabar 620 hota hai.
+Sawal: 63 guna 1 kitna hota hai?
+Jawab: 63 guna 1 barabar 63 hota hai.
+Sawal: 63 guna 2 kitna hota hai?
+Jawab: 63 guna 2 barabar 126 hota hai.
+Sawal: 63 guna 3 kitna hota hai?
+Jawab: 63 guna 3 barabar 189 hota hai.
+Sawal: 63 guna 4 kitna hota hai?
+Jawab: 63 guna 4 barabar 252 hota hai.
+Sawal: 63 guna 5 kitna hota hai?
+Jawab: 63 guna 5 barabar 315 hota hai.
+Sawal: 63 guna 6 kitna hota hai?
+Jawab: 63 guna 6 barabar 378 hota hai.
+Sawal: 63 guna 7 kitna hota hai?
+Jawab: 63 guna 7 barabar 441 hota hai.
+Sawal: 63 guna 8 kitna hota hai?
+Jawab: 63 guna 8 barabar 504 hota hai.
+Sawal: 63 guna 9 kitna hota hai?
+Jawab: 63 guna 9 barabar 567 hota hai.
+Sawal: 63 guna 10 kitna hota hai?
+Jawab: 63 guna 10 barabar 630 hota hai.
+Sawal: 64 guna 1 kitna hota hai?
+Jawab: 64 guna 1 barabar 64 hota hai.
+Sawal: 64 guna 2 kitna hota hai?
+Jawab: 64 guna 2 barabar 128 hota hai.
+Sawal: 64 guna 3 kitna hota hai?
+Jawab: 64 guna 3 barabar 192 hota hai.
+Sawal: 64 guna 4 kitna hota hai?
+Jawab: 64 guna 4 barabar 256 hota hai.
+Sawal: 64 guna 5 kitna hota hai?
+Jawab: 64 guna 5 barabar 320 hota hai.
+Sawal: 64 guna 6 kitna hota hai?
+Jawab: 64 guna 6 barabar 384 hota hai.
+Sawal: 64 guna 7 kitna hota hai?
+Jawab: 64 guna 7 barabar 448 hota hai.
+Sawal: 64 guna 8 kitna hota hai?
+Jawab: 64 guna 8 barabar 512 hota hai.
+Sawal: 64 guna 9 kitna hota hai?
+Jawab: 64 guna 9 barabar 576 hota hai.
+Sawal: 64 guna 10 kitna hota hai?
+Jawab: 64 guna 10 barabar 640 hota hai.
+Sawal: 65 guna 1 kitna hota hai?
+Jawab: 65 guna 1 barabar 65 hota hai.
+Sawal: 65 guna 2 kitna hota hai?
+Jawab: 65 guna 2 barabar 130 hota hai.
+Sawal: 65 guna 3 kitna hota hai?
+Jawab: 65 guna 3 barabar 195 hota hai.
+Sawal: 65 guna 4 kitna hota hai?
+Jawab: 65 guna 4 barabar 260 hota hai.
+Sawal: 65 guna 5 kitna hota hai?
+Jawab: 65 guna 5 barabar 325 hota hai.
+Sawal: 65 guna 6 kitna hota hai?
+Jawab: 65 guna 6 barabar 390 hota hai.
+Sawal: 65 guna 7 kitna hota hai?
+Jawab: 65 guna 7 barabar 455 hota hai.
+Sawal: 65 guna 8 kitna hota hai?
+Jawab: 65 guna 8 barabar 520 hota hai.
+Sawal: 65 guna 9 kitna hota hai?
+Jawab: 65 guna 9 barabar 585 hota hai.
+Sawal: 65 guna 10 kitna hota hai?
+Jawab: 65 guna 10 barabar 650 hota hai.
+Sawal: 66 guna 1 kitna hota hai?
+Jawab: 66 guna 1 barabar 66 hota hai.
+Sawal: 66 guna 2 kitna hota hai?
+Jawab: 66 guna 2 barabar 132 hota hai.
+Sawal: 66 guna 3 kitna hota hai?
+Jawab: 66 guna 3 barabar 198 hota hai.
+Sawal: 66 guna 4 kitna hota hai?
+Jawab: 66 guna 4 barabar 264 hota hai.
+Sawal: 66 guna 5 kitna hota hai?
+Jawab: 66 guna 5 barabar 330 hota hai.
+Sawal: 66 guna 6 kitna hota hai?
+Jawab: 66 guna 6 barabar 396 hota hai.
+Sawal: 66 guna 7 kitna hota hai?
+Jawab: 66 guna 7 barabar 462 hota hai.
+Sawal: 66 guna 8 kitna hota hai?
+Jawab: 66 guna 8 barabar 528 hota hai.
+Sawal: 66 guna 9 kitna hota hai?
+Jawab: 66 guna 9 barabar 594 hota hai.
+Sawal: 66 guna 10 kitna hota hai?
+Jawab: 66 guna 10 barabar 660 hota hai.
+Sawal: 67 guna 1 kitna hota hai?
+Jawab: 67 guna 1 barabar 67 hota hai.
+Sawal: 67 guna 2 kitna hota hai?
+Jawab: 67 guna 2 barabar 134 hota hai.
+Sawal: 67 guna 3 kitna hota hai?
+Jawab: 67 guna 3 barabar 201 hota hai.
+Sawal: 67 guna 4 kitna hota hai?
+Jawab: 67 guna 4 barabar 268 hota hai.
+Sawal: 67 guna 5 kitna hota hai?
+Jawab: 67 guna 5 barabar 335 hota hai.
+Sawal: 67 guna 6 kitna hota hai?
+Jawab: 67 guna 6 barabar 402 hota hai.
+Sawal: 67 guna 7 kitna hota hai?
+Jawab: 67 guna 7 barabar 469 hota hai.
+Sawal: 67 guna 8 kitna hota hai?
+Jawab: 67 guna 8 barabar 536 hota hai.
+Sawal: 67 guna 9 kitna hota hai?
+Jawab: 67 guna 9 barabar 603 hota hai.
+Sawal: 67 guna 10 kitna hota hai?
+Jawab: 67 guna 10 barabar 670 hota hai.
+Sawal: 68 guna 1 kitna hota hai?
+Jawab: 68 guna 1 barabar 68 hota hai.
+Sawal: 68 guna 2 kitna hota hai?
+Jawab: 68 guna 2 barabar 136 hota hai.
+Sawal: 68 guna 3 kitna hota hai?
+Jawab: 68 guna 3 barabar 204 hota hai.
+Sawal: 68 guna 4 kitna hota hai?
+Jawab: 68 guna 4 barabar 272 hota hai.
+Sawal: 68 guna 5 kitna hota hai?
+Jawab: 68 guna 5 barabar 340 hota hai.
+Sawal: 68 guna 6 kitna hota hai?
+Jawab: 68 guna 6 barabar 408 hota hai.
+Sawal: 68 guna 7 kitna hota hai?
+Jawab: 68 guna 7 barabar 476 hota hai.
+Sawal: 68 guna 8 kitna hota hai?
+Jawab: 68 guna 8 barabar 544 hota hai.
+Sawal: 68 guna 9 kitna hota hai?
+Jawab: 68 guna 9 barabar 612 hota hai.
+Sawal: 68 guna 10 kitna hota hai?
+Jawab: 68 guna 10 barabar 680 hota hai.
+Sawal: 69 guna 1 kitna hota hai?
+Jawab: 69 guna 1 barabar 69 hota hai.
+Sawal: 69 guna 2 kitna hota hai?
+Jawab: 69 guna 2 barabar 138 hota hai.
+Sawal: 69 guna 3 kitna hota hai?
+Jawab: 69 guna 3 barabar 207 hota hai.
+Sawal: 69 guna 4 kitna hota hai?
+Jawab: 69 guna 4 barabar 276 hota hai.
+Sawal: 69 guna 5 kitna hota hai?
+Jawab: 69 guna 5 barabar 345 hota hai.
+Sawal: 69 guna 6 kitna hota hai?
+Jawab: 69 guna 6 barabar 414 hota hai.
+Sawal: 69 guna 7 kitna hota hai?
+Jawab: 69 guna 7 barabar 483 hota hai.
+Sawal: 69 guna 8 kitna hota hai?
+Jawab: 69 guna 8 barabar 552 hota hai.
+Sawal: 69 guna 9 kitna hota hai?
+Jawab: 69 guna 9 barabar 621 hota hai.
+Sawal: 69 guna 10 kitna hota hai?
+Jawab: 69 guna 10 barabar 690 hota hai.
+Sawal: 70 guna 1 kitna hota hai?
+Jawab: 70 guna 1 barabar 70 hota hai.
+Sawal: 70 guna 2 kitna hota hai?
+Jawab: 70 guna 2 barabar 140 hota hai.
+Sawal: 70 guna 3 kitna hota hai?
+Jawab: 70 guna 3 barabar 210 hota hai.
+Sawal: 70 guna 4 kitna hota hai?
+Jawab: 70 guna 4 barabar 280 hota hai.
+Sawal: 70 guna 5 kitna hota hai?
+Jawab: 70 guna 5 barabar 350 hota hai.
+Sawal: 70 guna 6 kitna hota hai?
+Jawab: 70 guna 6 barabar 420 hota hai.
+Sawal: 70 guna 7 kitna hota hai?
+Jawab: 70 guna 7 barabar 490 hota hai.
+Sawal: 70 guna 8 kitna hota hai?
+Jawab: 70 guna 8 barabar 560 hota hai.
+Sawal: 70 guna 9 kitna hota hai?
+Jawab: 70 guna 9 barabar 630 hota hai.
+Sawal: 70 guna 10 kitna hota hai?
+Jawab: 70 guna 10 barabar 700 hota hai.
+Sawal: 71 guna 1 kitna hota hai?
+Jawab: 71 guna 1 barabar 71 hota hai.
+Sawal: 71 guna 2 kitna hota hai?
+Jawab: 71 guna 2 barabar 142 hota hai.
+Sawal: 71 guna 3 kitna hota hai?
+Jawab: 71 guna 3 barabar 213 hota hai.
+Sawal: 71 guna 4 kitna hota hai?
+Jawab: 71 guna 4 barabar 284 hota hai.
+Sawal: 71 guna 5 kitna hota hai?
+Jawab: 71 guna 5 barabar 355 hota hai.
+Sawal: 71 guna 6 kitna hota hai?
+Jawab: 71 guna 6 barabar 426 hota hai.
+Sawal: 71 guna 7 kitna hota hai?
+Jawab: 71 guna 7 barabar 497 hota hai.
+Sawal: 71 guna 8 kitna hota hai?
+Jawab: 71 guna 8 barabar 568 hota hai.
+Sawal: 71 guna 9 kitna hota hai?
+Jawab: 71 guna 9 barabar 639 hota hai.
+Sawal: 71 guna 10 kitna hota hai?
+Jawab: 71 guna 10 barabar 710 hota hai.
+Sawal: 72 guna 1 kitna hota hai?
+Jawab: 72 guna 1 barabar 72 hota hai.
+Sawal: 72 guna 2 kitna hota hai?
+Jawab: 72 guna 2 barabar 144 hota hai.
+Sawal: 72 guna 3 kitna hota hai?
+Jawab: 72 guna 3 barabar 216 hota hai.
+Sawal: 72 guna 4 kitna hota hai?
+Jawab: 72 guna 4 barabar 288 hota hai.
+Sawal: 72 guna 5 kitna hota hai?
+Jawab: 72 guna 5 barabar 360 hota hai.
+Sawal: 72 guna 6 kitna hota hai?
+Jawab: 72 guna 6 barabar 432 hota hai.
+Sawal: 72 guna 7 kitna hota hai?
+Jawab: 72 guna 7 barabar 504 hota hai.
+Sawal: 72 guna 8 kitna hota hai?
+Jawab: 72 guna 8 barabar 576 hota hai.
+Sawal: 72 guna 9 kitna hota hai?
+Jawab: 72 guna 9 barabar 648 hota hai.
+Sawal: 72 guna 10 kitna hota hai?
+Jawab: 72 guna 10 barabar 720 hota hai.
+Sawal: 73 guna 1 kitna hota hai?
+Jawab: 73 guna 1 barabar 73 hota hai.
+Sawal: 73 guna 2 kitna hota hai?
+Jawab: 73 guna 2 barabar 146 hota hai.
+Sawal: 73 guna 3 kitna hota hai?
+Jawab: 73 guna 3 barabar 219 hota hai.
+Sawal: 73 guna 4 kitna hota hai?
+Jawab: 73 guna 4 barabar 292 hota hai.
+Sawal: 73 guna 5 kitna hota hai?
+Jawab: 73 guna 5 barabar 365 hota hai.
+Sawal: 73 guna 6 kitna hota hai?
+Jawab: 73 guna 6 barabar 438 hota hai.
+Sawal: 73 guna 7 kitna hota hai?
+Jawab: 73 guna 7 barabar 511 hota hai.
+Sawal: 73 guna 8 kitna hota hai?
+Jawab: 73 guna 8 barabar 584 hota hai.
+Sawal: 73 guna 9 kitna hota hai?
+Jawab: 73 guna 9 barabar 657 hota hai.
+Sawal: 73 guna 10 kitna hota hai?
+Jawab: 73 guna 10 barabar 730 hota hai.
+Sawal: 74 guna 1 kitna hota hai?
+Jawab: 74 guna 1 barabar 74 hota hai.
+Sawal: 74 guna 2 kitna hota hai?
+Jawab: 74 guna 2 barabar 148 hota hai.
+Sawal: 74 guna 3 kitna hota hai?
+Jawab: 74 guna 3 barabar 222 hota hai.
+Sawal: 74 guna 4 kitna hota hai?
+Jawab: 74 guna 4 barabar 296 hota hai.
+Sawal: 74 guna 5 kitna hota hai?
+Jawab: 74 guna 5 barabar 370 hota hai.
+Sawal: 74 guna 6 kitna hota hai?
+Jawab: 74 guna 6 barabar 444 hota hai.
+Sawal: 74 guna 7 kitna hota hai?
+Jawab: 74 guna 7 barabar 518 hota hai.
+Sawal: 74 guna 8 kitna hota hai?
+Jawab: 74 guna 8 barabar 592 hota hai.
+Sawal: 74 guna 9 kitna hota hai?
+Jawab: 74 guna 9 barabar 666 hota hai.
+Sawal: 74 guna 10 kitna hota hai?
+Jawab: 74 guna 10 barabar 740 hota hai.
+Sawal: 75 guna 1 kitna hota hai?
+Jawab: 75 guna 1 barabar 75 hota hai.
+Sawal: 75 guna 2 kitna hota hai?
+Jawab: 75 guna 2 barabar 150 hota hai.
+Sawal: 75 guna 3 kitna hota hai?
+Jawab: 75 guna 3 barabar 225 hota hai.
+Sawal: 75 guna 4 kitna hota hai?
+Jawab: 75 guna 4 barabar 300 hota hai.
+Sawal: 75 guna 5 kitna hota hai?
+Jawab: 75 guna 5 barabar 375 hota hai.
+Sawal: 75 guna 6 kitna hota hai?
+Jawab: 75 guna 6 barabar 450 hota hai.
+Sawal: 75 guna 7 kitna hota hai?
+Jawab: 75 guna 7 barabar 525 hota hai.
+Sawal: 75 guna 8 kitna hota hai?
+Jawab: 75 guna 8 barabar 600 hota hai.
+Sawal: 75 guna 9 kitna hota hai?
+Jawab: 75 guna 9 barabar 675 hota hai.
+Sawal: 75 guna 10 kitna hota hai?
+Jawab: 75 guna 10 barabar 750 hota hai.
+Sawal: 76 guna 1 kitna hota hai?
+Jawab: 76 guna 1 barabar 76 hota hai.
+Sawal: 76 guna 2 kitna hota hai?
+Jawab: 76 guna 2 barabar 152 hota hai.
+Sawal: 76 guna 3 kitna hota hai?
+Jawab: 76 guna 3 barabar 228 hota hai.
+Sawal: 76 guna 4 kitna hota hai?
+Jawab: 76 guna 4 barabar 304 hota hai.
+Sawal: 76 guna 5 kitna hota hai?
+Jawab: 76 guna 5 barabar 380 hota hai.
+Sawal: 76 guna 6 kitna hota hai?
+Jawab: 76 guna 6 barabar 456 hota hai.
+Sawal: 76 guna 7 kitna hota hai?
+Jawab: 76 guna 7 barabar 532 hota hai.
+Sawal: 76 guna 8 kitna hota hai?
+Jawab: 76 guna 8 barabar 608 hota hai.
+Sawal: 76 guna 9 kitna hota hai?
+Jawab: 76 guna 9 barabar 684 hota hai.
+Sawal: 76 guna 10 kitna hota hai?
+Jawab: 76 guna 10 barabar 760 hota hai.
+Sawal: 77 guna 1 kitna hota hai?
+Jawab: 77 guna 1 barabar 77 hota hai.
+Sawal: 77 guna 2 kitna hota hai?
+Jawab: 77 guna 2 barabar 154 hota hai.
+Sawal: 77 guna 3 kitna hota hai?
+Jawab: 77 guna 3 barabar 231 hota hai.
+Sawal: 77 guna 4 kitna hota hai?
+Jawab: 77 guna 4 barabar 308 hota hai.
+Sawal: 77 guna 5 kitna hota hai?
+Jawab: 77 guna 5 barabar 385 hota hai.
+Sawal: 77 guna 6 kitna hota hai?
+Jawab: 77 guna 6 barabar 462 hota hai.
+Sawal: 77 guna 7 kitna hota hai?
+Jawab: 77 guna 7 barabar 539 hota hai.
+Sawal: 77 guna 8 kitna hota hai?
+Jawab: 77 guna 8 barabar 616 hota hai.
+Sawal: 77 guna 9 kitna hota hai?
+Jawab: 77 guna 9 barabar 693 hota hai.
+Sawal: 77 guna 10 kitna hota hai?
+Jawab: 77 guna 10 barabar 770 hota hai.
+Sawal: 78 guna 1 kitna hota hai?
+Jawab: 78 guna 1 barabar 78 hota hai.
+Sawal: 78 guna 2 kitna hota hai?
+Jawab: 78 guna 2 barabar 156 hota hai.
+Sawal: 78 guna 3 kitna hota hai?
+Jawab: 78 guna 3 barabar 234 hota hai.
+Sawal: 78 guna 4 kitna hota hai?
+Jawab: 78 guna 4 barabar 312 hota hai.
+Sawal: 78 guna 5 kitna hota hai?
+Jawab: 78 guna 5 barabar 390 hota hai.
+Sawal: 78 guna 6 kitna hota hai?
+Jawab: 78 guna 6 barabar 468 hota hai.
+Sawal: 78 guna 7 kitna hota hai?
+Jawab: 78 guna 7 barabar 546 hota hai.
+Sawal: 78 guna 8 kitna hota hai?
+Jawab: 78 guna 8 barabar 624 hota hai.
+Sawal: 78 guna 9 kitna hota hai?
+Jawab: 78 guna 9 barabar 702 hota hai.
+Sawal: 78 guna 10 kitna hota hai?
+Jawab: 78 guna 10 barabar 780 hota hai.
+Sawal: 79 guna 1 kitna hota hai?
+Jawab: 79 guna 1 barabar 79 hota hai.
+Sawal: 79 guna 2 kitna hota hai?
+Jawab: 79 guna 2 barabar 158 hota hai.
+Sawal: 79 guna 3 kitna hota hai?
+Jawab: 79 guna 3 barabar 237 hota hai.
+Sawal: 79 guna 4 kitna hota hai?
+Jawab: 79 guna 4 barabar 316 hota hai.
+Sawal: 79 guna 5 kitna hota hai?
+Jawab: 79 guna 5 barabar 395 hota hai.
+Sawal: 79 guna 6 kitna hota hai?
+Jawab: 79 guna 6 barabar 474 hota hai.
+Sawal: 79 guna 7 kitna hota hai?
+Jawab: 79 guna 7 barabar 553 hota hai.
+Sawal: 79 guna 8 kitna hota hai?
+Jawab: 79 guna 8 barabar 632 hota hai.
+Sawal: 79 guna 9 kitna hota hai?
+Jawab: 79 guna 9 barabar 711 hota hai.
+Sawal: 79 guna 10 kitna hota hai?
+Jawab: 79 guna 10 barabar 790 hota hai.
+Sawal: 80 guna 1 kitna hota hai?
+Jawab: 80 guna 1 barabar 80 hota hai.
+Sawal: 80 guna 2 kitna hota hai?
+Jawab: 80 guna 2 barabar 160 hota hai.
+Sawal: 80 guna 3 kitna hota hai?
+Jawab: 80 guna 3 barabar 240 hota hai.
+Sawal: 80 guna 4 kitna hota hai?
+Jawab: 80 guna 4 barabar 320 hota hai.
+Sawal: 80 guna 5 kitna hota hai?
+Jawab: 80 guna 5 barabar 400 hota hai.
+Sawal: 80 guna 6 kitna hota hai?
+Jawab: 80 guna 6 barabar 480 hota hai.
+Sawal: 80 guna 7 kitna hota hai?
+Jawab: 80 guna 7 barabar 560 hota hai.
+Sawal: 80 guna 8 kitna hota hai?
+Jawab: 80 guna 8 barabar 640 hota hai.
+Sawal: 80 guna 9 kitna hota hai?
+Jawab: 80 guna 9 barabar 720 hota hai.
+Sawal: 80 guna 10 kitna hota hai?
+Jawab: 80 guna 10 barabar 800 hota hai.
+Sawal: 81 guna 1 kitna hota hai?
+Jawab: 81 guna 1 barabar 81 hota hai.
+Sawal: 81 guna 2 kitna hota hai?
+Jawab: 81 guna 2 barabar 162 hota hai.
+Sawal: 81 guna 3 kitna hota hai?
+Jawab: 81 guna 3 barabar 243 hota hai.
+Sawal: 81 guna 4 kitna hota hai?
+Jawab: 81 guna 4 barabar 324 hota hai.
+Sawal: 81 guna 5 kitna hota hai?
+Jawab: 81 guna 5 barabar 405 hota hai.
+Sawal: 81 guna 6 kitna hota hai?
+Jawab: 81 guna 6 barabar 486 hota hai.
+Sawal: 81 guna 7 kitna hota hai?
+Jawab: 81 guna 7 barabar 567 hota hai.
+Sawal: 81 guna 8 kitna hota hai?
+Jawab: 81 guna 8 barabar 648 hota hai.
+Sawal: 81 guna 9 kitna hota hai?
+Jawab: 81 guna 9 barabar 729 hota hai.
+Sawal: 81 guna 10 kitna hota hai?
+Jawab: 81 guna 10 barabar 810 hota hai.
+Sawal: 82 guna 1 kitna hota hai?
+Jawab: 82 guna 1 barabar 82 hota hai.
+Sawal: 82 guna 2 kitna hota hai?
+Jawab: 82 guna 2 barabar 164 hota hai.
+Sawal: 82 guna 3 kitna hota hai?
+Jawab: 82 guna 3 barabar 246 hota hai.
+Sawal: 82 guna 4 kitna hota hai?
+Jawab: 82 guna 4 barabar 328 hota hai.
+Sawal: 82 guna 5 kitna hota hai?
+Jawab: 82 guna 5 barabar 410 hota hai.
+Sawal: 82 guna 6 kitna hota hai?
+Jawab: 82 guna 6 barabar 492 hota hai.
+Sawal: 82 guna 7 kitna hota hai?
+Jawab: 82 guna 7 barabar 574 hota hai.
+Sawal: 82 guna 8 kitna hota hai?
+Jawab: 82 guna 8 barabar 656 hota hai.
+Sawal: 82 guna 9 kitna hota hai?
+Jawab: 82 guna 9 barabar 738 hota hai.
+Sawal: 82 guna 10 kitna hota hai?
+Jawab: 82 guna 10 barabar 820 hota hai.
+Sawal: 83 guna 1 kitna hota hai?
+Jawab: 83 guna 1 barabar 83 hota hai.
+Sawal: 83 guna 2 kitna hota hai?
+Jawab: 83 guna 2 barabar 166 hota hai.
+Sawal: 83 guna 3 kitna hota hai?
+Jawab: 83 guna 3 barabar 249 hota hai.
+Sawal: 83 guna 4 kitna hota hai?
+Jawab: 83 guna 4 barabar 332 hota hai.
+Sawal: 83 guna 5 kitna hota hai?
+Jawab: 83 guna 5 barabar 415 hota hai.
+Sawal: 83 guna 6 kitna hota hai?
+Jawab: 83 guna 6 barabar 498 hota hai.
+Sawal: 83 guna 7 kitna hota hai?
+Jawab: 83 guna 7 barabar 581 hota hai.
+Sawal: 83 guna 8 kitna hota hai?
+Jawab: 83 guna 8 barabar 664 hota hai.
+Sawal: 83 guna 9 kitna hota hai?
+Jawab: 83 guna 9 barabar 747 hota hai.
+Sawal: 83 guna 10 kitna hota hai?
+Jawab: 83 guna 10 barabar 830 hota hai.
+Sawal: 84 guna 1 kitna hota hai?
+Jawab: 84 guna 1 barabar 84 hota hai.
+Sawal: 84 guna 2 kitna hota hai?
+Jawab: 84 guna 2 barabar 168 hota hai.
+Sawal: 84 guna 3 kitna hota hai?
+Jawab: 84 guna 3 barabar 252 hota hai.
+Sawal: 84 guna 4 kitna hota hai?
+Jawab: 84 guna 4 barabar 336 hota hai.
+Sawal: 84 guna 5 kitna hota hai?
+Jawab: 84 guna 5 barabar 420 hota hai.
+Sawal: 84 guna 6 kitna hota hai?
+Jawab: 84 guna 6 barabar 504 hota hai.
+Sawal: 84 guna 7 kitna hota hai?
+Jawab: 84 guna 7 barabar 588 hota hai.
+Sawal: 84 guna 8 kitna hota hai?
+Jawab: 84 guna 8 barabar 672 hota hai.
+Sawal: 84 guna 9 kitna hota hai?
+Jawab: 84 guna 9 barabar 756 hota hai.
+Sawal: 84 guna 10 kitna hota hai?
+Jawab: 84 guna 10 barabar 840 hota hai.
+Sawal: 85 guna 1 kitna hota hai?
+Jawab: 85 guna 1 barabar 85 hota hai.
+Sawal: 85 guna 2 kitna hota hai?
+Jawab: 85 guna 2 barabar 170 hota hai.
+Sawal: 85 guna 3 kitna hota hai?
+Jawab: 85 guna 3 barabar 255 hota hai.
+Sawal: 85 guna 4 kitna hota hai?
+Jawab: 85 guna 4 barabar 340 hota hai.
+Sawal: 85 guna 5 kitna hota hai?
+Jawab: 85 guna 5 barabar 425 hota hai.
+Sawal: 85 guna 6 kitna hota hai?
+Jawab: 85 guna 6 barabar 510 hota hai.
+Sawal: 85 guna 7 kitna hota hai?
+Jawab: 85 guna 7 barabar 595 hota hai.
+Sawal: 85 guna 8 kitna hota hai?
+Jawab: 85 guna 8 barabar 680 hota hai.
+Sawal: 85 guna 9 kitna hota hai?
+Jawab: 85 guna 9 barabar 765 hota hai.
+Sawal: 85 guna 10 kitna hota hai?
+Jawab: 85 guna 10 barabar 850 hota hai.
+Sawal: 86 guna 1 kitna hota hai?
+Jawab: 86 guna 1 barabar 86 hota hai.
+Sawal: 86 guna 2 kitna hota hai?
+Jawab: 86 guna 2 barabar 172 hota hai.
+Sawal: 86 guna 3 kitna hota hai?
+Jawab: 86 guna 3 barabar 258 hota hai.
+Sawal: 86 guna 4 kitna hota hai?
+Jawab: 86 guna 4 barabar 344 hota hai.
+Sawal: 86 guna 5 kitna hota hai?
+Jawab: 86 guna 5 barabar 430 hota hai.
+Sawal: 86 guna 6 kitna hota hai?
+Jawab: 86 guna 6 barabar 516 hota hai.
+Sawal: 86 guna 7 kitna hota hai?
+Jawab: 86 guna 7 barabar 602 hota hai.
+Sawal: 86 guna 8 kitna hota hai?
+Jawab: 86 guna 8 barabar 688 hota hai.
+Sawal: 86 guna 9 kitna hota hai?
+Jawab: 86 guna 9 barabar 774 hota hai.
+Sawal: 86 guna 10 kitna hota hai?
+Jawab: 86 guna 10 barabar 860 hota hai.
+Sawal: 87 guna 1 kitna hota hai?
+Jawab: 87 guna 1 barabar 87 hota hai.
+Sawal: 87 guna 2 kitna hota hai?
+Jawab: 87 guna 2 barabar 174 hota hai.
+Sawal: 87 guna 3 kitna hota hai?
+Jawab: 87 guna 3 barabar 261 hota hai.
+Sawal: 87 guna 4 kitna hota hai?
+Jawab: 87 guna 4 barabar 348 hota hai.
+Sawal: 87 guna 5 kitna hota hai?
+Jawab: 87 guna 5 barabar 435 hota hai.
+Sawal: 87 guna 6 kitna hota hai?
+Jawab: 87 guna 6 barabar 522 hota hai.
+Sawal: 87 guna 7 kitna hota hai?
+Jawab: 87 guna 7 barabar 609 hota hai.
+Sawal: 87 guna 8 kitna hota hai?
+Jawab: 87 guna 8 barabar 696 hota hai.
+Sawal: 87 guna 9 kitna hota hai?
+Jawab: 87 guna 9 barabar 783 hota hai.
+Sawal: 87 guna 10 kitna hota hai?
+Jawab: 87 guna 10 barabar 870 hota hai.
+Sawal: 88 guna 1 kitna hota hai?
+Jawab: 88 guna 1 barabar 88 hota hai.
+Sawal: 88 guna 2 kitna hota hai?
+Jawab: 88 guna 2 barabar 176 hota hai.
+Sawal: 88 guna 3 kitna hota hai?
+Jawab: 88 guna 3 barabar 264 hota hai.
+Sawal: 88 guna 4 kitna hota hai?
+Jawab: 88 guna 4 barabar 352 hota hai.
+Sawal: 88 guna 5 kitna hota hai?
+Jawab: 88 guna 5 barabar 440 hota hai.
+Sawal: 88 guna 6 kitna hota hai?
+Jawab: 88 guna 6 barabar 528 hota hai.
+Sawal: 88 guna 7 kitna hota hai?
+Jawab: 88 guna 7 barabar 616 hota hai.
+Sawal: 88 guna 8 kitna hota hai?
+Jawab: 88 guna 8 barabar 704 hota hai.
+Sawal: 88 guna 9 kitna hota hai?
+Jawab: 88 guna 9 barabar 792 hota hai.
+Sawal: 88 guna 10 kitna hota hai?
+Jawab: 88 guna 10 barabar 880 hota hai.
+Sawal: 89 guna 1 kitna hota hai?
+Jawab: 89 guna 1 barabar 89 hota hai.
+Sawal: 89 guna 2 kitna hota hai?
+Jawab: 89 guna 2 barabar 178 hota hai.
+Sawal: 89 guna 3 kitna hota hai?
+Jawab: 89 guna 3 barabar 267 hota hai.
+Sawal: 89 guna 4 kitna hota hai?
+Jawab: 89 guna 4 barabar 356 hota hai.
+Sawal: 89 guna 5 kitna hota hai?
+Jawab: 89 guna 5 barabar 445 hota hai.
+Sawal: 89 guna 6 kitna hota hai?
+Jawab: 89 guna 6 barabar 534 hota hai.
+Sawal: 89 guna 7 kitna hota hai?
+Jawab: 89 guna 7 barabar 623 hota hai.
+Sawal: 89 guna 8 kitna hota hai?
+Jawab: 89 guna 8 barabar 712 hota hai.
+Sawal: 89 guna 9 kitna hota hai?
+Jawab: 89 guna 9 barabar 801 hota hai.
+Sawal: 89 guna 10 kitna hota hai?
+Jawab: 89 guna 10 barabar 890 hota hai.
+Sawal: 90 guna 1 kitna hota hai?
+Jawab: 90 guna 1 barabar 90 hota hai.
+Sawal: 90 guna 2 kitna hota hai?
+Jawab: 90 guna 2 barabar 180 hota hai.
+Sawal: 90 guna 3 kitna hota hai?
+Jawab: 90 guna 3 barabar 270 hota hai.
+Sawal: 90 guna 4 kitna hota hai?
+Jawab: 90 guna 4 barabar 360 hota hai.
+Sawal: 90 guna 5 kitna hota hai?
+Jawab: 90 guna 5 barabar 450 hota hai.
+Sawal: 90 guna 6 kitna hota hai?
+Jawab: 90 guna 6 barabar 540 hota hai.
+Sawal: 90 guna 7 kitna hota hai?
+Jawab: 90 guna 7 barabar 630 hota hai.
+Sawal: 90 guna 8 kitna hota hai?
+Jawab: 90 guna 8 barabar 720 hota hai.
+Sawal: 90 guna 9 kitna hota hai?
+Jawab: 90 guna 9 barabar 810 hota hai.
+Sawal: 90 guna 10 kitna hota hai?
+Jawab: 90 guna 10 barabar 900 hota hai.
+Sawal: 91 guna 1 kitna hota hai?
+Jawab: 91 guna 1 barabar 91 hota hai.
+Sawal: 91 guna 2 kitna hota hai?
+Jawab: 91 guna 2 barabar 182 hota hai.
+Sawal: 91 guna 3 kitna hota hai?
+Jawab: 91 guna 3 barabar 273 hota hai.
+Sawal: 91 guna 4 kitna hota hai?
+Jawab: 91 guna 4 barabar 364 hota hai.
+Sawal: 91 guna 5 kitna hota hai?
+Jawab: 91 guna 5 barabar 455 hota hai.
+Sawal: 91 guna 6 kitna hota hai?
+Jawab: 91 guna 6 barabar 546 hota hai.
+Sawal: 91 guna 7 kitna hota hai?
+Jawab: 91 guna 7 barabar 637 hota hai.
+Sawal: 91 guna 8 kitna hota hai?
+Jawab: 91 guna 8 barabar 728 hota hai.
+Sawal: 91 guna 9 kitna hota hai?
+Jawab: 91 guna 9 barabar 819 hota hai.
+Sawal: 91 guna 10 kitna hota hai?
+Jawab: 91 guna 10 barabar 910 hota hai.
+Sawal: 92 guna 1 kitna hota hai?
+Jawab: 92 guna 1 barabar 92 hota hai.
+Sawal: 92 guna 2 kitna hota hai?
+Jawab: 92 guna 2 barabar 184 hota hai.
+Sawal: 92 guna 3 kitna hota hai?
+Jawab: 92 guna 3 barabar 276 hota hai.
+Sawal: 92 guna 4 kitna hota hai?
+Jawab: 92 guna 4 barabar 368 hota hai.
+Sawal: 92 guna 5 kitna hota hai?
+Jawab: 92 guna 5 barabar 460 hota hai.
+Sawal: 92 guna 6 kitna hota hai?
+Jawab: 92 guna 6 barabar 552 hota hai.
+Sawal: 92 guna 7 kitna hota hai?
+Jawab: 92 guna 7 barabar 644 hota hai.
+Sawal: 92 guna 8 kitna hota hai?
+Jawab: 92 guna 8 barabar 736 hota hai.
+Sawal: 92 guna 9 kitna hota hai?
+Jawab: 92 guna 9 barabar 828 hota hai.
+Sawal: 92 guna 10 kitna hota hai?
+Jawab: 92 guna 10 barabar 920 hota hai.
+Sawal: 93 guna 1 kitna hota hai?
+Jawab: 93 guna 1 barabar 93 hota hai.
+Sawal: 93 guna 2 kitna hota hai?
+Jawab: 93 guna 2 barabar 186 hota hai.
+Sawal: 93 guna 3 kitna hota hai?
+Jawab: 93 guna 3 barabar 279 hota hai.
+Sawal: 93 guna 4 kitna hota hai?
+Jawab: 93 guna 4 barabar 372 hota hai.
+Sawal: 93 guna 5 kitna hota hai?
+Jawab: 93 guna 5 barabar 465 hota hai.
+Sawal: 93 guna 6 kitna hota hai?
+Jawab: 93 guna 6 barabar 558 hota hai.
+Sawal: 93 guna 7 kitna hota hai?
+Jawab: 93 guna 7 barabar 651 hota hai.
+Sawal: 93 guna 8 kitna hota hai?
+Jawab: 93 guna 8 barabar 744 hota hai.
+Sawal: 93 guna 9 kitna hota hai?
+Jawab: 93 guna 9 barabar 837 hota hai.
+Sawal: 93 guna 10 kitna hota hai?
+Jawab: 93 guna 10 barabar 930 hota hai.
+Sawal: 94 guna 1 kitna hota hai?
+Jawab: 94 guna 1 barabar 94 hota hai.
+Sawal: 94 guna 2 kitna hota hai?
+Jawab: 94 guna 2 barabar 188 hota hai.
+Sawal: 94 guna 3 kitna hota hai?
+Jawab: 94 guna 3 barabar 282 hota hai.
+Sawal: 94 guna 4 kitna hota hai?
+Jawab: 94 guna 4 barabar 376 hota hai.
+Sawal: 94 guna 5 kitna hota hai?
+Jawab: 94 guna 5 barabar 470 hota hai.
+Sawal: 94 guna 6 kitna hota hai?
+Jawab: 94 guna 6 barabar 564 hota hai.
+Sawal: 94 guna 7 kitna hota hai?
+Jawab: 94 guna 7 barabar 658 hota hai.
+Sawal: 94 guna 8 kitna hota hai?
+Jawab: 94 guna 8 barabar 752 hota hai.
+Sawal: 94 guna 9 kitna hota hai?
+Jawab: 94 guna 9 barabar 846 hota hai.
+Sawal: 94 guna 10 kitna hota hai?
+Jawab: 94 guna 10 barabar 940 hota hai.
+Sawal: 95 guna 1 kitna hota hai?
+Jawab: 95 guna 1 barabar 95 hota hai.
+Sawal: 95 guna 2 kitna hota hai?
+Jawab: 95 guna 2 barabar 190 hota hai.
+Sawal: 95 guna 3 kitna hota hai?
+Jawab: 95 guna 3 barabar 285 hota hai.
+Sawal: 95 guna 4 kitna hota hai?
+Jawab: 95 guna 4 barabar 380 hota hai.
+Sawal: 95 guna 5 kitna hota hai?
+Jawab: 95 guna 5 barabar 475 hota hai.
+Sawal: 95 guna 6 kitna hota hai?
+Jawab: 95 guna 6 barabar 570 hota hai.
+Sawal: 95 guna 7 kitna hota hai?
+Jawab: 95 guna 7 barabar 665 hota hai.
+Sawal: 95 guna 8 kitna hota hai?
+Jawab: 95 guna 8 barabar 760 hota hai.
+Sawal: 95 guna 9 kitna hota hai?
+Jawab: 95 guna 9 barabar 855 hota hai.
+Sawal: 95 guna 10 kitna hota hai?
+Jawab: 95 guna 10 barabar 950 hota hai.
+Sawal: 96 guna 1 kitna hota hai?
+Jawab: 96 guna 1 barabar 96 hota hai.
+Sawal: 96 guna 2 kitna hota hai?
+Jawab: 96 guna 2 barabar 192 hota hai.
+Sawal: 96 guna 3 kitna hota hai?
+Jawab: 96 guna 3 barabar 288 hota hai.
+Sawal: 96 guna 4 kitna hota hai?
+Jawab: 96 guna 4 barabar 384 hota hai.
+Sawal: 96 guna 5 kitna hota hai?
+Jawab: 96 guna 5 barabar 480 hota hai.
+Sawal: 96 guna 6 kitna hota hai?
+Jawab: 96 guna 6 barabar 576 hota hai.
+Sawal: 96 guna 7 kitna hota hai?
+Jawab: 96 guna 7 barabar 672 hota hai.
+Sawal: 96 guna 8 kitna hota hai?
+Jawab: 96 guna 8 barabar 768 hota hai.
+Sawal: 96 guna 9 kitna hota hai?
+Jawab: 96 guna 9 barabar 864 hota hai.
+Sawal: 96 guna 10 kitna hota hai?
+Jawab: 96 guna 10 barabar 960 hota hai.
+Sawal: 97 guna 1 kitna hota hai?
+Jawab: 97 guna 1 barabar 97 hota hai.
+Sawal: 97 guna 2 kitna hota hai?
+Jawab: 97 guna 2 barabar 194 hota hai.
+Sawal: 97 guna 3 kitna hota hai?
+Jawab: 97 guna 3 barabar 291 hota hai.
+Sawal: 97 guna 4 kitna hota hai?
+Jawab: 97 guna 4 barabar 388 hota hai.
+Sawal: 97 guna 5 kitna hota hai?
+Jawab: 97 guna 5 barabar 485 hota hai.
+Sawal: 97 guna 6 kitna hota hai?
+Jawab: 97 guna 6 barabar 582 hota hai.
+Sawal: 97 guna 7 kitna hota hai?
+Jawab: 97 guna 7 barabar 679 hota hai.
+Sawal: 97 guna 8 kitna hota hai?
+Jawab: 97 guna 8 barabar 776 hota hai.
+Sawal: 97 guna 9 kitna hota hai?
+Jawab: 97 guna 9 barabar 873 hota hai.
+Sawal: 97 guna 10 kitna hota hai?
+Jawab: 97 guna 10 barabar 970 hota hai.
+Sawal: 98 guna 1 kitna hota hai?
+Jawab: 98 guna 1 barabar 98 hota hai.
+Sawal: 98 guna 2 kitna hota hai?
+Jawab: 98 guna 2 barabar 196 hota hai.
+Sawal: 98 guna 3 kitna hota hai?
+Jawab: 98 guna 3 barabar 294 hota hai.
+Sawal: 98 guna 4 kitna hota hai?
+Jawab: 98 guna 4 barabar 392 hota hai.
+Sawal: 98 guna 5 kitna hota hai?
+Jawab: 98 guna 5 barabar 490 hota hai.
+Sawal: 98 guna 6 kitna hota hai?
+Jawab: 98 guna 6 barabar 588 hota hai.
+Sawal: 98 guna 7 kitna hota hai?
+Jawab: 98 guna 7 barabar 686 hota hai.
+Sawal: 98 guna 8 kitna hota hai?
+Jawab: 98 guna 8 barabar 784 hota hai.
+Sawal: 98 guna 9 kitna hota hai?
+Jawab: 98 guna 9 barabar 882 hota hai.
+Sawal: 98 guna 10 kitna hota hai?
+Jawab: 98 guna 10 barabar 980 hota hai.
+Sawal: 99 guna 1 kitna hota hai?
+Jawab: 99 guna 1 barabar 99 hota hai.
+Sawal: 99 guna 2 kitna hota hai?
+Jawab: 99 guna 2 barabar 198 hota hai.
+Sawal: 99 guna 3 kitna hota hai?
+Jawab: 99 guna 3 barabar 297 hota hai.
+Sawal: 99 guna 4 kitna hota hai?
+Jawab: 99 guna 4 barabar 396 hota hai.
+Sawal: 99 guna 5 kitna hota hai?
+Jawab: 99 guna 5 barabar 495 hota hai.
+Sawal: 99 guna 6 kitna hota hai?
+Jawab: 99 guna 6 barabar 594 hota hai.
+Sawal: 99 guna 7 kitna hota hai?
+Jawab: 99 guna 7 barabar 693 hota hai.
+Sawal: 99 guna 8 kitna hota hai?
+Jawab: 99 guna 8 barabar 792 hota hai.
+Sawal: 99 guna 9 kitna hota hai?
+Jawab: 99 guna 9 barabar 891 hota hai.
+Sawal: 99 guna 10 kitna hota hai?
+Jawab: 99 guna 10 barabar 990 hota hai.
+Sawal: 100 guna 1 kitna hota hai?
+Jawab: 100 guna 1 barabar 100 hota hai.
+Sawal: 100 guna 2 kitna hota hai?
+Jawab: 100 guna 2 barabar 200 hota hai.
+Sawal: 100 guna 3 kitna hota hai?
+Jawab: 100 guna 3 barabar 300 hota hai.
+Sawal: 100 guna 4 kitna hota hai?
+Jawab: 100 guna 4 barabar 400 hota hai.
+Sawal: 100 guna 5 kitna hota hai?
+Jawab: 100 guna 5 barabar 500 hota hai.
+Sawal: 100 guna 6 kitna hota hai?
+Jawab: 100 guna 6 barabar 600 hota hai.
+Sawal: 100 guna 7 kitna hota hai?
+Jawab: 100 guna 7 barabar 700 hota hai.
+Sawal: 100 guna 8 kitna hota hai?
+Jawab: 100 guna 8 barabar 800 hota hai.
+Sawal: 100 guna 9 kitna hota hai?
+Jawab: 100 guna 9 barabar 900 hota hai.
+Sawal: 100 guna 10 kitna hota hai?
+Jawab: 100 guna 10 barabar 1000 hota hai.
+Sawal: 101 guna 1 kitna hota hai?
+Jawab: 101 guna 1 barabar 101 hota hai.
+Sawal: 101 guna 2 kitna hota hai?
+Jawab: 101 guna 2 barabar 202 hota hai.
+Sawal: 101 guna 3 kitna hota hai?
+Jawab: 101 guna 3 barabar 303 hota hai.
+Sawal: 101 guna 4 kitna hota hai?
+Jawab: 101 guna 4 barabar 404 hota hai.
+Sawal: 101 guna 5 kitna hota hai?
+Jawab: 101 guna 5 barabar 505 hota hai.
+Sawal: 101 guna 6 kitna hota hai?
+Jawab: 101 guna 6 barabar 606 hota hai.
+Sawal: 101 guna 7 kitna hota hai?
+Jawab: 101 guna 7 barabar 707 hota hai.
+Sawal: 101 guna 8 kitna hota hai?
+Jawab: 101 guna 8 barabar 808 hota hai.
+Sawal: 101 guna 9 kitna hota hai?
+Jawab: 101 guna 9 barabar 909 hota hai.
+Sawal: 101 guna 10 kitna hota hai?
+Jawab: 101 guna 10 barabar 1010 hota hai.
+Sawal: 102 guna 1 kitna hota hai?
+Jawab: 102 guna 1 barabar 102 hota hai.
+Sawal: 102 guna 2 kitna hota hai?
+Jawab: 102 guna 2 barabar 204 hota hai.
+Sawal: 102 guna 3 kitna hota hai?
+Jawab: 102 guna 3 barabar 306 hota hai.
+Sawal: 102 guna 4 kitna hota hai?
+Jawab: 102 guna 4 barabar 408 hota hai.
+Sawal: 102 guna 5 kitna hota hai?
+Jawab: 102 guna 5 barabar 510 hota hai.
+Sawal: 102 guna 6 kitna hota hai?
+Jawab: 102 guna 6 barabar 612 hota hai.
+Sawal: 102 guna 7 kitna hota hai?
+Jawab: 102 guna 7 barabar 714 hota hai.
+Sawal: 102 guna 8 kitna hota hai?
+Jawab: 102 guna 8 barabar 816 hota hai.
+Sawal: 102 guna 9 kitna hota hai?
+Jawab: 102 guna 9 barabar 918 hota hai.
+Sawal: 102 guna 10 kitna hota hai?
+Jawab: 102 guna 10 barabar 1020 hota hai.
+Sawal: 103 guna 1 kitna hota hai?
+Jawab: 103 guna 1 barabar 103 hota hai.
+Sawal: 103 guna 2 kitna hota hai?
+Jawab: 103 guna 2 barabar 206 hota hai.
+Sawal: 103 guna 3 kitna hota hai?
+Jawab: 103 guna 3 barabar 309 hota hai.
+Sawal: 103 guna 4 kitna hota hai?
+Jawab: 103 guna 4 barabar 412 hota hai.
+Sawal: 103 guna 5 kitna hota hai?
+Jawab: 103 guna 5 barabar 515 hota hai.
+Sawal: 103 guna 6 kitna hota hai?
+Jawab: 103 guna 6 barabar 618 hota hai.
+Sawal: 103 guna 7 kitna hota hai?
+Jawab: 103 guna 7 barabar 721 hota hai.
+Sawal: 103 guna 8 kitna hota hai?
+Jawab: 103 guna 8 barabar 824 hota hai.
+Sawal: 103 guna 9 kitna hota hai?
+Jawab: 103 guna 9 barabar 927 hota hai.
+Sawal: 103 guna 10 kitna hota hai?
+Jawab: 103 guna 10 barabar 1030 hota hai.
+Sawal: 104 guna 1 kitna hota hai?
+Jawab: 104 guna 1 barabar 104 hota hai.
+Sawal: 104 guna 2 kitna hota hai?
+Jawab: 104 guna 2 barabar 208 hota hai.
+Sawal: 104 guna 3 kitna hota hai?
+Jawab: 104 guna 3 barabar 312 hota hai.
+Sawal: 104 guna 4 kitna hota hai?
+Jawab: 104 guna 4 barabar 416 hota hai.
+Sawal: 104 guna 5 kitna hota hai?
+Jawab: 104 guna 5 barabar 520 hota hai.
+Sawal: 104 guna 6 kitna hota hai?
+Jawab: 104 guna 6 barabar 624 hota hai.
+Sawal: 104 guna 7 kitna hota hai?
+Jawab: 104 guna 7 barabar 728 hota hai.
+Sawal: 104 guna 8 kitna hota hai?
+Jawab: 104 guna 8 barabar 832 hota hai.
+Sawal: 104 guna 9 kitna hota hai?
+Jawab: 104 guna 9 barabar 936 hota hai.
+Sawal: 104 guna 10 kitna hota hai?
+Jawab: 104 guna 10 barabar 1040 hota hai.
+Sawal: 105 guna 1 kitna hota hai?
+Jawab: 105 guna 1 barabar 105 hota hai.
+Sawal: 105 guna 2 kitna hota hai?
+Jawab: 105 guna 2 barabar 210 hota hai.
+Sawal: 105 guna 3 kitna hota hai?
+Jawab: 105 guna 3 barabar 315 hota hai.
+Sawal: 105 guna 4 kitna hota hai?
+Jawab: 105 guna 4 barabar 420 hota hai.
+Sawal: 105 guna 5 kitna hota hai?
+Jawab: 105 guna 5 barabar 525 hota hai.
+Sawal: 105 guna 6 kitna hota hai?
+Jawab: 105 guna 6 barabar 630 hota hai.
+Sawal: 105 guna 7 kitna hota hai?
+Jawab: 105 guna 7 barabar 735 hota hai.
+Sawal: 105 guna 8 kitna hota hai?
+Jawab: 105 guna 8 barabar 840 hota hai.
+Sawal: 105 guna 9 kitna hota hai?
+Jawab: 105 guna 9 barabar 945 hota hai.
+Sawal: 105 guna 10 kitna hota hai?
+Jawab: 105 guna 10 barabar 1050 hota hai.
+Sawal: 106 guna 1 kitna hota hai?
+Jawab: 106 guna 1 barabar 106 hota hai.
+Sawal: 106 guna 2 kitna hota hai?
+Jawab: 106 guna 2 barabar 212 hota hai.
+Sawal: 106 guna 3 kitna hota hai?
+Jawab: 106 guna 3 barabar 318 hota hai.
+Sawal: 106 guna 4 kitna hota hai?
+Jawab: 106 guna 4 barabar 424 hota hai.
+Sawal: 106 guna 5 kitna hota hai?
+Jawab: 106 guna 5 barabar 530 hota hai.
+Sawal: 106 guna 6 kitna hota hai?
+Jawab: 106 guna 6 barabar 636 hota hai.
+Sawal: 106 guna 7 kitna hota hai?
+Jawab: 106 guna 7 barabar 742 hota hai.
+Sawal: 106 guna 8 kitna hota hai?
+Jawab: 106 guna 8 barabar 848 hota hai.
+Sawal: 106 guna 9 kitna hota hai?
+Jawab: 106 guna 9 barabar 954 hota hai.
+Sawal: 106 guna 10 kitna hota hai?
+Jawab: 106 guna 10 barabar 1060 hota hai.
+Sawal: 107 guna 1 kitna hota hai?
+Jawab: 107 guna 1 barabar 107 hota hai.
+Sawal: 107 guna 2 kitna hota hai?
+Jawab: 107 guna 2 barabar 214 hota hai.
+Sawal: 107 guna 3 kitna hota hai?
+Jawab: 107 guna 3 barabar 321 hota hai.
+Sawal: 107 guna 4 kitna hota hai?
+Jawab: 107 guna 4 barabar 428 hota hai.
+Sawal: 107 guna 5 kitna hota hai?
+Jawab: 107 guna 5 barabar 535 hota hai.
+Sawal: 107 guna 6 kitna hota hai?
+Jawab: 107 guna 6 barabar 642 hota hai.
+Sawal: 107 guna 7 kitna hota hai?
+Jawab: 107 guna 7 barabar 749 hota hai.
+Sawal: 107 guna 8 kitna hota hai?
+Jawab: 107 guna 8 barabar 856 hota hai.
+Sawal: 107 guna 9 kitna hota hai?
+Jawab: 107 guna 9 barabar 963 hota hai.
+Sawal: 107 guna 10 kitna hota hai?
+Jawab: 107 guna 10 barabar 1070 hota hai.
+Sawal: 108 guna 1 kitna hota hai?
+Jawab: 108 guna 1 barabar 108 hota hai.
+Sawal: 108 guna 2 kitna hota hai?
+Jawab: 108 guna 2 barabar 216 hota hai.
+Sawal: 108 guna 3 kitna hota hai?
+Jawab: 108 guna 3 barabar 324 hota hai.
+Sawal: 108 guna 4 kitna hota hai?
+Jawab: 108 guna 4 barabar 432 hota hai.
+Sawal: 108 guna 5 kitna hota hai?
+Jawab: 108 guna 5 barabar 540 hota hai.
+Sawal: 108 guna 6 kitna hota hai?
+Jawab: 108 guna 6 barabar 648 hota hai.
+Sawal: 108 guna 7 kitna hota hai?
+Jawab: 108 guna 7 barabar 756 hota hai.
+Sawal: 108 guna 8 kitna hota hai?
+Jawab: 108 guna 8 barabar 864 hota hai.
+Sawal: 108 guna 9 kitna hota hai?
+Jawab: 108 guna 9 barabar 972 hota hai.
+Sawal: 108 guna 10 kitna hota hai?
+Jawab: 108 guna 10 barabar 1080 hota hai.
+Sawal: 109 guna 1 kitna hota hai?
+Jawab: 109 guna 1 barabar 109 hota hai.
+Sawal: 109 guna 2 kitna hota hai?
+Jawab: 109 guna 2 barabar 218 hota hai.
+Sawal: 109 guna 3 kitna hota hai?
+Jawab: 109 guna 3 barabar 327 hota hai.
+Sawal: 109 guna 4 kitna hota hai?
+Jawab: 109 guna 4 barabar 436 hota hai.
+Sawal: 109 guna 5 kitna hota hai?
+Jawab: 109 guna 5 barabar 545 hota hai.
+Sawal: 109 guna 6 kitna hota hai?
+Jawab: 109 guna 6 barabar 654 hota hai.
+Sawal: 109 guna 7 kitna hota hai?
+Jawab: 109 guna 7 barabar 763 hota hai.
+Sawal: 109 guna 8 kitna hota hai?
+Jawab: 109 guna 8 barabar 872 hota hai.
+Sawal: 109 guna 9 kitna hota hai?
+Jawab: 109 guna 9 barabar 981 hota hai.
+Sawal: 109 guna 10 kitna hota hai?
+Jawab: 109 guna 10 barabar 1090 hota hai.
+Sawal: 110 guna 1 kitna hota hai?
+Jawab: 110 guna 1 barabar 110 hota hai.
+Sawal: 110 guna 2 kitna hota hai?
+Jawab: 110 guna 2 barabar 220 hota hai.
+Sawal: 110 guna 3 kitna hota hai?
+Jawab: 110 guna 3 barabar 330 hota hai.
+Sawal: 110 guna 4 kitna hota hai?
+Jawab: 110 guna 4 barabar 440 hota hai.
+Sawal: 110 guna 5 kitna hota hai?
+Jawab: 110 guna 5 barabar 550 hota hai.
+Sawal: 110 guna 6 kitna hota hai?
+Jawab: 110 guna 6 barabar 660 hota hai.
+Sawal: 110 guna 7 kitna hota hai?
+Jawab: 110 guna 7 barabar 770 hota hai.
+Sawal: 110 guna 8 kitna hota hai?
+Jawab: 110 guna 8 barabar 880 hota hai.
+Sawal: 110 guna 9 kitna hota hai?
+Jawab: 110 guna 9 barabar 990 hota hai.
+Sawal: 110 guna 10 kitna hota hai?
+Jawab: 110 guna 10 barabar 1100 hota hai.
+Sawal: 111 guna 1 kitna hota hai?
+Jawab: 111 guna 1 barabar 111 hota hai.
+Sawal: 111 guna 2 kitna hota hai?
+Jawab: 111 guna 2 barabar 222 hota hai.
+Sawal: 111 guna 3 kitna hota hai?
+Jawab: 111 guna 3 barabar 333 hota hai.
+Sawal: 111 guna 4 kitna hota hai?
+Jawab: 111 guna 4 barabar 444 hota hai.
+Sawal: 111 guna 5 kitna hota hai?
+Jawab: 111 guna 5 barabar 555 hota hai.
+Sawal: 111 guna 6 kitna hota hai?
+Jawab: 111 guna 6 barabar 666 hota hai.
+Sawal: 111 guna 7 kitna hota hai?
+Jawab: 111 guna 7 barabar 777 hota hai.
+Sawal: 111 guna 8 kitna hota hai?
+Jawab: 111 guna 8 barabar 888 hota hai.
+Sawal: 111 guna 9 kitna hota hai?
+Jawab: 111 guna 9 barabar 999 hota hai.
+Sawal: 111 guna 10 kitna hota hai?
+Jawab: 111 guna 10 barabar 1110 hota hai.
+Sawal: 112 guna 1 kitna hota hai?
+Jawab: 112 guna 1 barabar 112 hota hai.
+Sawal: 112 guna 2 kitna hota hai?
+Jawab: 112 guna 2 barabar 224 hota hai.
+Sawal: 112 guna 3 kitna hota hai?
+Jawab: 112 guna 3 barabar 336 hota hai.
+Sawal: 112 guna 4 kitna hota hai?
+Jawab: 112 guna 4 barabar 448 hota hai.
+Sawal: 112 guna 5 kitna hota hai?
+Jawab: 112 guna 5 barabar 560 hota hai.
+Sawal: 112 guna 6 kitna hota hai?
+Jawab: 112 guna 6 barabar 672 hota hai.
+Sawal: 112 guna 7 kitna hota hai?
+Jawab: 112 guna 7 barabar 784 hota hai.
+Sawal: 112 guna 8 kitna hota hai?
+Jawab: 112 guna 8 barabar 896 hota hai.
+Sawal: 112 guna 9 kitna hota hai?
+Jawab: 112 guna 9 barabar 1008 hota hai.
+Sawal: 112 guna 10 kitna hota hai?
+Jawab: 112 guna 10 barabar 1120 hota hai.
+Sawal: 113 guna 1 kitna hota hai?
+Jawab: 113 guna 1 barabar 113 hota hai.
+Sawal: 113 guna 2 kitna hota hai?
+Jawab: 113 guna 2 barabar 226 hota hai.
+Sawal: 113 guna 3 kitna hota hai?
+Jawab: 113 guna 3 barabar 339 hota hai.
+Sawal: 113 guna 4 kitna hota hai?
+Jawab: 113 guna 4 barabar 452 hota hai.
+Sawal: 113 guna 5 kitna hota hai?
+Jawab: 113 guna 5 barabar 565 hota hai.
+Sawal: 113 guna 6 kitna hota hai?
+Jawab: 113 guna 6 barabar 678 hota hai.
+Sawal: 113 guna 7 kitna hota hai?
+Jawab: 113 guna 7 barabar 791 hota hai.
+Sawal: 113 guna 8 kitna hota hai?
+Jawab: 113 guna 8 barabar 904 hota hai.
+Sawal: 113 guna 9 kitna hota hai?
+Jawab: 113 guna 9 barabar 1017 hota hai.
+Sawal: 113 guna 10 kitna hota hai?
+Jawab: 113 guna 10 barabar 1130 hota hai.
+Sawal: 114 guna 1 kitna hota hai?
+Jawab: 114 guna 1 barabar 114 hota hai.
+Sawal: 114 guna 2 kitna hota hai?
+Jawab: 114 guna 2 barabar 228 hota hai.
+Sawal: 114 guna 3 kitna hota hai?
+Jawab: 114 guna 3 barabar 342 hota hai.
+Sawal: 114 guna 4 kitna hota hai?
+Jawab: 114 guna 4 barabar 456 hota hai.
+Sawal: 114 guna 5 kitna hota hai?
+Jawab: 114 guna 5 barabar 570 hota hai.
+Sawal: 114 guna 6 kitna hota hai?
+Jawab: 114 guna 6 barabar 684 hota hai.
+Sawal: 114 guna 7 kitna hota hai?
+Jawab: 114 guna 7 barabar 798 hota hai.
+Sawal: 114 guna 8 kitna hota hai?
+Jawab: 114 guna 8 barabar 912 hota hai.
+Sawal: 114 guna 9 kitna hota hai?
+Jawab: 114 guna 9 barabar 1026 hota hai.
+Sawal: 114 guna 10 kitna hota hai?
+Jawab: 114 guna 10 barabar 1140 hota hai.
+Sawal: 115 guna 1 kitna hota hai?
+Jawab: 115 guna 1 barabar 115 hota hai.
+Sawal: 115 guna 2 kitna hota hai?
+Jawab: 115 guna 2 barabar 230 hota hai.
+Sawal: 115 guna 3 kitna hota hai?
+Jawab: 115 guna 3 barabar 345 hota hai.
+Sawal: 115 guna 4 kitna hota hai?
+Jawab: 115 guna 4 barabar 460 hota hai.
+Sawal: 115 guna 5 kitna hota hai?
+Jawab: 115 guna 5 barabar 575 hota hai.
+Sawal: 115 guna 6 kitna hota hai?
+Jawab: 115 guna 6 barabar 690 hota hai.
+Sawal: 115 guna 7 kitna hota hai?
+Jawab: 115 guna 7 barabar 805 hota hai.
+Sawal: 115 guna 8 kitna hota hai?
+Jawab: 115 guna 8 barabar 920 hota hai.
+Sawal: 115 guna 9 kitna hota hai?
+Jawab: 115 guna 9 barabar 1035 hota hai.
+Sawal: 115 guna 10 kitna hota hai?
+Jawab: 115 guna 10 barabar 1150 hota hai.
+Sawal: 116 guna 1 kitna hota hai?
+Jawab: 116 guna 1 barabar 116 hota hai.
+Sawal: 116 guna 2 kitna hota hai?
+Jawab: 116 guna 2 barabar 232 hota hai.
+Sawal: 116 guna 3 kitna hota hai?
+Jawab: 116 guna 3 barabar 348 hota hai.
+Sawal: 116 guna 4 kitna hota hai?
+Jawab: 116 guna 4 barabar 464 hota hai.
+Sawal: 116 guna 5 kitna hota hai?
+Jawab: 116 guna 5 barabar 580 hota hai.
+Sawal: 116 guna 6 kitna hota hai?
+Jawab: 116 guna 6 barabar 696 hota hai.
+Sawal: 116 guna 7 kitna hota hai?
+Jawab: 116 guna 7 barabar 812 hota hai.
+Sawal: 116 guna 8 kitna hota hai?
+Jawab: 116 guna 8 barabar 928 hota hai.
+Sawal: 116 guna 9 kitna hota hai?
+Jawab: 116 guna 9 barabar 1044 hota hai.
+Sawal: 116 guna 10 kitna hota hai?
+Jawab: 116 guna 10 barabar 1160 hota hai.
+Sawal: 117 guna 1 kitna hota hai?
+Jawab: 117 guna 1 barabar 117 hota hai.
+Sawal: 117 guna 2 kitna hota hai?
+Jawab: 117 guna 2 barabar 234 hota hai.
+Sawal: 117 guna 3 kitna hota hai?
+Jawab: 117 guna 3 barabar 351 hota hai.
+Sawal: 117 guna 4 kitna hota hai?
+Jawab: 117 guna 4 barabar 468 hota hai.
+Sawal: 117 guna 5 kitna hota hai?
+Jawab: 117 guna 5 barabar 585 hota hai.
+Sawal: 117 guna 6 kitna hota hai?
+Jawab: 117 guna 6 barabar 702 hota hai.
+Sawal: 117 guna 7 kitna hota hai?
+Jawab: 117 guna 7 barabar 819 hota hai.
+Sawal: 117 guna 8 kitna hota hai?
+Jawab: 117 guna 8 barabar 936 hota hai.
+Sawal: 117 guna 9 kitna hota hai?
+Jawab: 117 guna 9 barabar 1053 hota hai.
+Sawal: 117 guna 10 kitna hota hai?
+Jawab: 117 guna 10 barabar 1170 hota hai.
+Sawal: 118 guna 1 kitna hota hai?
+Jawab: 118 guna 1 barabar 118 hota hai.
+Sawal: 118 guna 2 kitna hota hai?
+Jawab: 118 guna 2 barabar 236 hota hai.
+Sawal: 118 guna 3 kitna hota hai?
+Jawab: 118 guna 3 barabar 354 hota hai.
+Sawal: 118 guna 4 kitna hota hai?
+Jawab: 118 guna 4 barabar 472 hota hai.
+Sawal: 118 guna 5 kitna hota hai?
+Jawab: 118 guna 5 barabar 590 hota hai.
+Sawal: 118 guna 6 kitna hota hai?
+Jawab: 118 guna 6 barabar 708 hota hai.
+Sawal: 118 guna 7 kitna hota hai?
+Jawab: 118 guna 7 barabar 826 hota hai.
+Sawal: 118 guna 8 kitna hota hai?
+Jawab: 118 guna 8 barabar 944 hota hai.
+Sawal: 118 guna 9 kitna hota hai?
+Jawab: 118 guna 9 barabar 1062 hota hai.
+Sawal: 118 guna 10 kitna hota hai?
+Jawab: 118 guna 10 barabar 1180 hota hai.
+Sawal: 119 guna 1 kitna hota hai?
+Jawab: 119 guna 1 barabar 119 hota hai.
+Sawal: 119 guna 2 kitna hota hai?
+Jawab: 119 guna 2 barabar 238 hota hai.
+Sawal: 119 guna 3 kitna hota hai?
+Jawab: 119 guna 3 barabar 357 hota hai.
+Sawal: 119 guna 4 kitna hota hai?
+Jawab: 119 guna 4 barabar 476 hota hai.
+Sawal: 119 guna 5 kitna hota hai?
+Jawab: 119 guna 5 barabar 595 hota hai.
+Sawal: 119 guna 6 kitna hota hai?
+Jawab: 119 guna 6 barabar 714 hota hai.
+Sawal: 119 guna 7 kitna hota hai?
+Jawab: 119 guna 7 barabar 833 hota hai.
+Sawal: 119 guna 8 kitna hota hai?
+Jawab: 119 guna 8 barabar 952 hota hai.
+Sawal: 119 guna 9 kitna hota hai?
+Jawab: 119 guna 9 barabar 1071 hota hai.
+Sawal: 119 guna 10 kitna hota hai?
+Jawab: 119 guna 10 barabar 1190 hota hai.
+Sawal: 120 guna 1 kitna hota hai?
+Jawab: 120 guna 1 barabar 120 hota hai.
+Sawal: 120 guna 2 kitna hota hai?
+Jawab: 120 guna 2 barabar 240 hota hai.
+Sawal: 120 guna 3 kitna hota hai?
+Jawab: 120 guna 3 barabar 360 hota hai.
+Sawal: 120 guna 4 kitna hota hai?
+Jawab: 120 guna 4 barabar 480 hota hai.
+Sawal: 120 guna 5 kitna hota hai?
+Jawab: 120 guna 5 barabar 600 hota hai.
+Sawal: 120 guna 6 kitna hota hai?
+Jawab: 120 guna 6 barabar 720 hota hai.
+Sawal: 120 guna 7 kitna hota hai?
+Jawab: 120 guna 7 barabar 840 hota hai.
+Sawal: 120 guna 8 kitna hota hai?
+Jawab: 120 guna 8 barabar 960 hota hai.
+Sawal: 120 guna 9 kitna hota hai?
+Jawab: 120 guna 9 barabar 1080 hota hai.
+Sawal: 120 guna 10 kitna hota hai?
+Jawab: 120 guna 10 barabar 1200 hota hai.
+Sawal: 121 guna 1 kitna hota hai?
+Jawab: 121 guna 1 barabar 121 hota hai.
+Sawal: 121 guna 2 kitna hota hai?
+Jawab: 121 guna 2 barabar 242 hota hai.
+Sawal: 121 guna 3 kitna hota hai?
+Jawab: 121 guna 3 barabar 363 hota hai.
+Sawal: 121 guna 4 kitna hota hai?
+Jawab: 121 guna 4 barabar 484 hota hai.
+Sawal: 121 guna 5 kitna hota hai?
+Jawab: 121 guna 5 barabar 605 hota hai.
+Sawal: 121 guna 6 kitna hota hai?
+Jawab: 121 guna 6 barabar 726 hota hai.
+Sawal: 121 guna 7 kitna hota hai?
+Jawab: 121 guna 7 barabar 847 hota hai.
+Sawal: 121 guna 8 kitna hota hai?
+Jawab: 121 guna 8 barabar 968 hota hai.
+Sawal: 121 guna 9 kitna hota hai?
+Jawab: 121 guna 9 barabar 1089 hota hai.
+Sawal: 121 guna 10 kitna hota hai?
+Jawab: 121 guna 10 barabar 1210 hota hai.
+Sawal: 122 guna 1 kitna hota hai?
+Jawab: 122 guna 1 barabar 122 hota hai.
+Sawal: 122 guna 2 kitna hota hai?
+Jawab: 122 guna 2 barabar 244 hota hai.
+Sawal: 122 guna 3 kitna hota hai?
+Jawab: 122 guna 3 barabar 366 hota hai.
+Sawal: 122 guna 4 kitna hota hai?
+Jawab: 122 guna 4 barabar 488 hota hai.
+Sawal: 122 guna 5 kitna hota hai?
+Jawab: 122 guna 5 barabar 610 hota hai.
+Sawal: 122 guna 6 kitna hota hai?
+Jawab: 122 guna 6 barabar 732 hota hai.
+Sawal: 122 guna 7 kitna hota hai?
+Jawab: 122 guna 7 barabar 854 hota hai.
+Sawal: 122 guna 8 kitna hota hai?
+Jawab: 122 guna 8 barabar 976 hota hai.
+Sawal: 122 guna 9 kitna hota hai?
+Jawab: 122 guna 9 barabar 1098 hota hai.
+Sawal: 122 guna 10 kitna hota hai?
+Jawab: 122 guna 10 barabar 1220 hota hai.
+Sawal: 123 guna 1 kitna hota hai?
+Jawab: 123 guna 1 barabar 123 hota hai.
+Sawal: 123 guna 2 kitna hota hai?
+Jawab: 123 guna 2 barabar 246 hota hai.
+Sawal: 123 guna 3 kitna hota hai?
+Jawab: 123 guna 3 barabar 369 hota hai.
+Sawal: 123 guna 4 kitna hota hai?
+Jawab: 123 guna 4 barabar 492 hota hai.
+Sawal: 123 guna 5 kitna hota hai?
+Jawab: 123 guna 5 barabar 615 hota hai.
+Sawal: 123 guna 6 kitna hota hai?
+Jawab: 123 guna 6 barabar 738 hota hai.
+Sawal: 123 guna 7 kitna hota hai?
+Jawab: 123 guna 7 barabar 861 hota hai.
+Sawal: 123 guna 8 kitna hota hai?
+Jawab: 123 guna 8 barabar 984 hota hai.
+Sawal: 123 guna 9 kitna hota hai?
+Jawab: 123 guna 9 barabar 1107 hota hai.
+Sawal: 123 guna 10 kitna hota hai?
+Jawab: 123 guna 10 barabar 1230 hota hai.
