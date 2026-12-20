@@ -67,6 +67,18 @@ MAX_BODY = 25 * 1024 * 1024          # 25 MB se bada upload nahi
 MAX_TEXT_CHARS = 2_000_000           # ek file se itna hi text index hoga
 CHUNK_CHARS = 800
 
+GREETINGS = {
+    "hi": "Hello dost, kaise ho?",
+    "hello": "Hello, main MeraAI hu. Kya haal hai?",
+    "namaste": "Namaste Shiv, main MeraAI hu. Tum kaise ho?",
+    "kese ho": "Main theek hu, dhanyavaad. Tum kese ho?",
+    "kaise ho": "Main bilkul theek hu. Tum batao, tum kaise ho?",
+    "tum kidhar rehte ho": "Main tumhare computer ke andar rehta hu.",
+    "tum kahan rehte ho": "Main tumhare computer me rehta hu, internet par nahi.",
+    "bye": "Bye dost, phir milenge.",
+    "shukriya": "Koi baat nahi dost, khushi hui madad karke.",
+    "dhanyavaad": "Dhanyavaad tumhara, tumne mujhe banaya hai.",
+}
 SYNONYMS = {
     "capital": "rajdhani", "india": "bharat", "water": "paani",
     "year": "saal", "days": "din", "brain": "dimaag",
