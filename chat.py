@@ -112,7 +112,7 @@ def learn_from_chat(steps=300):
 
 
 print("=" * 58)
-print("  MeraAI ready hai - ye tumhara apna model hai. (version 8)")
+print("  MeraAI ready hai - ye tumhara apna model hai. (version 9)")
 print("  Baat karo, wo tumse seekhta bhi hai.")
 print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
 print("=" * 58)
@@ -196,6 +196,26 @@ while True:
         continue
     if not prompt:
         continue
+
+
+    # Sawal-jawab file se exact jawab: qa_data.txt me sawal mile to wahi do.
+    if os.path.exists("qa_data.txt"):
+        target = prompt.strip().lower().rstrip("?")
+        with open("qa_data.txt", encoding="utf-8") as f:
+            qa_lines = [l.strip() for l in f if l.strip()]
+        qa_answer = None
+        for i in range(len(qa_lines) - 1):
+            if qa_lines[i].lower().startswith("sawal:"):
+                q = qa_lines[i][6:].strip().lower().rstrip("?")
+                if q == target and qa_lines[i + 1].lower().startswith("jawab:"):
+                    qa_answer = qa_lines[i + 1][6:].strip()
+                    break
+        if qa_answer:
+            print(f"\nMeraAI: {qa_answer}")
+            with open(LOG_FILE, "a", encoding="utf-8") as f:
+                f.write(f"Sawal: {prompt}\nJawab: {qa_answer}\n")
+            new_lines.append(f"Sawal: {prompt}\nJawab: {qa_answer}\n")
+            continue
 
     # Pakki yaad se seedha jawab: agar sawal facts.txt ki kisi yaad se
     # milta hai, to wahi jawab do. Bade AI bhi memory aise hi use karte hain -
