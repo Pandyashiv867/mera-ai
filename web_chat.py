@@ -492,6 +492,9 @@ def khabrein_answer():
 def build_answer(prompt, use_online=True):
     """Teeno source mila kar refined jawab + sources ki list."""
     low = prompt.strip().lower()
+    greet = GREETINGS.get(low.strip("?.,! "))
+    if greet:
+        return greet, ["baatcheet"]
     if low in ("photos", "photo", "photo yaadein", "meri photos"):
         return photos_answer(), ["photo yaad"]
     if low in ("khabrein", "khabar", "aaj ki khabar", "aaj ki khabrein", "news"):
@@ -516,7 +519,7 @@ def build_answer(prompt, use_online=True):
     # Online kab jayein: personal sawal par kabhi nahi. Exact QA jawab
     # (jaise ganit) par bhi nahi - wahan online sirf shor karega.
     online = None
-    if use_online and not personal and not qa_exact:
+    if use_online and not personal and not qa_exact and len(prompt.split()) >= 3:
         if fact is None and qa is None and not uploaded:
             online = wikipedia_search(prompt)          # jawab hi nahi hai
         elif len(prompt.split()) >= 4:
