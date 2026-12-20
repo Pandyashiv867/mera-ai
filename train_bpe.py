@@ -3,7 +3,7 @@ import os, math, time, torch
 from model import MeraAI, Config
 from bpe_tokenizer import BPETokenizer
 
-FILES = ["data.txt", "big_data.txt", "qa_data.txt", "internet_data.txt", "chat_log.txt", "facts.txt", "kahani_data.txt"]
+FILES = ["data.txt", "big_data.txt", "qa_data.txt", "internet_data.txt", "chat_log.txt", "facts.txt", "kahani_data.txt", "baatcheet_data.txt"]
 text = ""
 for name in FILES:
     if os.path.exists(name):

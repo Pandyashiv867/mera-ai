@@ -22,7 +22,7 @@ from datetime import datetime
 # Yahan apni online zip ka link daalo (GitHub repo ki zip sabse achhi rahegi)
 UPDATE_URL = "https://github.com/Pandyashiv867/mera-ai/archive/refs/heads/master.zip"
 
-CODE_FILES = ["chat.py", "auto_learn.py", "START.bat", "model.py", "train.py", "update.py", "daily_learn.py", "qa_data.txt", "photo_memory.py", "bpe_tokenizer.py", "train_bpe.py", "chat_bpe.py", "web_chat.py", "kahani_data.txt"]
+CODE_FILES = ["chat.py", "auto_learn.py", "START.bat", "model.py", "train.py", "update.py", "daily_learn.py", "qa_data.txt", "photo_memory.py", "bpe_tokenizer.py", "train_bpe.py", "chat_bpe.py", "web_chat.py", "kahani_data.txt", "baatcheet_data.txt"]
 # Ye files kabhi nahi badli jayengi - inme tumhara model aur yaadein hain
 SAFE_FILES = ["mera_ai.pt", "mera_ai_backup.pt", "data.txt", "chat_log.txt",
               "facts.txt", "auto_learn.log", "auto_learn_state.txt"]
