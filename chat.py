@@ -112,7 +112,7 @@ def learn_from_chat(steps=300):
 
 
 print("=" * 58)
-print("  MeraAI ready hai - ye tumhara apna model hai. (version 9)")
+print("  MeraAI ready hai - ye tumhara apna model hai. (version 10)")
 print("  Baat karo, wo tumse seekhta bhi hai.")
 print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
 print("=" * 58)
@@ -200,16 +200,22 @@ while True:
 
     # Sawal-jawab file se exact jawab: qa_data.txt me sawal mile to wahi do.
     if os.path.exists("qa_data.txt"):
-        target = prompt.strip().lower().rstrip("?")
+        synonyms = {"capital": "rajdhani", "india": "bharat", "water": "paani",
+                    "year": "saal", "days": "din", "brain": "dimaag"}
+        stop_qa = {"hai", "kya", "ka", "ki", "ke", "me", "kahan", "kitne", "kise"}
+        def qa_words(text):
+            words = {w.strip("?.,!").lower() for w in text.split() if len(w) > 2} - stop_qa
+            return {synonyms.get(w, w) for w in words}
+        prompt_qa_words = qa_words(prompt)
         with open("qa_data.txt", encoding="utf-8") as f:
             qa_lines = [l.strip() for l in f if l.strip()]
-        qa_answer = None
+        qa_answer, qa_best = None, 0
         for i in range(len(qa_lines) - 1):
-            if qa_lines[i].lower().startswith("sawal:"):
-                q = qa_lines[i][6:].strip().lower().rstrip("?")
-                if q == target and qa_lines[i + 1].lower().startswith("jawab:"):
-                    qa_answer = qa_lines[i + 1][6:].strip()
-                    break
+            if qa_lines[i].lower().startswith("sawal:") and qa_lines[i + 1].lower().startswith("jawab:"):
+                q_words = qa_words(qa_lines[i][6:])
+                score = len(prompt_qa_words & q_words)
+                if score > qa_best and score >= max(1, len(q_words) - 1):
+                    qa_answer, qa_best = qa_lines[i + 1][6:].strip(), score
         if qa_answer:
             print(f"\nMeraAI: {qa_answer}")
             with open(LOG_FILE, "a", encoding="utf-8") as f:
