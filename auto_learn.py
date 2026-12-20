@@ -81,6 +81,10 @@ def learn(revision=False, all_data=False):
             base_text = f.read()
 
     facts_text = ""
+    qa_text = ""
+    if os.path.exists("qa_data.txt"):
+        with open("qa_data.txt", encoding="utf-8") as f:
+            qa_text = f.read()
     if os.path.exists("facts.txt"):
         with open("facts.txt", "r", encoding="utf-8") as f:
             facts_text = f.read()
@@ -88,7 +92,7 @@ def learn(revision=False, all_data=False):
     # revision sample (replay). Poora data har baar nahi - time bachega.
     # Har 3 din wala revision: poora purana data ek baar dohrata hai.
     if all_data:
-        for extra in ("big_data.txt", "internet_data.txt", "qa_data.txt"):
+        for extra in ("big_data.txt", "internet_data.txt"):
             if os.path.exists(extra):
                 with open(extra, "r", encoding="utf-8") as f:
                     base_text = base_text + "\n" + f.read()
@@ -97,7 +101,7 @@ def learn(revision=False, all_data=False):
     else:
         start_at = random.randint(0, len(base_text) - REPLAY_CHARS)
         base_part = base_text[start_at:start_at + REPLAY_CHARS]
-    text = base_part + "\n" + (chat_text + "\n") * 5 + (facts_text + "\n") * 20
+    text = base_part + "\n" + (qa_text + "\n") * 5 + (chat_text + "\n") * 5 + (facts_text + "\n") * 20
     data = torch.tensor(encode(text), dtype=torch.long)
     if len(data) <= config.block_size + 1:
         log("Data bahut chhota hai, abhi nahi seekh sakta.")
