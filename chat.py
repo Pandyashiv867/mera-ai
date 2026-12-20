@@ -113,7 +113,7 @@ def learn_from_chat(steps=300):
 
 
 print("=" * 58)
-print("  MeraAI ready hai - ye tumhara apna model hai. (version 16)")
+print("  MeraAI ready hai - ye tumhara apna model hai. (version 17)")
 print("  Baat karo, wo tumse seekhta bhi hai.")
 print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
 print("=" * 58)
@@ -237,8 +237,13 @@ while True:
                     close = difflib.get_close_matches(w, vocab, n=1, cutoff=0.8)
                     fixed.add(close[0] if close else w)
             prompt_qa_words = fixed
-        with open("qa_data.txt", encoding="utf-8") as f:
-            qa_lines = [l.strip() for l in f if l.strip()]
+        # QA file ek baar padh kar yaad rakho, har sawal par dobara nahi
+        qa_mtime = os.path.getmtime("qa_data.txt")
+        if globals().get("_qa_cache_mtime") != qa_mtime:
+            with open("qa_data.txt", encoding="utf-8") as f:
+                globals()["_qa_cache"] = [l.strip() for l in f if l.strip()]
+            globals()["_qa_cache_mtime"] = qa_mtime
+        qa_lines = globals()["_qa_cache"]
         qa_answer, qa_best = None, (0, 0.0, 0)
         for i in range(len(qa_lines) - 1):
             if qa_lines[i].lower().startswith("sawal:") and qa_lines[i + 1].lower().startswith("jawab:"):

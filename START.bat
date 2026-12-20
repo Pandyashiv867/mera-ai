@@ -18,7 +18,9 @@ echo    5. Update check karo (auto download)
 echo    6. Sab data ek saath seekho (ek hi model)
 echo    7. Internet se nayi baatein lao (roz ki khabar)
 echo    8. Photo wali yaad me photo jodo
-echo    9. Band karo
+echo    9. Shabd wala model banao (BPE training)
+echo    10. Shabd wale model se chat karo
+echo    11. Band karo
 echo.
 set /p choice="Number likho aur Enter dabao: "
 
@@ -30,7 +32,9 @@ if "%choice%"=="5" goto update
 if "%choice%"=="6" goto bigtrain
 if "%choice%"=="7" goto daily
 if "%choice%"=="8" goto photo
-if "%choice%"=="9" exit
+if "%choice%"=="9" goto bpetrain
+if "%choice%"=="10" goto bpechat
+if "%choice%"=="11" exit
 goto menu
 
 :chat
@@ -98,6 +102,21 @@ goto menu
 :photo
 echo.
 python photo_memory.py
+echo.
+pause
+goto menu
+
+:bpetrain
+echo.
+echo Shabd wala naya model ban raha hai. Purana model safe rahega.
+python train_bpe.py
+echo.
+pause
+goto menu
+
+:bpechat
+echo.
+python chat_bpe.py
 echo.
 pause
 goto menu
