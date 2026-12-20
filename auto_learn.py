@@ -92,7 +92,7 @@ def learn(revision=False, all_data=False):
     # revision sample (replay). Poora data har baar nahi - time bachega.
     # Har 3 din wala revision: poora purana data ek baar dohrata hai.
     if all_data:
-        for extra in ("big_data.txt", "internet_data.txt"):
+        for extra in ("big_data.txt", "internet_data.txt", "kahani_data.txt", "baatcheet_data.txt", "uploaded_data.txt"):
             if os.path.exists(extra):
                 with open(extra, "r", encoding="utf-8") as f:
                     base_text = base_text + "\n" + f.read()
