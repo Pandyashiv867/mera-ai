@@ -3998,3 +3998,703 @@ Sawal: 123 guna 9 kitna hota hai?
 Jawab: 123 guna 9 barabar 1107 hota hai.
 Sawal: 123 guna 10 kitna hota hai?
 Jawab: 123 guna 10 barabar 1230 hota hai.
+Sawal: Paani ke teen roop kaun se hain?
+Jawab: Paani ke teen roop hain: barf (thos), paani (taral) aur bhaap (gas).
+Sawal: Suraj ki roshni dharti tak kitne samay me pahunchti hai?
+Jawab: Suraj ki roshni dharti tak lagbhag 8 minute me pahunchti hai.
+Sawal: Awaaz kis me sabse tez chalti hai?
+Jawab: Awaaz thos cheezon me sabse tez chalti hai, phir paani me, sabse dheere hawa me.
+Sawal: Chumbak kis dhaatu ko kheenchta hai?
+Jawab: Chumbak lohe, nickel aur cobalt ko kheenchta hai.
+Sawal: Bijli ka bulb kisne banaya tha?
+Jawab: Bijli ka bulb Thomas Edison ne mashhoor kiya tha.
+Sawal: Insaan ka sabse bada ang kaun sa hai?
+Jawab: Insaan ka sabse bada ang twacha (skin) hai.
+Sawal: Khoon ka laal rang kyun hota hai?
+Jawab: Khoon me hemoglobin hota hai, usi se khoon laal dikhta hai.
+Sawal: Ped raat ko kya chhodte hain?
+Jawab: Ped raat ko bhi saans lete hain aur carbon dioxide chhodte hain.
+Sawal: Baadal kis se bante hain?
+Jawab: Baadal hawa me maujood paani ki chhoti boondon aur barf ke kanon se bante hain.
+Sawal: Indra dhanush kab dikhta hai?
+Jawab: Baarish ke baad jab suraj ki roshni paani ki boondon se guzarti hai tab indra dhanush dikhta hai.
+Sawal: Dharti suraj ke chaaron or kitne samay me ghumti hai?
+Jawab: Dharti suraj ke chaaron or ek chakkar lagbhag 365 din me poora karti hai.
+Sawal: Chaand ka aakaar badalta kyun dikhta hai?
+Jawab: Suraj ki roshni chaand ke alag hisso par padti hai, isliye aakaar badalta dikhta hai.
+Sawal: Namak paani me kyun ghul jata hai?
+Jawab: Namak ke kan paani ke kanon ke beech me sama jate hain, isliye ghul jata hai.
+Sawal: Garam hawa upar kyun uthti hai?
+Jawab: Garam hawa halki ho jati hai, isliye upar uthti hai.
+Sawal: Barf paani par kyun tairti hai?
+Jawab: Barf paani se halki hoti hai, isliye tairti hai.
+Sawal: Aankh se hum kaise dekhte hain?
+Jawab: Roshni aankh me jaakar retina par tasveer banati hai, dimaag use samajhta hai.
+Sawal: Kaan se hum kaise sunte hain?
+Jawab: Awaaz ki lehrein kaan ke parde ko hilati hain, dimaag use awaaz samajhta hai.
+Sawal: Vitamin D kahan se milta hai?
+Jawab: Vitamin D suraj ki roshni aur doodh, ande jaisi cheezon se milta hai.
+Sawal: Loha zang kyun pakadta hai?
+Jawab: Loha hawa aur nami se milkar zang banata hai.
+Sawal: Tel paani me kyun nahi milta?
+Jawab: Tel aur paani ke kan ek doosre ko pasand nahi karte, isliye alag rehte hain.
+Sawal: Sabse halki gas kaun si hai?
+Jawab: Sabse halki gas hydrogen hai.
+Sawal: Hawa me sabse zyada kaun si gas hai?
+Jawab: Hawa me sabse zyada nitrogen gas hai, lagbhag 78 percent.
+Sawal: Oxygen hawa me kitni hoti hai?
+Jawab: Hawa me oxygen lagbhag 21 percent hoti hai.
+Sawal: Carbon dioxide paudhon ke liye kyun zaroori hai?
+Jawab: Paudhe carbon dioxide se apna khana banate hain.
+Sawal: Bijli girne par awaaz baad me kyun aati hai?
+Jawab: Roshni awaaz se bahut tez chalti hai, isliye chamak pehle dikhti hai aur garaj baad me sunti hai.
+Sawal: Thermometer kis kaam aata hai?
+Jawab: Thermometer tapmaan naapne ke kaam aata hai.
+Sawal: Microscope kis kaam aata hai?
+Jawab: Microscope chhoti cheezon ko bada karke dikhata hai.
+Sawal: Telescope kis kaam aata hai?
+Jawab: Telescope door ki cheezon, jaise taaron ko paas dikhata hai.
+Sawal: DNA kya hai?
+Jawab: DNA shareer ki jaankari wali kitab hai jo maa-baap se milti hai.
+Sawal: Cell kya hai?
+Jawab: Cell shareer ki sabse chhoti ikai hai, shareer cells se bana hai.
+Sawal: Bacteria kya hote hain?
+Jawab: Bacteria bahut chhote jeev hain, kuch faydemand hote hain kuch bimari karte hain.
+Sawal: Virus kya hai?
+Jawab: Virus bahut chhota hota hai aur jeev ke andar jaakar bimari kar sakta hai.
+Sawal: Antibiotic kis kaam aati hai?
+Jawab: Antibiotic bacteria se hone wali bimari theek karti hai.
+Sawal: Teeka (vaccine) kyun lagaya jata hai?
+Jawab: Teeka shareer ko bimari se ladna sikhata hai.
+Sawal: Grah kitne hain?
+Jawab: Suraj ke parivaar me aath grah hain.
+Sawal: Sabse chhota grah kaun sa hai?
+Jawab: Sabse chhota grah Mercury (Budh) hai.
+Sawal: Laal grah kise kehte hain?
+Jawab: Mangal ko laal grah kehte hain.
+Sawal: Shani grah ki khaasiyat kya hai?
+Jawab: Shani ke chaaron or bade chhalle (rings) hain.
+Sawal: Dharti ka ekmatra upagrah kaun hai?
+Jawab: Dharti ka ekmatra upagrah Chaand hai.
+Sawal: Samundar ka paani khara kyun hota hai?
+Jawab: Samundar ke paani me namak ghula hota hai, isliye khara hota hai.
+Sawal: Jwaar-bhaata kyun aata hai?
+Jawab: Chaand ke gurutvakarshan se samundar ka paani upar-neeche hota hai.
+Sawal: Pahad kaise bante hain?
+Jawab: Dharti ki paratein takraane se pahad bante hain.
+Sawal: Bhookamp kyun aata hai?
+Jawab: Dharti ke andar ki paratein hilne se bhookamp aata hai.
+Sawal: Jwalamukhi kya hai?
+Jawab: Jwalamukhi dharti ke andar se garam lava bahar nikalne ki jagah hai.
+Sawal: Koyla kaise banta hai?
+Jawab: Purane ped-paudhe laakhon saalon me dabkar koyla bante hain.
+Sawal: Petrol kahan se milta hai?
+Jawab: Petrol dharti ke andar ke kacche tel se banta hai.
+Sawal: Solar panel kis kaam aata hai?
+Jawab: Solar panel suraj ki roshni se bijli banata hai.
+Sawal: Pawan chakki kis kaam aati hai?
+Jawab: Pawan chakki hawa se bijli banati hai.
+Sawal: Paani ubalne ka tapmaan kya hai?
+Jawab: Paani 100 degree Celsius par ubalta hai.
+Sawal: Shareer ka aam tapmaan kitna hota hai?
+Jawab: Shareer ka aam tapmaan lagbhag 37 degree Celsius hota hai.
+Sawal: Bharat me kul kitne rajya hain?
+Jawab: Bharat me 28 rajya hain.
+Sawal: Bharat ka sabse chhota rajya kaun sa hai?
+Jawab: Bharat ka sabse chhota rajya Goa hai.
+Sawal: Bharat ki sabse unchi choti kaun si hai?
+Jawab: Bharat ki sabse unchi choti Kangchenjunga hai.
+Sawal: Ganga nadi kahan se nikalti hai?
+Jawab: Ganga nadi Gangotri se nikalti hai.
+Sawal: Yamuna nadi kis sheher se guzarti hai?
+Jawab: Yamuna nadi Delhi aur Agra se guzarti hai.
+Sawal: Bharat ka rashtriya khel kaun sa mana jata hai?
+Jawab: Bharat ka koi aadhikarik rashtriya khel nahi hai, hockey mashhoor hai.
+Sawal: Bharat ka jhanda kitne rang ka hai?
+Jawab: Bharat ka jhanda teen rang ka hai: kesariya, safed aur hara.
+Sawal: Jhande ke beech me kya hai?
+Jawab: Jhande ke beech me neela Ashok Chakra hai jisme 24 teeliyan hain.
+Sawal: Bharat ka samvidhan kab lagu hua?
+Jawab: Bharat ka samvidhan 26 January 1950 ko lagu hua.
+Sawal: Gantantra diwas kab manaya jata hai?
+Jawab: Gantantra diwas 26 January ko manaya jata hai.
+Sawal: Swatantrata diwas kab manaya jata hai?
+Jawab: Swatantrata diwas 15 August ko manaya jata hai.
+Sawal: Bharat ke rashtrapati kaun chunte hain?
+Jawab: Rashtrapati ko sansad aur rajya vidhan sabha ke chune hue sadasya chunte hain.
+Sawal: Lok Sabha me kitni seatein hain?
+Jawab: Lok Sabha me 543 chuni hui seatein hain.
+Sawal: Bharat ki sabse badi jheel kaun si hai?
+Jawab: Bharat ki sabse badi khare paani ki jheel Chilika hai.
+Sawal: Thar registan kis rajya me hai?
+Jawab: Thar registan Rajasthan me hai.
+Sawal: Sundarban kis liye mashhoor hai?
+Jawab: Sundarban Bengal baagh aur mangrove jangalon ke liye mashhoor hai.
+Sawal: Kaziranga kis jaanwar ke liye mashhoor hai?
+Jawab: Kaziranga ek seeng wale gende ke liye mashhoor hai.
+Sawal: Bharat ka silicon valley kis sheher ko kehte hain?
+Jawab: Bengaluru ko Bharat ka silicon valley kehte hain.
+Sawal: Mumbai kis liye mashhoor hai?
+Jawab: Mumbai film udyog aur vyapaar ke liye mashhoor hai.
+Sawal: Kolkata kis nadi ke kinare hai?
+Jawab: Kolkata Hooghly nadi ke kinare hai.
+Sawal: Chennai kis samundar ke kinare hai?
+Jawab: Chennai Bengal ki khaadi ke kinare hai.
+Sawal: Bharat ka sabse bada bandargah kaun sa hai?
+Jawab: Mumbai ka Jawaharlal Nehru bandargah bade bandargahon me se ek hai.
+Sawal: ISRO kya hai?
+Jawab: ISRO Bharat ki antariksh sanstha hai.
+Sawal: Chandrayaan kya hai?
+Jawab: Chandrayaan Bharat ka chaand par bheja gaya mission hai.
+Sawal: Mangalyaan kya tha?
+Jawab: Mangalyaan Bharat ka Mangal grah par bheja gaya mission tha.
+Sawal: Bharat ke pehle upagrah ka naam kya tha?
+Jawab: Bharat ke pehle upagrah ka naam Aryabhata tha.
+Sawal: Dr APJ Abdul Kalam kaun the?
+Jawab: Dr APJ Abdul Kalam vaigyanik aur Bharat ke rashtrapati the.
+Sawal: Rabindranath Tagore kaun the?
+Jawab: Rabindranath Tagore kavi the, unhone rashtriya geet likha.
+Sawal: Bharat me sabse zyada boli jaane wali bhasha kaun si hai?
+Jawab: Bharat me sabse zyada Hindi boli jati hai.
+Sawal: Bharat ki mudra kaun si hai?
+Jawab: Bharat ki mudra rupaya hai.
+Sawal: RBI kya hai?
+Jawab: RBI Bharat ka kendriya bank hai.
+Sawal: GST kya hai?
+Jawab: GST ek kar hai jo cheezon aur sevaon par lagta hai.
+Sawal: Aadhaar kya hai?
+Jawab: Aadhaar Bharat ke nagrikon ki pehchan sankhya hai.
+Sawal: UPI kya hai?
+Jawab: UPI phone se paise bhejne ka tareeka hai.
+Sawal: Bharat me kitne kendra shasit pradesh hain?
+Jawab: Bharat me 8 kendra shasit pradesh hain.
+Sawal: Ladakh kahan hai?
+Jawab: Ladakh Bharat ke uttar me pahadi ilaaka hai.
+Sawal: Kerala kis liye mashhoor hai?
+Jawab: Kerala hariyali, naariyal aur backwater ke liye mashhoor hai.
+Sawal: Punjab kis liye mashhoor hai?
+Jawab: Punjab kheton aur gehun ki fasal ke liye mashhoor hai.
+Sawal: Assam kis ke liye mashhoor hai?
+Jawab: Assam chaay ke bagaanon ke liye mashhoor hai.
+Sawal: Darjeeling kis ke liye mashhoor hai?
+Jawab: Darjeeling chaay aur pahadon ke liye mashhoor hai.
+Sawal: Jaipur ko gulabi sheher kyun kehte hain?
+Jawab: Jaipur ki purani imaartein gulabi rang ki hain, isliye gulabi sheher kehte hain.
+Sawal: Udaipur kis liye mashhoor hai?
+Jawab: Udaipur jheelon ke liye mashhoor hai.
+Sawal: Varanasi kis nadi ke kinare hai?
+Jawab: Varanasi Ganga nadi ke kinare hai.
+Sawal: Amritsar me kaun sa prasiddh sthal hai?
+Jawab: Amritsar me Swarna Mandir hai.
+Sawal: Konark ka surya mandir kis rajya me hai?
+Jawab: Konark ka surya mandir Odisha me hai.
+Sawal: Hampi kis rajya me hai?
+Jawab: Hampi Karnataka me hai.
+Sawal: Ajanta ki gufayein kis rajya me hain?
+Jawab: Ajanta ki gufayein Maharashtra me hain.
+Sawal: Bharat ka sabse purana pahad kaun sa hai?
+Jawab: Aravalli Bharat ki sabse purani pahadi shrinkhala hai.
+Sawal: Brahmaputra nadi kis rajya se behti hai?
+Jawab: Brahmaputra nadi Assam se behti hai.
+Sawal: Narmada nadi kis disha me behti hai?
+Jawab: Narmada nadi paschim ki or behti hai.
+Sawal: Duniya ka sabse bada mahasagar kaun sa hai?
+Jawab: Duniya ka sabse bada mahasagar Prashant mahasagar hai.
+Sawal: Duniya ki sabse lambi nadi kaun si hai?
+Jawab: Duniya ki sabse lambi nadi Nile mani jati hai.
+Sawal: Sahara registan kis mahadweep me hai?
+Jawab: Sahara registan Africa me hai.
+Sawal: Amazon ka jangal kis mahadweep me hai?
+Jawab: Amazon ka jangal Dakshin America me hai.
+Sawal: Eiffel Tower kahan hai?
+Jawab: Eiffel Tower Paris, France me hai.
+Sawal: Statue of Liberty kahan hai?
+Jawab: Statue of Liberty New York, America me hai.
+Sawal: Great Wall kis desh me hai?
+Jawab: Great Wall China me hai.
+Sawal: Pyramid kis desh me hain?
+Jawab: Pyramid Egypt me hain.
+Sawal: Duniya ka sabse chhota desh kaun sa hai?
+Jawab: Duniya ka sabse chhota desh Vatican City hai.
+Sawal: Duniya me kul kitne desh hain?
+Jawab: Duniya me lagbhag 195 desh hain.
+Sawal: Olympic khel kitne saal me hote hain?
+Jawab: Olympic khel har chaar saal me hote hain.
+Sawal: Football World Cup kitne saal me hota hai?
+Jawab: Football World Cup har chaar saal me hota hai.
+Sawal: Cricket me ek over me kitni gendein hoti hain?
+Jawab: Cricket me ek over me 6 gendein hoti hain.
+Sawal: Shakuntala Devi kaun thi?
+Jawab: Shakuntala Devi ganit ki mashhoor pratibha thi, unhe human computer kaha jata tha.
+Sawal: Albert Einstein kaun the?
+Jawab: Albert Einstein mashhoor vaigyanik the, unhone saapekshata ka siddhant diya.
+Sawal: Newton ne kya khoja tha?
+Jawab: Newton ne gurutvakarshan ka niyam diya tha.
+Sawal: Telephone kisne banaya tha?
+Jawab: Telephone ka aavishkaar Alexander Graham Bell se joda jata hai.
+Sawal: Hawai jahaz pehle kisne udaya tha?
+Jawab: Pehla hawai jahaz Wright bandhuon ne udaya tha.
+Sawal: Internet ki shuruaat kab hui?
+Jawab: Internet ki shuruaat 1960 ke dashak me America me hui.
+Sawal: Google kya hai?
+Jawab: Google ek search engine hai jo internet par jaankari dhundhta hai.
+Sawal: YouTube kya hai?
+Jawab: YouTube video dekhne aur daalne ki website hai.
+Sawal: WhatsApp kya hai?
+Jawab: WhatsApp message bhejne wala app hai.
+Sawal: Duniya ki sabse zyada aabadi wala desh kaun sa hai?
+Jawab: Duniya ki sabse zyada aabadi Bharat me hai.
+Sawal: Sabse zyada bhashayein kis desh me boli jati hain?
+Jawab: Papua New Guinea me sabse zyada bhashayein boli jati hain.
+Sawal: English duniya me kyun aam hai?
+Jawab: English vyapaar aur shiksha me aam hai, isliye duniya bhar me boli jati hai.
+Sawal: Paisa kyun banaya gaya?
+Jawab: Cheezon ke len-den ko aasan karne ke liye paisa banaya gaya.
+Sawal: Bank kya kaam karta hai?
+Jawab: Bank paise rakhta hai aur karz deta hai.
+Sawal: Bazaar kya hai?
+Jawab: Bazaar woh jagah hai jahan cheezein khareedi aur bechi jati hain.
+Sawal: Kisan kya karta hai?
+Jawab: Kisan khet me fasal ugata hai.
+Sawal: Doctor kya karta hai?
+Jawab: Doctor bimaaron ka ilaaj karta hai.
+Sawal: Shikshak kya karta hai?
+Jawab: Shikshak vidyarthiyon ko padhata hai.
+Sawal: Pulis ka kaam kya hai?
+Jawab: Pulis ka kaam suraksha aur kanoon ki raksha karna hai.
+Sawal: Aag bujhane wale ko kya kehte hain?
+Jawab: Aag bujhane wale ko firefighter kehte hain.
+Sawal: Train patri par kyun chalti hai?
+Jawab: Train ke pahiye patri ke hisaab se bane hote hain, isliye patri par chalti hai.
+Sawal: Jahaz paani par kyun tairta hai?
+Jawab: Jahaz ka aakaar use paani se halka banata hai, isliye tairta hai.
+Sawal: Hawai jahaz kaise udta hai?
+Jawab: Pankhon ke upar-neeche hawa ke dabav ke farak se jahaz udta hai.
+Sawal: Cycle chalane se kya fayda hai?
+Jawab: Cycle chalane se sehat achhi rehti hai aur pradushan nahi hota.
+Sawal: Ped lagane se kya fayda hai?
+Jawab: Ped hawa saaf karte hain, chhaon dete hain aur baarish me madad karte hain.
+Sawal: Pradushan kya hai?
+Jawab: Hawa, paani ya mitti ka ganda hona pradushan hai.
+Sawal: Plastic kyun nuksaan karta hai?
+Jawab: Plastic bahut saalon tak nahi galta aur jaanwaron ko nuksaan karta hai.
+Sawal: Kachra alag kyun karna chahiye?
+Jawab: Kachra alag karne se dobara istemal aasan hota hai.
+Sawal: Paani bachana kyun zaroori hai?
+Jawab: Saaf paani seemit hai, bachane se sabko milta hai.
+Sawal: Bijli bachana kyun zaroori hai?
+Jawab: Bijli bachane se paisa aur prakriti dono bachte hain.
+Sawal: Suraj se bijli kaise banti hai?
+Jawab: Solar panel suraj ki roshni ko bijli me badalta hai.
+Sawal: Samay ka sahi istemal kaise karein?
+Jawab: Kaam ki list banao aur pehle zaroori kaam karo.
+Sawal: Dosti kya hai?
+Jawab: Dosti bharose aur saath ka rishta hai.
+Sawal: Imaandari kyun zaroori hai?
+Jawab: Imaandari se bharosa banta hai.
+Sawal: Mehnat ka phal kya hota hai?
+Jawab: Mehnat se safalta milti hai.
+Sawal: Galti se kya seekhna chahiye?
+Jawab: Galti se seekhna chahiye taaki dobara na ho.
+Sawal: Sawal puchna kyun achha hai?
+Jawab: Sawal puchne se nayi baat samajh aati hai.
+Sawal: Code kya hota hai?
+Jawab: Code computer ko diye gaye nirdesh hote hain.
+Sawal: Program kya hota hai?
+Jawab: Program nirdeshon ka samuh hai jo computer chalata hai.
+Sawal: Software kya hai?
+Jawab: Software woh program hai jo computer par chalta hai.
+Sawal: Hardware kya hai?
+Jawab: Hardware computer ke woh hisse hain jinhe chhua ja sakta hai.
+Sawal: Operating system kya hai?
+Jawab: Operating system computer ko chalane wala mukhya software hai, jaise Windows.
+Sawal: Windows kya hai?
+Jawab: Windows Microsoft ka operating system hai.
+Sawal: Linux kya hai?
+Jawab: Linux ek muft operating system hai.
+Sawal: Android kya hai?
+Jawab: Android phone me chalne wala operating system hai.
+Sawal: App kya hai?
+Jawab: App phone ya computer par chalne wala chhota program hai.
+Sawal: Website kya hai?
+Jawab: Website internet par khulne wale panno ka samuh hai.
+Sawal: URL kya hai?
+Jawab: URL website ka pata hota hai.
+Sawal: Download ka matlab kya hai?
+Jawab: Download ka matlab internet se file apne computer me lena hai.
+Sawal: Upload ka matlab kya hai?
+Jawab: Upload ka matlab apne computer se file internet par bhejna hai.
+Sawal: Cloud kya hai?
+Jawab: Cloud internet par rakhi jagah hai jahan filein save hoti hain.
+Sawal: Data kya hai?
+Jawab: Data jaankari ko kehte hain, jaise naam, number ya photo.
+Sawal: Algorithm kya hai?
+Jawab: Algorithm kisi kaam ko karne ke kadmon ki list hai.
+Sawal: Compiler kya karta hai?
+Jawab: Compiler code ko computer ki bhasha me badalta hai.
+Sawal: Python me print kis kaam aata hai?
+Jawab: Print screen par kuch dikhane ke kaam aata hai.
+Sawal: Python me comment kaise likhte hain?
+Jawab: Python me comment # se shuru hota hai.
+Sawal: If ka matlab coding me kya hai?
+Jawab: If ka matlab hai agar shart sahi ho to ye karo.
+Sawal: Else ka matlab coding me kya hai?
+Jawab: Else ka matlab hai warna ye karo.
+Sawal: For loop kis kaam aata hai?
+Jawab: For loop kaam ko gin kar baar baar dohrata hai.
+Sawal: While loop kis kaam aata hai?
+Jawab: While loop jab tak shart sahi hai tab tak chalta hai.
+Sawal: List aur tuple me kya farak hai?
+Jawab: List badli ja sakti hai, tuple nahi badla ja sakta.
+Sawal: Dictionary coding me kya hoti hai?
+Jawab: Dictionary me naam ke saath value rakhi jati hai.
+Sawal: Class coding me kya hoti hai?
+Jawab: Class cheez banane ka naksha hoti hai.
+Sawal: Object coding me kya hota hai?
+Jawab: Object class se bani asal cheez hoti hai.
+Sawal: API kya hai?
+Jawab: API do programon ke baat karne ka tareeka hai.
+Sawal: JSON kya hai?
+Jawab: JSON data likhne ka ek aasan tareeka hai.
+Sawal: HTML me tag kya hai?
+Jawab: Tag web page ke hisse ko batata hai, jaise heading ya paragraph.
+Sawal: CSS kis kaam aati hai?
+Jawab: CSS web page ko sundar banati hai, rang aur aakaar deti hai.
+Sawal: SQL kis kaam aati hai?
+Jawab: SQL database se jaankari nikalne ke kaam aati hai.
+Sawal: Git kya hai?
+Jawab: Git code ke badlav sambhalne wala tool hai.
+Sawal: Commit ka matlab git me kya hai?
+Jawab: Commit code ke badlav ko save karna hai.
+Sawal: Branch git me kya hai?
+Jawab: Branch code ki alag shaakha hai jisme naya kaam hota hai.
+Sawal: Open source ka matlab kya hai?
+Jawab: Open source ka matlab hai code sabke liye khula hai.
+Sawal: AI model kya hai?
+Jawab: AI model data se seekha hua program hai jo jawab ya andaza deta hai.
+Sawal: Training AI me kya hai?
+Jawab: Training model ko data dikha kar sikhana hai.
+Sawal: Dataset kya hai?
+Jawab: Dataset seekhne ke liye rakha gaya data ka samuh hai.
+Sawal: Token AI me kya hai?
+Jawab: Token shabd ya shabd ka tukda hai jo model padhta hai.
+Sawal: Chatbot kya hai?
+Jawab: Chatbot baatcheet karne wala program hai.
+Sawal: Password mazboot kaise banayein?
+Jawab: Lamba password rakho jisme akshar, number aur nishan hon.
+Sawal: OTP kya hai?
+Jawab: OTP ek baar kaam aane wala code hai.
+Sawal: Phishing kya hai?
+Jawab: Phishing nakli message se jaankari churana hai.
+Sawal: Virus computer me kya karta hai?
+Jawab: Computer virus filein kharab kar sakta hai aur jaankari chura sakta hai.
+Sawal: Antivirus kis kaam aata hai?
+Jawab: Antivirus computer ko virus se bachata hai.
+Sawal: Backup kyun lena chahiye?
+Jawab: Backup se file kharab hone par wapas mil jati hai.
+Sawal: Screenshot kaise lete hain?
+Jawab: Phone me power aur volume button saath dabane se screenshot banta hai.
+Sawal: Keyboard shortcut kya hai?
+Jawab: Shortcut buttonon ka mel hai jo kaam jaldi karta hai.
+Sawal: Ctrl C kis kaam aata hai?
+Jawab: Ctrl C copy karne ke kaam aata hai.
+Sawal: Good morning ka matlab kya hai?
+Jawab: Good morning ka matlab hai shubh prabhaat.
+Sawal: Thank you ka matlab kya hai?
+Jawab: Thank you ka matlab hai dhanyavaad.
+Sawal: Please ka matlab kya hai?
+Jawab: Please ka matlab hai kripya.
+Sawal: Sorry ka matlab kya hai?
+Jawab: Sorry ka matlab hai maaf karo.
+Sawal: Welcome ka matlab kya hai?
+Jawab: Welcome ka matlab hai swagat hai.
+Sawal: How are you ka matlab kya hai?
+Jawab: How are you ka matlab hai tum kaise ho.
+Sawal: I am fine ka matlab kya hai?
+Jawab: I am fine ka matlab hai main theek hu.
+Sawal: What is your name ka matlab kya hai?
+Jawab: What is your name ka matlab hai tumhara naam kya hai.
+Sawal: Where are you from ka matlab kya hai?
+Jawab: Where are you from ka matlab hai tum kahan se ho.
+Sawal: I love you ka matlab kya hai?
+Jawab: I love you ka matlab hai main tumse pyaar karta hu.
+Sawal: Beautiful ka matlab kya hai?
+Jawab: Beautiful ka matlab hai sundar.
+Sawal: Difficult ka matlab kya hai?
+Jawab: Difficult ka matlab hai mushkil.
+Sawal: Easy ka matlab kya hai?
+Jawab: Easy ka matlab hai aasan.
+Sawal: Important ka matlab kya hai?
+Jawab: Important ka matlab hai zaroori.
+Sawal: Careful ka matlab kya hai?
+Jawab: Careful ka matlab hai dhyaan se.
+Sawal: Quickly ka matlab kya hai?
+Jawab: Quickly ka matlab hai jaldi se.
+Sawal: Slowly ka matlab kya hai?
+Jawab: Slowly ka matlab hai dheere se.
+Sawal: Always ka matlab kya hai?
+Jawab: Always ka matlab hai hamesha.
+Sawal: Never ka matlab kya hai?
+Jawab: Never ka matlab hai kabhi nahi.
+Sawal: Sometimes ka matlab kya hai?
+Jawab: Sometimes ka matlab hai kabhi kabhi.
+Sawal: Yesterday ka matlab kya hai?
+Jawab: Yesterday ka matlab hai kal jo beet gaya.
+Sawal: Tomorrow ka matlab kya hai?
+Jawab: Tomorrow ka matlab hai kal jo aayega.
+Sawal: Today ka matlab kya hai?
+Jawab: Today ka matlab hai aaj.
+Sawal: Now ka matlab kya hai?
+Jawab: Now ka matlab hai abhi.
+Sawal: Later ka matlab kya hai?
+Jawab: Later ka matlab hai baad me.
+Sawal: Before ka matlab kya hai?
+Jawab: Before ka matlab hai pehle.
+Sawal: After ka matlab kya hai?
+Jawab: After ka matlab hai baad me.
+Sawal: Between ka matlab kya hai?
+Jawab: Between ka matlab hai beech me.
+Sawal: Under ka matlab kya hai?
+Jawab: Under ka matlab hai neeche.
+Sawal: Above ka matlab kya hai?
+Jawab: Above ka matlab hai upar.
+Sawal: Near ka matlab kya hai?
+Jawab: Near ka matlab hai paas.
+Sawal: Far ka matlab kya hai?
+Jawab: Far ka matlab hai door.
+Sawal: Inside ka matlab kya hai?
+Jawab: Inside ka matlab hai andar.
+Sawal: Outside ka matlab kya hai?
+Jawab: Outside ka matlab hai bahar.
+Sawal: Question ka matlab kya hai?
+Jawab: Question ka matlab hai sawal.
+Sawal: Answer ka matlab kya hai?
+Jawab: Answer ka matlab hai jawab.
+Sawal: Learn ka matlab kya hai?
+Jawab: Learn ka matlab hai seekhna.
+Sawal: Teach ka matlab kya hai?
+Jawab: Teach ka matlab hai sikhana.
+Sawal: Read ka matlab kya hai?
+Jawab: Read ka matlab hai padhna.
+Sawal: Write ka matlab kya hai?
+Jawab: Write ka matlab hai likhna.
+Sawal: Speak ka matlab kya hai?
+Jawab: Speak ka matlab hai bolna.
+Sawal: Listen ka matlab kya hai?
+Jawab: Listen ka matlab hai sunna.
+Sawal: Think ka matlab kya hai?
+Jawab: Think ka matlab hai sochna.
+Sawal: Remember ka matlab kya hai?
+Jawab: Remember ka matlab hai yaad rakhna.
+Sawal: Forget ka matlab kya hai?
+Jawab: Forget ka matlab hai bhool jana.
+Sawal: Understand ka matlab kya hai?
+Jawab: Understand ka matlab hai samajhna.
+Sawal: Practice ka matlab kya hai?
+Jawab: Practice ka matlab hai abhyaas.
+Sawal: Success ka matlab kya hai?
+Jawab: Success ka matlab hai safalta.
+Sawal: Failure ka matlab kya hai?
+Jawab: Failure ka matlab hai asafalta.
+Sawal: Future ka matlab kya hai?
+Jawab: Future ka matlab hai bhavishya.
+Sawal: Subah uthkar sabse pehle kya karna chahiye?
+Jawab: Subah uthkar paani piyo aur thoda chalo, din achha shuru hoga.
+Sawal: Nashta kyun zaroori hai?
+Jawab: Nashta din ki taakat deta hai.
+Sawal: Haath kab dhone chahiye?
+Jawab: Khane se pehle aur bahar se aakar haath dhone chahiye.
+Sawal: Daant din me kitni baar saaf karein?
+Jawab: Daant din me do baar saaf karne chahiye.
+Sawal: Nahaana kyun zaroori hai?
+Jawab: Nahaane se shareer saaf aur taaza rehta hai.
+Sawal: Kapde saaf kyun pehnein?
+Jawab: Saaf kapdon se bimari kam hoti hai aur achha lagta hai.
+Sawal: Ghar saaf kyun rakhna chahiye?
+Jawab: Saaf ghar me bimari kam hoti hai.
+Sawal: Paise kaise bachayein?
+Jawab: Har mahine thoda paisa alag rakho aur faltu kharch roko.
+Sawal: Kharch likhna kyun achha hai?
+Jawab: Kharch likhne se pata chalta hai paisa kahan gaya.
+Sawal: Udhaar lena kyun soch kar chahiye?
+Jawab: Udhaar wapas karna padta hai, isliye soch kar lena chahiye.
+Sawal: Samay par sona kyun zaroori hai?
+Jawab: Samay par sone se shareer aur dimaag taaza rehte hain.
+Sawal: Phone sone se pehle kyun door rakhein?
+Jawab: Phone ki roshni neend kharab karti hai.
+Sawal: Chalna sehat ke liye kyun achha hai?
+Jawab: Chalne se dil aur shareer mazboot hote hain.
+Sawal: Zyada meetha khane se kya hota hai?
+Jawab: Zyada meetha khane se wazan aur daant ki dikkat hoti hai.
+Sawal: Sabzi khana kyun zaroori hai?
+Jawab: Sabzi se shareer ko vitamin aur taakat milti hai.
+Sawal: Phal khana kyun achha hai?
+Jawab: Phal se vitamin aur paani milta hai.
+Sawal: Doodh peene se kya fayda hai?
+Jawab: Doodh se haddiyan mazboot hoti hain.
+Sawal: Bazaar jaate samay list kyun banayein?
+Jawab: List se zaroori cheez bhoolti nahi aur faltu kharch rukta hai.
+Sawal: Sadak paar karte samay kya dekhein?
+Jawab: Sadak paar karte samay dono or dekho aur zebra crossing istemal karo.
+Sawal: Helmet kyun pehna chahiye?
+Jawab: Helmet sir ko chot se bachata hai.
+Sawal: Seat belt kyun bandhni chahiye?
+Jawab: Seat belt durghatna me jaan bachati hai.
+Sawal: Ajnabi se khana kyun nahi lena chahiye?
+Jawab: Ajnabi ka diya khana nuksaan kar sakta hai.
+Sawal: Apna pata kise batana chahiye?
+Jawab: Apna pata sirf bharose wale logon ko batana chahiye.
+Sawal: Gussa aaye to kya karein?
+Jawab: Gussa aaye to gehri saans lo aur thodi der ruko.
+Sawal: Dukh ho to kya karein?
+Jawab: Dukh ho to kisi apne se baat karo.
+Sawal: Khushi baantne se kya hota hai?
+Jawab: Khushi baantne se badhti hai.
+Sawal: Madad karna kyun achha hai?
+Jawab: Madad karne se rishta mazboot hota hai.
+Sawal: Maafi mangna kyun achha hai?
+Jawab: Maafi mangne se galti sudharti hai aur mann halka hota hai.
+Sawal: Shukriya kehna kyun achha hai?
+Jawab: Shukriya kehne se saamne wale ko achha lagta hai.
+Sawal: Vada nibhana kyun zaroori hai?
+Jawab: Vada nibhane se bharosa banta hai.
+Sawal: Kaam taalna kyun bura hai?
+Jawab: Kaam taalne se kaam badh jata hai aur tension hoti hai.
+Sawal: Subah ki sair ke fayde kya hain?
+Jawab: Subah ki sair se taazi hawa milti hai aur mann khush rehta hai.
+Sawal: Dhoop me topi kyun pehnein?
+Jawab: Topi sir ko dhoop se bachati hai.
+Sawal: Baarish me bheegne se kya ho sakta hai?
+Jawab: Baarish me bheegne se sardi-jukaam ho sakta hai.
+Sawal: Garam khana kyun achha hota hai?
+Jawab: Garam khana taaza hota hai aur pet ke liye achha hai.
+Sawal: Khana dheere kyun khana chahiye?
+Jawab: Dheere khane se khana achhe se pachta hai.
+Sawal: Paani khane ke saath kitna piyein?
+Jawab: Khane ke saath thoda paani piyo, zyada paani baad me piyo.
+Sawal: Aankhon ko aaram kaise dein?
+Jawab: Har 20 minute me door dekho aur palak jhapkao.
+Sawal: Kamar seedhi rakhna kyun zaroori hai?
+Jawab: Seedhi kamar se peeth dard kam hota hai.
+Sawal: Sahi joota pehna kyun zaroori hai?
+Jawab: Sahi joota pair ko chot se bachata hai.
+Sawal: Ghar me bijli bachane ke tareeke kya hain?
+Jawab: Faltu light band karo aur din me khidki kholo.
+Sawal: Nal band karna kyun zaroori hai?
+Jawab: Nal band karne se paani bachta hai.
+Sawal: Kachra dustbin me kyun daalein?
+Jawab: Kachra dustbin me daalne se jagah saaf rehti hai.
+Sawal: Ped ke neeche gaadi kyun nahi khadi karni chahiye?
+Jawab: Tez hawa me tehni gir sakti hai.
+Sawal: Lift me phas jayein to kya karein?
+Jawab: Lift me phas jayein to alarm dabao aur shaant raho.
+Sawal: Aag lag jaye to kya karein?
+Jawab: Aag lag jaye to turant bahar niklo aur madad bulao.
+Sawal: Bijli ke taar ko kyun nahi chhuna chahiye?
+Jawab: Bijli ka taar chhune se jhatka lag sakta hai.
+Sawal: Dawai doctor se bina kyun nahi leni chahiye?
+Jawab: Galat dawai nuksaan kar sakti hai.
+Sawal: Bukhar ho to kya karein?
+Jawab: Bukhar ho to aaram karo, paani piyo aur doctor ko dikhao.
+Sawal: Chot lag jaye to kya karein?
+Jawab: Chot ko saaf paani se dho kar patti bandho.
+Sawal: Padhai ka sahi samay kaun sa hai?
+Jawab: Jab mann taaza ho, subah ka samay padhai ke liye achha hai.
+Sawal: Yaad karne ka achha tareeka kya hai?
+Jawab: Samajh kar padho, likho aur dohrao, yaad pakka hoga.
+Sawal: Revision kyun zaroori hai?
+Jawab: Revision se padha hua bhoolta nahi.
+Sawal: Note banana kyun achha hai?
+Jawab: Note se zaroori baat jaldi milti hai.
+Sawal: Pariksha se pehle kya karein?
+Jawab: Pariksha se pehle revision karo aur achhi neend lo.
+Sawal: Pariksha me ghabrahat kaise kam karein?
+Jawab: Gehri saans lo aur aasan sawal pehle karo.
+Sawal: Ganit me achha kaise banein?
+Jawab: Roz abhyaas karo aur galti samajh kar sudharo.
+Sawal: English seekhne ka tareeka kya hai?
+Jawab: Roz naye shabd seekho, suno aur bolne ka abhyaas karo.
+Sawal: Hindi me achha likhna kaise seekhein?
+Jawab: Roz padho aur chhota paragraph likho.
+Sawal: Padhte samay phone kyun door rakhein?
+Jawab: Phone dhyaan bhatkata hai.
+Sawal: Ek baar me kitni der padhna chahiye?
+Jawab: 25 minute padho, 5 minute aaram karo.
+Sawal: Mushkil vishay kaise padhein?
+Jawab: Mushkil vishay ko chhote hisson me baanto.
+Sawal: Sawal ka jawab likhne ka tareeka kya hai?
+Jawab: Pehle mukhya baat likho, phir vistaar se samjhao.
+Sawal: Shabdawali kaise badhayein?
+Jawab: Roz 5 naye shabd seekho aur vaakya banao.
+Sawal: Pustak padhne ke fayde kya hain?
+Jawab: Pustak padhne se gyaan aur bhasha dono badhte hain.
+Sawal: Samay saarini kyun banayein?
+Jawab: Samay saarini se har vishay ko samay milta hai.
+Sawal: Homework samay par kyun karein?
+Jawab: Samay par homework karne se padhai pakki hoti hai.
+Sawal: Class me dhyaan kaise dein?
+Jawab: Aage baitho, suno aur sawal pucho.
+Sawal: Shikshak se sawal puchna kyun achha hai?
+Jawab: Sawal puchne se shanka door hoti hai.
+Sawal: Dost ke saath padhna kab achha hai?
+Jawab: Jab dono sach me padhein, tab saath padhna achha hai.
+Sawal: Ratna kyun bura hai?
+Jawab: Ratne se baat samajh nahi aati aur jaldi bhool jati hai.
+Sawal: Samajh kar padhna kyun achha hai?
+Jawab: Samajh kar padha hua lambe samay tak yaad rehta hai.
+Sawal: Galti wali copy kyun rakhein?
+Jawab: Galti dekhne se wahi galti dobara nahi hoti.
+Sawal: Pehla draft kya hota hai?
+Jawab: Pehla draft likhne ka pehla roop hai, use sudhara jata hai.
+Sawal: Nibandh kaise likhein?
+Jawab: Nibandh me bhoomika, mukhya bhaag aur nishkarsh likho.
+Sawal: Patra likhne ka tareeka kya hai?
+Jawab: Patra me pata, tareekh, sambodhan aur baat saaf likho.
+Sawal: Vyakaran kyun seekhna chahiye?
+Jawab: Vyakaran se bhasha sahi aur saaf hoti hai.
+Sawal: Sangya kya hai?
+Jawab: Kisi vyakti, jagah ya cheez ke naam ko sangya kehte hain.
+Sawal: Sarvanaam kya hai?
+Jawab: Sangya ki jagah aane wale shabd ko sarvanaam kehte hain.
+Sawal: Kriya kya hai?
+Jawab: Kaam batane wale shabd ko kriya kehte hain.
+Sawal: Visheshan kya hai?
+Jawab: Sangya ki khaasiyat batane wale shabd ko visheshan kehte hain.
+Sawal: Muhavara kya hai?
+Jawab: Muhavara woh vaakyaansh hai jiska matlab shabd se alag hota hai.
+Sawal: Paryayvachi shabd kya hai?
+Jawab: Ek jaise matlab wale shabd paryayvachi hote hain.
+Sawal: Vilom shabd kya hai?
+Jawab: Ulte matlab wale shabd vilom hote hain.
+Sawal: Bhinna kya hai?
+Jawab: Bhinna poore ka hissa batati hai.
+Sawal: Pratishat kya hai?
+Jawab: Pratishat sau me se hissa batata hai.
+Sawal: Tribhuj kya hai?
+Jawab: Teen bhujaon wali aakriti tribhuj hai.
+Sawal: Varg aakriti kya hai?
+Jawab: Chaar barabar bhujaon wali aakriti varg hai.
+Sawal: Vritt kya hai?
+Jawab: Gol aakriti ko vritt kehte hain.
+Sawal: Kon kya hai?
+Jawab: Do rekhaon ke beech ke jhukaav ko kon kehte hain.
+Sawal: Maanchitra kis kaam aata hai?
+Jawab: Maanchitra jagah aur disha samajhne ke kaam aata hai.
+Sawal: Dishaayein kitni hain?
+Jawab: Mukhya dishaayein chaar hain: uttar, dakshin, poorab, paschim.
+Sawal: Itihaas kyun padhna chahiye?
+Jawab: Itihaas se pata chalta hai hum yahan tak kaise pahunche.
+Sawal: Bhugol kyun padhna chahiye?
+Jawab: Bhugol se dharti, nadi, pahad aur mausam samajh aata hai.
+Sawal: Vigyaan kyun padhna chahiye?
+Jawab: Vigyaan se duniya ke niyam samajh aate hain.
+Sawal: Khel padhai me kaise madad karta hai?
+Jawab: Khel se shareer taaza rehta hai aur dhyaan badhta hai.
+Sawal: Sangeet seekhne ke fayde kya hain?
+Jawab: Sangeet se mann shaant hota hai aur dhyaan badhta hai.
+Sawal: Chitra banana kyun achha hai?
+Jawab: Chitra banane se kalpana badhti hai.
+Sawal: Lakshya banana kyun zaroori hai?
+Jawab: Lakshya se pata chalta hai kahan jana hai.
+Sawal: Roz ka chhota abhyaas kyun achha hai?
+Jawab: Roz ka chhota abhyaas bade parinaam deta hai.
