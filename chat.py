@@ -112,7 +112,7 @@ def learn_from_chat(steps=300):
 
 
 print("=" * 58)
-print("  MeraAI ready hai - ye tumhara apna model hai. (version 6)")
+print("  MeraAI ready hai - ye tumhara apna model hai. (version 7)")
 print("  Baat karo, wo tumse seekhta bhi hai.")
 print("  'sikhao' likho = abhi seekho | 'exit' likho = band karo")
 print("=" * 58)
@@ -203,12 +203,13 @@ while True:
     if os.path.exists("facts.txt"):
         with open("facts.txt", "r", encoding="utf-8") as f:
             fact_lines = [ln.strip() for ln in f if ln.strip()]
-        prompt_words = {w.strip("?.,!").lower() for w in prompt.split() if len(w) > 2}
+        stop = {"hai", "kya", "hai?", "ka", "ki", "ke", "me", "mujhe", "tum", "mera", "meri"}
+        prompt_words = {w.strip("?.,!").lower() for w in prompt.split() if len(w) > 2} - stop
         best, best_score = None, 0
         for line in fact_lines:
             if "Jawab:" in line:
                 sawal, jawab = line.split("Jawab:", 1)
-                sawal_words = {w.strip("?.,!:").lower() for w in sawal.split() if len(w) > 2}
+                sawal_words = {w.strip("?.,!:").lower() for w in sawal.split() if len(w) > 2} - stop
                 score = len(prompt_words & sawal_words)
                 if score > best_score:
                     best, best_score = jawab.strip(), score
