@@ -4698,3 +4698,2003 @@ Sawal: Lakshya banana kyun zaroori hai?
 Jawab: Lakshya se pata chalta hai kahan jana hai.
 Sawal: Roz ka chhota abhyaas kyun achha hai?
 Jawab: Roz ka chhota abhyaas bade parinaam deta hai.
+Sawal: Atom ke beech wale hisse ko nucleus kyun kehte hain?
+Jawab: Atom ke beech ghane hisse ko nucleus kehte hain, isme proton aur neutron hote hain.
+Sawal: Electron atom me kahan ghumta hai?
+Jawab: Electron nucleus ke chaaron or alag alag kakshaon me ghumta hai.
+Sawal: Proton par kaun sa charge hota hai?
+Jawab: Proton par dhanaatmak yani positive charge hota hai.
+Sawal: Neutron par charge kyun nahi hota hai?
+Jawab: Neutron par koi charge nahi hota, isliye use neutral kana kehte hain.
+Sawal: Periodic table ko aadhunik roop kisne diya tha?
+Jawab: Periodic table ko aadhunik roop Dmitri Mendeleev ne diya tha.
+Sawal: Hydrogen tatva ka sanket kya likha jata hai?
+Jawab: Hydrogen tatva ka sanket H likha jata hai.
+Sawal: Sodium dhaatu ka sanket Na kyun likhte hain?
+Jawab: Sodium ka sanket Na uske Latin naam Natrium se aaya hai.
+Sawal: Lohe ka rasayanik sanket Fe kis naam se aaya hai?
+Jawab: Lohe ka sanket Fe uske Latin naam Ferrum se aaya hai.
+Sawal: Sone ka rasayanik sanket Au kis naam se aaya hai?
+Jawab: Sone ka sanket Au uske Latin naam Aurum se aaya hai.
+Sawal: Taambe ka rasayanik sanket Cu kis naam se aaya hai?
+Jawab: Taambe ka sanket Cu uske Latin naam Cuprum se aaya hai.
+Sawal: pH scale par 7 wala ghol kaisa mana jata hai?
+Jawab: pH 7 wala ghol neutral mana jata hai, na acid na base.
+Sawal: Neela litmus kagaz acid me kaun sa rang leta hai?
+Jawab: Neela litmus kagaz acid me laal rang le leta hai.
+Sawal: Laal litmus kagaz base me kaun sa rang leta hai?
+Jawab: Laal litmus kagaz base me neela rang le leta hai.
+Sawal: Khane wale namak ka rasayanik naam sodium chloride kyun hai?
+Jawab: Khane wala namak sodium aur chlorine se banta hai, isliye use sodium chloride kehte hain.
+Sawal: Methane gas ka rasayanik formula CH4 kyun likhte hain?
+Jawab: Methane me ek carbon aur chaar hydrogen hote hain, isliye formula CH4 hai.
+Sawal: Ammonia gas ka rasayanik formula NH3 kyun likhte hain?
+Jawab: Ammonia me ek nitrogen aur teen hydrogen hote hain, isliye formula NH3 hai.
+Sawal: Heera aur graphite dono carbon se bane phir alag kyun hain?
+Jawab: Heere me carbon sakht jaali me jude hain, graphite me paraton me, isliye dono alag hain.
+Sawal: Steel banane me lohe me kaun sa tatva milaya jata hai?
+Jawab: Steel banane me lohe me thoda sa carbon milaya jata hai.
+Sawal: Peetal mishradhaatu kin dhaatuon se banti hai?
+Jawab: Peetal taambe aur jaste yani zinc ko mila kar banti hai.
+Sawal: Kansa mishradhaatu kin dhaatuon se banti hai?
+Jawab: Kansa taambe aur raange yani tin ko mila kar banta hai.
+Sawal: Yakrit yani liver shareer me zehrele padarth kaise saaf karta hai?
+Jawab: Liver khoon me mile zehrele padarthon ko tod kar shareer se bahar nikalne layak banata hai.
+Sawal: Gurde yani kidney khoon saaf karke kya banate hain?
+Jawab: Gurde khoon saaf karke gandagi ko peshab ke roop me bahar nikalte hain.
+Sawal: Fefdon me oxygen aur carbon dioxide ki adla badli kahan hoti hai?
+Jawab: Fefdon ki chhoti hawa thailiyon alveoli me oxygen aur carbon dioxide ki adla badli hoti hai.
+Sawal: Dil ke chaar koshth khoon ko alag kyun rakhte hain?
+Jawab: Dil ke chaar koshth shudh aur ashudh khoon ko milne se rokte hain.
+Sawal: Dhamni yani artery khoon ko dil se kahan le jati hai?
+Jawab: Dhamni khoon ko dil se shareer ke baaki hisson tak le jati hai.
+Sawal: Shira yani vein khoon ko wapas kahan laati hai?
+Jawab: Shira shareer se khoon wapas dil tak laati hai.
+Sawal: Laal rakt koshikaein oxygen kaise dhoti hain?
+Jawab: Laal rakt koshikaon me hemoglobin hota hai jo oxygen ko pakad kar dhota hai.
+Sawal: Safed rakt koshikaein rog se kaise ladti hain?
+Jawab: Safed rakt koshikaein keetanuon ko kha kar aur antibody bana kar rog se ladti hain.
+Sawal: Platelets chot lagne par khoon jamane me kaise madad karte hain?
+Jawab: Platelets chot wali jagah ikatthe hokar thakka banate hain, isse khoon behna rukta hai.
+Sawal: Plasma khoon ka kaun sa hissa hota hai?
+Jawab: Plasma khoon ka peela taral hissa hai jisme koshikaein tairti hain.
+Sawal: Ghutne ke jod ko kabza jod yani hinge joint kyun kehte hain?
+Jawab: Ghutna darwaze ke kabze ki tarah ek hi disha me mudta hai, isliye use hinge joint kehte hain.
+Sawal: Manspeshi sikudne se haddi kaise hilti hai?
+Jawab: Manspeshi sikudti hai to haddi ko kheenchti hai, isse shareer hilta hai.
+Sawal: Paseena aane se shareer thanda kyun hota hai?
+Jawab: Paseena twacha se udta hai to shareer ki garmi saath le jata hai, isliye thandak lagti hai.
+Sawal: Jeebh par swaad kalikaein yani taste buds kya karti hain?
+Jawab: Jeebh ki taste buds meetha, namkeen, khatta aur kadwa swaad pehchanti hain.
+Sawal: Aankh ke parde retina par tasveer kaisi banti hai?
+Jawab: Retina par tasveer ulti banti hai, dimaag use seedha samajh leta hai.
+Sawal: Putli yani pupil tez roshni me chhoti kyun ho jati hai?
+Jawab: Tez roshni me putli sikud jati hai taaki aankh me zyada roshni na jaye.
+Sawal: Protein shareer ki banawat ke liye kyun zaroori hai?
+Jawab: Protein manspeshi, twacha aur baal banane aur marammat ke liye zaroori hai.
+Sawal: Carbohydrate khane se shareer ko turant kya milta hai?
+Jawab: Carbohydrate se shareer ko kaam karne ki urja milti hai.
+Sawal: Vitamin A ki kami se raat ko dikhna kyun kam hota hai?
+Jawab: Vitamin A ki kami se ratondhi hoti hai, jisme raat ko kam dikhta hai.
+Sawal: Vitamin K khoon jamne me kaise kaam aata hai?
+Jawab: Vitamin K khoon ka thakka banane wale protein banane me madad karta hai.
+Sawal: Patton ka hara rang chlorophyll se kyun aata hai?
+Jawab: Patton me chlorophyll naam ka hara varnak hota hai, wahi hara rang deta hai.
+Sawal: Beej ankurit hone ke liye kaun si teen cheezein chahiye?
+Jawab: Beej ankurit hone ke liye paani, hawa aur sahi garmi chahiye.
+Sawal: Phoolon me paragan yani pollination madhumakkhi kaise karti hai?
+Jawab: Madhumakkhi ek phool se doosre phool par parag kana le jati hai, isse pollination hota hai.
+Sawal: Jadein mitti se paani kaise sokhti hain?
+Jawab: Jadon ke bareek baal mitti se paani aur khanij sokhte hain.
+Sawal: Patte ke stomata chhed gas ki adla badli kaise karte hain?
+Jawab: Stomata chhedon se carbon dioxide andar jati hai aur oxygen bahar nikalti hai.
+Sawal: Cactus registan me paani kahan jama rakhta hai?
+Jawab: Cactus apne mote tane me paani jama rakhta hai.
+Sawal: Machhli galphadon yani gills se saans kaise leti hai?
+Jawab: Machhli paani ko galphadon se guzaar kar usme ghuli oxygen le leti hai.
+Sawal: Mendhak ka bachcha tadpole bada hokar kaisa badalta hai?
+Jawab: Tadpole ki poonchh gayab hoti hai aur taangein nikalti hain, woh mendhak ban jata hai.
+Sawal: Titli illi yani caterpillar se kaise banti hai?
+Jawab: Illi kokoon me band hokar badalti hai aur titli bankar bahar nikalti hai.
+Sawal: Chamgadar andhere me echolocation se raasta kaise dhundhta hai?
+Jawab: Chamgadar awaaz nikalta hai aur uski goonj sunkar cheezon ki doori samajhta hai.
+Sawal: Shark machhli ki haddiyan cartilage ki kyun hoti hain?
+Jawab: Shark ka dhancha haddi ki jagah naram cartilage se bana hota hai.
+Sawal: Octopus ke teen dil kyun hote hain?
+Jawab: Octopus ke do dil galphadon tak aur ek dil poore shareer tak khoon bhejta hai.
+Sawal: Ullu raat ko andhere me saaf kaise dekhta hai?
+Jawab: Ullu ki badi aankhein kam roshni me bhi saaf dekh leti hain.
+Sawal: Saanp jeebh bahar nikal kar gandh kaise soonghta hai?
+Jawab: Saanp jeebh se hawa ke kana pakadta hai aur munh ke andar wale ang se gandh pehchanta hai.
+Sawal: Penguin ud nahi sakta phir bhi pakshi kyun hai?
+Jawab: Penguin ke pankh hote hain aur woh ande deta hai, isliye woh pakshi hai, bas tairne me tez hai.
+Sawal: Ozone parat suraj ki kaun si kirnein rokti hai?
+Jawab: Ozone parat suraj ki nuksaan wali ultraviolet kirnein rokti hai.
+Sawal: Greenhouse gasein dharti ko garam kyun rakhti hain?
+Jawab: Greenhouse gasein dharti se nikalti garmi ko rok leti hain, isliye dharti garam rehti hai.
+Sawal: Acid varsha factory ke dhuein se kaise banti hai?
+Jawab: Factory ke dhuein ki gasein baarish ke paani me ghul kar use tezabi bana deti hain.
+Sawal: Os yani dew subah ghaas par kaise jamti hai?
+Jawab: Raat ko thandi ghaas par hawa ki bhaap paani ki boondon me badal jati hai, yahi os hai.
+Sawal: Cyclone toofan samundar par kam dabav se kaise banta hai?
+Jawab: Samundar par kam dabav wali jagah ki or hawa tez ghumti hui aati hai aur cyclone banta hai.
+Sawal: Newton ka pehla gati niyam jadatva kya kehta hai?
+Jawab: Newton ka pehla niyam kehta hai cheez apni haalat me rehti hai jab tak bahari bal na lage.
+Sawal: Newton ka teesra gati niyam kriya pratikriya kya hai?
+Jawab: Har kriya ke barabar aur ulti disha me pratikriya hoti hai, yahi Newton ka teesra niyam hai.
+Sawal: Gharshan yani friction chalne me kaise madad karta hai?
+Jawab: Pair aur zameen ke beech gharshan hota hai, isliye pair fisalta nahi aur chalna mumkin hai.
+Sawal: Dravyaamaan yani mass aur bhaar yani weight me kya farak hai?
+Jawab: Mass cheez me padarth ki matra hai, weight us par lagne wala gurutva bal hai.
+Sawal: Ghanatva yani density zyada hone se cheez paani me kyun doobti hai?
+Jawab: Paani se zyada ghanatva wali cheez bhaari hoti hai, isliye doob jati hai.
+Sawal: Keel ki nok par dabav zyada kyun padta hai?
+Jawab: Keel ki nok ka kshetra chhota hota hai, isliye wahan dabav zyada padta hai.
+Sawal: Aaine me paravartan yani reflection se tasveer kaise banti hai?
+Jawab: Roshni aaine se takra kar wapas aati hai, isse aaine me tasveer dikhti hai.
+Sawal: Paani me rakhi chhadi tedi kyun dikhti hai?
+Jawab: Roshni paani se hawa me aate samay mud jati hai, is apvartan se chhadi tedi dikhti hai.
+Sawal: Prism safed roshni ko saat rangon me kaise baantta hai?
+Jawab: Prism har rang ko alag matra me modta hai, isliye safed roshni saat rangon me bant jati hai.
+Sawal: Goonj yani echo pahadon me awaaz dohrati kyun sunai deti hai?
+Jawab: Awaaz pahad se takra kar wapas aati hai, isliye goonj sunai deti hai.
+Sawal: Bijli ke taar me current electron ke behne se kaise banta hai?
+Jawab: Taar me electron ek disha me behte hain, yahi behna current kehlata hai.
+Sawal: Voltage bijli ke dabav ko kaise batata hai?
+Jawab: Voltage batata hai bijli kitne dabav se taar me dhakeli ja rahi hai.
+Sawal: Resistance yani rodh current ko kaise rokta hai?
+Jawab: Resistance current ke behne me rukawat dalta hai aur use ohm me napte hain.
+Sawal: Battery rasayanik urja ko bijli me kaise badalti hai?
+Jawab: Battery ke andar rasayanik kriya electron ko dhakelti hai, isse bijli banti hai.
+Sawal: Fuse taar zyada current aane par kyun pighal jata hai?
+Jawab: Zyada current se fuse taar garam hokar pighal jata hai aur circuit tod deta hai.
+Sawal: Transformer voltage ko badha ya ghata kaise deta hai?
+Jawab: Transformer kundliyon ke ghumav badal kar voltage badha ya ghata deta hai.
+Sawal: Compass ki sui hamesha uttar disha kyun dikhati hai?
+Jawab: Compass ki chumbakiya sui dharti ke chumbakiya kshetra ki or ghum kar uttar dikhati hai.
+Sawal: Static bijli se baal kanghi ki or kyun khade hote hain?
+Jawab: Kanghi ghisne se charge banta hai jo baalon ko apni or kheenchta hai.
+Sawal: X-ray haddi ki tasveer kaise banati hai?
+Jawab: X-ray naram hisso se guzar jati hai par haddi se rukti hai, isse haddi ki tasveer banti hai.
+Sawal: Fiber optic taar me jaankari roshni se kaise jaati hai?
+Jawab: Fiber optic ke bareek kaanch taar me roshni ke sanket jaankari le jate hain.
+Sawal: Suraj grahan chaand ke beech aane se kaise hota hai?
+Jawab: Chaand suraj aur dharti ke beech aa jata hai to suraj grahan hota hai.
+Sawal: Chandra grahan dharti ki chhaya se kaise hota hai?
+Jawab: Dharti ki chhaya chaand par padti hai to chandra grahan hota hai.
+Sawal: Mausam ki rituen dharti ke jhukav se kaise banti hain?
+Jawab: Dharti ki dhuri jhuki hai, isliye saal bhar alag hisso par suraj ki kirnein seedhi padti hain aur rituen banti hain.
+Sawal: Black hole se roshni bhi bahar kyun nahi nikal pati hai?
+Jawab: Black hole ka gurutva itna tez hai ki roshni bhi usse bahar nahi nikal pati.
+Sawal: Akashganga galaxy me suraj kahan sthit hai?
+Jawab: Suraj Akashganga galaxy ki ek baanh me sthit hai.
+Sawal: Taaron ke andar hydrogen helium me badal kar roshni kaise deta hai?
+Jawab: Taaron me hydrogen jud kar helium banta hai aur is fusion se roshni aur garmi nikalti hai.
+Sawal: Dhruv tara uttar disha pehchanne me kaise kaam aata hai?
+Jawab: Dhruv tara lagbhag sthir rehta hai aur uttar disha me dikhta hai.
+Sawal: Shukra grah sabse garam grah kyun mana jata hai?
+Jawab: Shukra ke ghane vatavaran me garmi phans jati hai, isliye woh sabse garam grah hai.
+Sawal: Neptune grah suraj se sabse door wala grah kyun hai?
+Jawab: Aath grahon me Neptune suraj se sabse zyada doori par ghumta hai.
+Sawal: Dhumketu yani comet ki poonchh suraj ke paas kyun banti hai?
+Jawab: Suraj ke paas dhumketu ki barf bhaap banti hai aur poonchh ki tarah peeche dikhti hai.
+Sawal: Chromosome ke 23 jode vansh ki jaankari kaise le jate hain?
+Jawab: Chromosome me gene hote hain jo maa baap se bachche tak vansh ki jaankari le jate hain.
+Sawal: O blood group ko sarvadaata kyun kehte hain?
+Jawab: O blood group wala khoon lagbhag sabko diya ja sakta hai, isliye use sarvadaata kehte hain.
+Sawal: Insulin hormone khoon ki shakkar kaise ghataata hai?
+Jawab: Insulin khoon ki shakkar ko koshikaon me bhejne me madad karta hai, isse shakkar ghatti hai.
+Sawal: Adrenaline hormone dar ke samay dhadkan kyun badha deta hai?
+Jawab: Adrenaline shareer ko khatre ke liye taiyaar karta hai, isliye dhadkan tez ho jati hai.
+Sawal: Malaria bukhar Anopheles machhar ke kaatne se kaise failta hai?
+Jawab: Anopheles machhar malaria ke parjeevi ko kaatne par khoon me chhod deta hai.
+Sawal: Dengue bukhar Aedes machhar se kaise failta hai?
+Jawab: Aedes machhar dengue virus ko ek insaan se doosre tak le jata hai.
+Sawal: Dahi jamane me Lactobacillus bacteria kya karta hai?
+Jawab: Lactobacillus doodh ki shakkar ko lactic acid me badalta hai, isse dahi jamta hai.
+Sawal: Roti phoolne me bhaap ka kya yogdaan hai?
+Jawab: Roti ke andar ka paani bhaap banta hai aur roti ko phula deta hai.
+Sawal: Fridge me khana der se kharab kyun hota hai?
+Jawab: Thand me keetanu dheere badhte hain, isliye fridge me khana der se kharab hota hai.
+Sawal: Sabun haathon ke keetanu kaise hatata hai?
+Jawab: Sabun tel aur gandagi ko ghola kar paani ke saath baha deta hai, keetanu bhi saath beh jate hain.
+Sawal: Mohenjo-daro Sindhu ghati sabhyata ka sheher kis nadi ke paas tha?
+Jawab: Mohenjo-daro Sindhu nadi ke paas basa Sindhu ghati sabhyata ka sheher tha.
+Sawal: Chandragupta Maurya ne Maurya samrajya ki neev kahan rakhi thi?
+Jawab: Chandragupta Maurya ne Pataliputra ko rajdhani bana kar Maurya samrajya ki neev rakhi thi.
+Sawal: Chanakya ki Arthashastra kitaab kis vishay par hai?
+Jawab: Arthashastra rajya chalane, arthavyavastha aur rajniti par Chanakya ki kitaab hai.
+Sawal: Samrat Ashoka Kalinga yuddh ke baad kis dharm ki or jhuka?
+Jawab: Kalinga yuddh ke baad Ashoka hinsa chhod kar Bauddh dharm ki or jhuka.
+Sawal: Aryabhata ganitagya ne shunya aur prithvi ke ghumne par kya bataya tha?
+Jawab: Aryabhata ne shunya ke istemal aur dharti ke apni dhuri par ghumne ki baat batayi thi.
+Sawal: Nalanda vishvavidyalaya prachin kaal me kis rajya me tha?
+Jawab: Nalanda vishvavidyalaya aaj ke Bihar rajya me tha.
+Sawal: Harshavardhan samrat ki rajdhani Kannauj kis nadi ke kinare thi?
+Jawab: Harshavardhan ki rajdhani Kannauj Ganga nadi ke kinare thi.
+Sawal: Prithviraj Chauhan ka rajya Delhi aur Ajmer se kaise juda tha?
+Jawab: Prithviraj Chauhan Delhi aur Ajmer dono ka shasak tha.
+Sawal: Akbar Mughal samrat ne Fatehpur Sikri sheher kyun basaya tha?
+Jawab: Akbar ne apni rajdhani ke roop me Fatehpur Sikri basaya tha.
+Sawal: Shah Jahan ne Taj Mahal kiski yaad me banwaya tha?
+Jawab: Shah Jahan ne Taj Mahal apni begum Mumtaz Mahal ki yaad me banwaya tha.
+Sawal: Chhatrapati Shivaji Maharaj ne Maratha samrajya ki neev kahan rakhi thi?
+Jawab: Shivaji Maharaj ne Maharashtra ke pahadi kilon se Maratha samrajya ki neev rakhi thi.
+Sawal: Maharana Pratap Haldighati yuddh me kis Mughal samrat se lade the?
+Jawab: Maharana Pratap Haldighati me Akbar ki sena se lade the.
+Sawal: Rani Lakshmibai 1857 me Jhansi ki raksha kis se kar rahi thi?
+Jawab: Rani Lakshmibai 1857 me Angrezon se Jhansi ki raksha kar rahi thi.
+Sawal: Mangal Pandey 1857 ke vidroh me kis sena ke sipahi the?
+Jawab: Mangal Pandey Angrezon ki Bharatiya sena ke sipahi the.
+Sawal: Bhagat Singh ko Lahore me kis saal phansi di gayi thi?
+Jawab: Bhagat Singh ko 1931 me Lahore me phansi di gayi thi.
+Sawal: Subhas Chandra Bose ne Azad Hind Fauj kahan khadi ki thi?
+Jawab: Subhas Chandra Bose ne Singapore me Azad Hind Fauj khadi ki thi.
+Sawal: Sardar Patel ko Loh Purush kyun kaha jata hai?
+Jawab: Sardar Patel ne desi riyasaton ko jod kar Bharat ek kiya, isliye unhe Loh Purush kehte hain.
+Sawal: Dr B R Ambedkar samvidhan sabha me kis samiti ke adhyaksh the?
+Jawab: Dr Ambedkar samvidhan ki masuda samiti yani drafting committee ke adhyaksh the.
+Sawal: Jallianwala Bagh narsanhaar Amritsar me kis saal hua tha?
+Jawab: Jallianwala Bagh narsanhaar 1919 me Amritsar me hua tha.
+Sawal: Dandi March me Gandhiji ne namak kanoon kyun toda tha?
+Jawab: Gandhiji ne Angrezon ke namak kar ke khilaf Dandi me namak bana kar kanoon toda tha.
+Sawal: Bharat-Pakistan batwara kis saal hua tha?
+Jawab: Bharat aur Pakistan ka batwara 1947 me hua tha.
+Sawal: Goa Portuguese shasan se kis saal azaad hua tha?
+Jawab: Goa 1961 me Portuguese shasan se azaad hua tha.
+Sawal: Bangladesh mukti yuddh me Bharat ne kis saal madad ki thi?
+Jawab: Bharat ne 1971 ke yuddh me Bangladesh ki madad ki thi.
+Sawal: Kargil yuddh Bharat aur Pakistan ke beech kis saal hua tha?
+Jawab: Kargil yuddh 1999 me hua tha.
+Sawal: Pokhran me Bharat ka pehla parmanu parikshan kis saal hua tha?
+Jawab: Pokhran me pehla parmanu parikshan 1974 me hua tha.
+Sawal: Harit Kranti se Bharat me gehu aur chawal ki paidawar kaise badhi?
+Jawab: Harit Kranti me behtar beej, khaad aur sinchai se gehu chawal ki paidawar badhi.
+Sawal: Shwet Kranti doodh utpadan me Verghese Kurien se kaise judi hai?
+Jawab: Verghese Kurien ne Amul sahkari model se doodh utpadan badhaya, yahi Shwet Kranti hai.
+Sawal: Chandrayaan-3 ne chaand ke dakshin dhruv par kab safal landing ki thi?
+Jawab: Chandrayaan-3 ne August 2023 me chaand ke dakshin dhruv ke paas safal landing ki thi.
+Sawal: Aditya-L1 mission suraj ke adhyayan ke liye kahan bheja gaya hai?
+Jawab: Aditya-L1 suraj ka adhyayan karne ke liye Lagrange point L1 ki or bheja gaya hai.
+Sawal: Rakesh Sharma antariksh jaane wale pehle Bharatiya kis saal bane the?
+Jawab: Rakesh Sharma 1984 me antariksh jaane wale pehle Bharatiya bane the.
+Sawal: Godavari nadi ko Dakshin Ganga kyun kehte hain?
+Jawab: Godavari dakshin Bharat ki sabse lambi nadi hai, isliye use Dakshin Ganga kehte hain.
+Sawal: Kaveri nadi Karnataka se nikal kar kis rajya me samundar se milti hai?
+Jawab: Kaveri Tamil Nadu me Bangal ki khadi se milti hai.
+Sawal: Mahanadi par bana Hirakud bandh kis rajya me hai?
+Jawab: Hirakud bandh Odisha me Mahanadi par bana hai.
+Sawal: Bhakra bandh Sutlej nadi par kis rajya me sthit hai?
+Jawab: Bhakra bandh Himachal Pradesh me Sutlej nadi par hai.
+Sawal: Chilika jheel Odisha me khaare paani ke liye kyun jaani jati hai?
+Jawab: Chilika Bharat ki sabse badi khaare paani ki jheel hai.
+Sawal: Loktak jheel Manipur me tairte dweepon ke liye kyun mashhoor hai?
+Jawab: Loktak jheel me phumdi naam ke tairte dweep hote hain.
+Sawal: Pangong jheel Ladakh me rang badalne ke liye kyun jaani jati hai?
+Jawab: Pangong jheel ka paani din bhar me neele ke alag rang dikhata hai.
+Sawal: Rann of Kutch Gujarat me safed namak ke registan ke liye kyun mashhoor hai?
+Jawab: Rann of Kutch me namak ki safed parat wala vishaal maidan hai.
+Sawal: Paschimi Ghat Sahyadri pahadiyaan kis samundar ke saath saath chalti hain?
+Jawab: Paschimi Ghat Arab Sagar ke kinare ke saath saath chalti hain.
+Sawal: Nilgiri pahadiyaan dakshin Bharat me kin rajyon ke sangam par hain?
+Jawab: Nilgiri pahadiyaan Tamil Nadu, Kerala aur Karnataka ke sangam ke paas hain.
+Sawal: Kanyakumari Bharat ke dakshin sire par kin samundaron ka sangam hai?
+Jawab: Kanyakumari par Arab Sagar, Bangal ki khadi aur Hind Mahasagar milte hain.
+Sawal: Arunachal ke Dong gaon me Bharat ka suraj sabse pehle kyun dikhta hai?
+Jawab: Dong Bharat ke sabse poorvi hisse me hai, isliye wahan suraj sabse pehle dikhta hai.
+Sawal: Kark rekha Bharat ke beech se guzar kar mausam par kya asar dalti hai?
+Jawab: Kark rekha ke kaaran Bharat ka bada hissa garam ushnakatibandhiya mausam rakhta hai.
+Sawal: Bharat ka manak samay IST Greenwich samay se kitna aage hai?
+Jawab: Bharat ka samay IST Greenwich samay se saade paanch ghante aage hai.
+Sawal: Dakshin-paschim monsoon Bharat me aam taur par kis mahine aata hai?
+Jawab: Dakshin-paschim monsoon aam taur par June ke shuru me Kerala pahunchta hai.
+Sawal: Mawsynram Meghalaya me sabse zyada baarish ke liye kyun jaana jata hai?
+Jawab: Mawsynram duniya ke sabse zyada baarish wale sthanon me se ek hai.
+Sawal: Andaman dweep samooh Bangal ki khadi me kis desh ke paas hai?
+Jawab: Andaman dweep Myanmar ke dakshin me Bangal ki khadi me hai.
+Sawal: Lakshadweep dweep samooh kis samundar me sthit hai?
+Jawab: Lakshadweep Arab Sagar me sthit hai.
+Sawal: Satpura pahadiyaan Narmada aur Tapi nadiyon ke beech kaise sthit hain?
+Jawab: Satpura pahadiyaan Narmada ke dakshin aur Tapi ke uttar me faili hain.
+Sawal: Deccan ka pathaar dakshin Bharat me kin pahadiyon ke beech hai?
+Jawab: Deccan pathaar Paschimi aur Poorvi Ghat ke beech faila hai.
+Sawal: Kathakali nritya Kerala me veshbhusha ke liye kyun pehchana jata hai?
+Jawab: Kathakali me bade mukut aur rang-biranga chehra rang iski pehchan hai.
+Sawal: Bharatanatyam nritya ka mool rajya Tamil Nadu kyun mana jata hai?
+Jawab: Bharatanatyam Tamil Nadu ke mandiron se nikla prachin nritya hai.
+Sawal: Bihu tyohar Assam me fasal katne se kaise juda hai?
+Jawab: Bihu Assam me nayi fasal aur naye saal ka tyohar hai.
+Sawal: Onam tyohar Kerala me Raja Mahabali ki katha se kaise juda hai?
+Jawab: Onam par mana jata hai Raja Mahabali apni praja se milne aate hain.
+Sawal: Pongal tyohar Tamil Nadu me suraj ko dhanyavaad kyun deta hai?
+Jawab: Pongal me fasal ke liye suraj ko dhanyavaad diya jata hai.
+Sawal: Garba nritya Gujarat me Navratri me kyun kiya jata hai?
+Jawab: Garba Navratri me Devi ki aaradhana me gol ghum kar kiya jata hai.
+Sawal: Hornbill mahotsav Nagaland me janjaatiya sanskriti kaise dikhata hai?
+Jawab: Hornbill mahotsav me Nagaland ki janjaatiyan apna nritya sangeet dikhati hain.
+Sawal: Kumbh Mela Prayagraj me kin nadiyon ke sangam par lagta hai?
+Jawab: Kumbh Mela Prayagraj me Ganga, Yamuna aur Saraswati ke sangam par lagta hai.
+Sawal: Pushkar mela Rajasthan me oonton ke liye kyun mashhoor hai?
+Jawab: Pushkar mele me badi sankhya me oont khareede beche jate hain.
+Sawal: Ganesh Chaturthi Maharashtra me visarjan ke saath kyun manayi jati hai?
+Jawab: Ganesh Chaturthi me Ganesh ji ko ghar laakar pooja ke baad paani me visarjan karte hain.
+Sawal: Devanagari lipi Hindi ke alawa kin bhashaon me istemal hoti hai?
+Jawab: Devanagari lipi Marathi, Nepali aur Sanskrit me bhi istemal hoti hai.
+Sawal: Gurmukhi lipi Punjabi bhasha likhne me kyun istemal hoti hai?
+Jawab: Gurmukhi lipi Punjabi likhne ki paramparik lipi hai.
+Sawal: Bharat ke samvidhan ki aathvi anusuchi me kitni bhashayein hain?
+Jawab: Aathvi anusuchi me 22 bhashayein shamil hain.
+Sawal: Hindi Diwas har saal 14 September ko kyun manaya jata hai?
+Jawab: 14 September 1949 ko Hindi ko rajbhasha chuna gaya tha, isliye Hindi Diwas manate hain.
+Sawal: Rajya Sabha ko sansad ka upari sadan kyun kehte hain?
+Jawab: Rajya Sabha rajyon ka pratinidhitva karti hai aur sthayi sadan hai, isliye upari sadan kehte hain.
+Sawal: Sarvochch Nyayalaya yani Supreme Court Bharat me kahan sthit hai?
+Jawab: Supreme Court New Delhi me sthit hai.
+Sawal: Rajyapal ko rajya me kaun niyukt karta hai?
+Jawab: Rajyapal ko Bharat ke Rashtrapati niyukt karte hain.
+Sawal: Mukhyamantri rajya sarkar me kis pad ke barabar hota hai?
+Jawab: Mukhyamantri rajya sarkar ka pramukh hota hai, jaise kendra me Pradhan Mantri.
+Sawal: Bharat me vote dene ki nyuntam umar kitni hai?
+Jawab: Bharat me vote dene ki nyuntam umar 18 saal hai.
+Sawal: Chunav Aayog Bharat me chunav karane ka kaam kaise karta hai?
+Jawab: Chunav Aayog matdaata suchi, chunav tareekh aur niyamon ki dekhrekh karta hai.
+Sawal: Swami Vivekananda ne Chicago dharm sansad me kis saal bhashan diya tha?
+Jawab: Swami Vivekananda ne 1893 me Chicago me bhashan diya tha.
+Sawal: Savitribai Phule Bharat ki pehli mahila shikshika kyun mani jati hain?
+Jawab: Savitribai Phule ne ladkiyon ke liye pehla school khola aur padhaya.
+Sawal: Raja Ram Mohan Roy ne sati pratha ke khilaf kyun awaaz uthayi thi?
+Jawab: Raja Ram Mohan Roy ne sati pratha ko amanveeya bata kar use band karwaya.
+Sawal: Indira Gandhi Bharat ki pehli mahila Pradhan Mantri kab bani thi?
+Jawab: Indira Gandhi 1966 me Bharat ki pehli mahila Pradhan Mantri bani thi.
+Sawal: Pratibha Patil Bharat ki pehli mahila Rashtrapati kab bani thi?
+Jawab: Pratibha Patil 2007 me Bharat ki pehli mahila Rashtrapati bani thi.
+Sawal: Kalpana Chawla antariksh jaane wali pehli Bharatiya mool ki mahila kyun mani jati hain?
+Jawab: Kalpana Chawla Bharat me janmi pehli mahila thi jo antariksh gayi.
+Sawal: Vikram Sarabhai ko Bharatiya antariksh karyakram ka janak kyun kehte hain?
+Jawab: Vikram Sarabhai ne ISRO ki neev rakhi, isliye unhe antariksh karyakram ka janak kehte hain.
+Sawal: Homi Bhabha ko Bharat ke parmanu karyakram ka janak kyun kehte hain?
+Jawab: Homi Bhabha ne parmanu urja sansthan banaya, isliye unhe parmanu karyakram ka janak kehte hain.
+Sawal: C V Raman ko Raman prabhav khojne par kaun sa puraskar mila tha?
+Jawab: C V Raman ko Raman prabhav ke liye Nobel Puraskar mila tha.
+Sawal: Premchand ke upanyas Godaan me kisaan ki kahani kyun prasiddh hai?
+Jawab: Godaan me Hori kisaan ke sangharsh ki kahani hai, isliye prasiddh hai.
+Sawal: Kapil Dev ki kaptani me Bharat ne cricket World Cup kis saal jeeta tha?
+Jawab: Bharat ne 1983 me Kapil Dev ki kaptani me World Cup jeeta tha.
+Sawal: Neeraj Chopra ne Tokyo Olympics me bhala phenk me kaun sa padak jeeta tha?
+Jawab: Neeraj Chopra ne Tokyo Olympics me bhala phenk me swarn padak jeeta tha.
+Sawal: Dhyan Chand ko hockey ka jadugar kyun kaha jata hai?
+Jawab: Dhyan Chand ki hockey kala dekh kar log unhe jadugar kehte the.
+Sawal: Vishwanathan Anand shatranj me paanch baar vishwa champion kaise bane?
+Jawab: Vishwanathan Anand ne paanch baar vishwa shatranj khitab jeeta.
+Sawal: Abhinav Bindra ne Beijing Olympics me nishanebaji me kaun sa padak jeeta tha?
+Jawab: Abhinav Bindra ne 2008 Beijing Olympics me swarn padak jeeta tha.
+Sawal: Bodh Gaya me Gautam Buddha ko gyaan kis ped ke neeche mila tha?
+Jawab: Bodh Gaya me Buddha ko peepal ke ped ke neeche gyaan mila tha.
+Sawal: Khajuraho ke mandir Madhya Pradesh me kis kala ke liye jaane jate hain?
+Jawab: Khajuraho ke mandir apni murti kala ke liye jaane jate hain.
+Sawal: Ellora ki Kailasa gufa Maharashtra me chattan kaat kar kaise bani hai?
+Jawab: Kailasa mandir ek hi vishaal chattan ko kaat kar banaya gaya hai.
+Sawal: Meenakshi mandir Madurai me kis devi ko samarpit hai?
+Jawab: Meenakshi mandir Devi Meenakshi ko samarpit hai.
+Sawal: Somnath mandir Gujarat me samundar kinare kyun prasiddh hai?
+Jawab: Somnath baarah Jyotirlingon me se pehla mana jata hai.
+Sawal: Muzaffarpur Bihar me litchi ke liye kyun mashhoor hai?
+Jawab: Muzaffarpur ki Shahi litchi apni mithaas ke liye mashhoor hai.
+Sawal: Nagpur Maharashtra me santre ke liye kyun jaana jata hai?
+Jawab: Nagpur ke santre prasiddh hain, isliye use santra nagri kehte hain.
+Sawal: Ratnagiri Maharashtra ka Alphonso aam kyun khaas mana jata hai?
+Jawab: Ratnagiri ka Alphonso aam swaad aur khushboo me sabse khaas mana jata hai.
+Sawal: Pampore Kashmir me kesar ki kheti ke liye kyun mashhoor hai?
+Jawab: Pampore me duniya ka prasiddh kesar ugaya jata hai.
+Sawal: Guntur Andhra Pradesh me laal mirchi ke liye kyun jaana jata hai?
+Jawab: Guntur laal mirchi ka bada bazaar hai.
+Sawal: Coorg Karnataka me coffee ke baganon ke liye kyun mashhoor hai?
+Jawab: Coorg ki pahadiyon me coffee ke bade bagan hain.
+Sawal: Chhattisgarh ko dhan ka katora kyun kaha jata hai?
+Jawab: Chhattisgarh me dhan ki paidawar bahut zyada hoti hai, isliye use dhan ka katora kehte hain.
+Sawal: Delhi Metro Bharat me pehli baar kis saal chali thi?
+Jawab: Delhi Metro 2002 me pehli baar chali thi.
+Sawal: Vande Bharat train Bharat me tez yatra ke liye kyun jaani jati hai?
+Jawab: Vande Bharat Bharat me bani tez gati wali train hai.
+Sawal: Yoga Diwas har saal 21 June ko kyun manaya jata hai?
+Jawab: 21 June ko Antarrashtriya Yoga Diwas manaya jata hai, Bharat ke prastaav par shuru hua tha.
+Sawal: Sahara registan me din aur raat ke tapmaan me bada farak kyun hota hai?
+Jawab: Ret din me tez garam hoti hai aur raat me garmi jaldi chhod deti hai, isliye farak bada hota hai.
+Sawal: Nile nadi kis mahadweep me behti hai?
+Jawab: Nile nadi Africa mahadweep me behti hai aur Mediterranean samundar me girti hai.
+Sawal: Andes pahad shringkhala kis mahadweep me hai?
+Jawab: Andes pahad shringkhala South America me hai aur duniya ki sabse lambi pahad shringkhala hai.
+Sawal: Australia ko sabse chhota mahadweep kyun kehte hain?
+Jawab: Australia ka kshetrafal baaki mahadweepon se kam hai, isliye use sabse chhota mahadweep kehte hain.
+Sawal: Japan ko suraj ugne ka desh kyun kehte hain?
+Jawab: Japan Asia ke purvi hisse me hai jahan suraj pehle dikhta hai, isliye use suraj ugne ka desh kehte hain.
+Sawal: Brazil me kaun si bhasha sabse zyada boli jati hai?
+Jawab: Brazil me Portuguese bhasha sabse zyada boli jati hai.
+Sawal: Egypt ki mudra kaun si hai?
+Jawab: Egypt ki mudra Egyptian pound hai.
+Sawal: Switzerland kis cheez ke liye duniya bhar me mashhoor hai?
+Jawab: Switzerland ghadiyon, chocolate, bankon aur Alps pahadon ke liye mashhoor hai.
+Sawal: Iceland me jwalamukhi zyada kyun hain?
+Jawab: Iceland do tectonic plates ke kinare par hai, isliye wahan jwalamukhi aur garm chashme aam hain.
+Sawal: Dead Sea me insaan aasani se kyun tair sakta hai?
+Jawab: Dead Sea ke paani me namak bahut zyada hai, isliye paani ghana hota hai aur shareer upar rehta hai.
+Sawal: Panama Canal kis kaam aati hai?
+Jawab: Panama Canal Atlantic aur Pacific mahasagaron ko jodti hai, jahazon ka lamba chakkar bach jata hai.
+Sawal: Suez Canal kin samundaron ko jodti hai?
+Jawab: Suez Canal Mediterranean samundar aur Red Sea ko jodti hai.
+Sawal: Mount Kilimanjaro kis desh me hai?
+Jawab: Mount Kilimanjaro Tanzania me hai aur Africa ki sabse unchi choti hai.
+Sawal: Victoria Falls kin deshon ki seema par hai?
+Jawab: Victoria Falls Zambia aur Zimbabwe ki seema par Zambezi nadi par hai.
+Sawal: Great Barrier Reef kahan sthit hai?
+Jawab: Great Barrier Reef Australia ke uttar-purvi kinare ke paas Coral Sea me hai.
+Sawal: Antarctica me sthayi aabadi kyun nahi hai?
+Jawab: Antarctica me atyant thand aur barf hai, wahan sirf shodhkarta kuch samay ke liye rehte hain.
+Sawal: Equator rekha dharti ko kin do hisson me baantti hai?
+Jawab: Equator rekha dharti ko uttari aur dakshini golardh me baantti hai.
+Sawal: Tropic of Cancer Bharat ke kin rajyon se guzarta hai?
+Jawab: Tropic of Cancer Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura aur Mizoram se guzarta hai.
+Sawal: Bharat me sabse zyada baarish kahan hoti hai?
+Jawab: Bharat me sabse zyada baarish Meghalaya ke Mawsynram me hoti hai.
+Sawal: Chilika jheel kis rajya me hai?
+Jawab: Chilika jheel Odisha me hai aur Bharat ki sabse badi khare paani ki jheelon me se ek hai.
+Sawal: Krishna nadi kis samundar me girti hai?
+Jawab: Krishna nadi Bay of Bengal me girti hai.
+Sawal: Kaveri nadi par bana prasiddh baandh kaun sa hai?
+Jawab: Kaveri nadi par Krishna Raja Sagara baandh prasiddh hai.
+Sawal: Bhakra Nangal baandh kis nadi par hai?
+Jawab: Bhakra Nangal baandh Sutlej nadi par hai.
+Sawal: Hirakud baandh kis rajya me hai?
+Jawab: Hirakud baandh Odisha me Mahanadi par bana hai.
+Sawal: Bharat ka pehla mahila rashtrapati kaun thi?
+Jawab: Bharat ki pehli mahila rashtrapati Pratibha Patil thi.
+Sawal: Bharat ki pehli mahila pradhan mantri kaun thi?
+Jawab: Bharat ki pehli mahila pradhan mantri Indira Gandhi thi.
+Sawal: Chauri Chaura ghatna ke baad Gandhiji ne kaun sa andolan roka tha?
+Jawab: Chauri Chaura ghatna ke baad Gandhiji ne Asahyog Andolan rok diya tha.
+Sawal: Jallianwala Bagh hatyakand kis saal hua tha?
+Jawab: Jallianwala Bagh hatyakand 1919 me Amritsar me hua tha.
+Sawal: Quit India Andolan kis saal shuru hua tha?
+Jawab: Quit India Andolan 1942 me shuru hua tha.
+Sawal: Bharat ka samvidhan likhne wali sabha ke adhyaksh kaun the?
+Jawab: Samvidhan Sabha ke adhyaksh Dr Rajendra Prasad the.
+Sawal: Dr B R Ambedkar ko samvidhan ka janak kyun kehte hain?
+Jawab: Dr B R Ambedkar samvidhan masuda samiti ke adhyaksh the, isliye unhe samvidhan ka janak kehte hain.
+Sawal: Ashoka ne Kalinga yuddh ke baad kaun sa dharm apnaya?
+Jawab: Ashoka ne Kalinga yuddh ke baad Buddhism apnaya.
+Sawal: Mughal samrajya ki neev kisne rakhi thi?
+Jawab: Mughal samrajya ki neev Babur ne 1526 me rakhi thi.
+Sawal: Akbar ke darbar ke nau ratnon me sangeetkar kaun tha?
+Jawab: Akbar ke nau ratnon me sangeetkar Tansen tha.
+Sawal: Shivaji Maharaj ne kis samrajya ki sthapna ki thi?
+Jawab: Shivaji Maharaj ne Maratha samrajya ki sthapna ki thi.
+Sawal: Rani Lakshmibai kis shahar ki rani thi?
+Jawab: Rani Lakshmibai Jhansi ki rani thi.
+Sawal: Pehla vishwa yuddh kis saal shuru hua tha?
+Jawab: Pehla vishwa yuddh 1914 me shuru hua tha.
+Sawal: Dusra vishwa yuddh kis saal khatm hua tha?
+Jawab: Dusra vishwa yuddh 1945 me khatm hua tha.
+Sawal: Berlin ki deewaar kis saal giri thi?
+Jawab: Berlin ki deewaar 1989 me giri thi.
+Sawal: Sanyukt Rashtra Sangh ka mukhyalaya kahan hai?
+Jawab: Sanyukt Rashtra Sangh ka mukhyalaya New York me hai.
+Sawal: Nobel Puraskar kis ke naam par diya jata hai?
+Jawab: Nobel Puraskar Alfred Nobel ke naam par diya jata hai.
+Sawal: Bharat se pehla Nobel Puraskar kisne jeeta tha?
+Jawab: Bharat se pehla Nobel Puraskar Rabindranath Tagore ne sahitya me jeeta tha.
+Sawal: C V Raman ko Nobel kis khoj ke liye mila tha?
+Jawab: C V Raman ko Raman effect ki khoj ke liye Nobel mila tha.
+Sawal: Homi Bhabha ko Bharat me kis ka janak kehte hain?
+Jawab: Homi Bhabha ko Bharat ke parmanu karyakram ka janak kehte hain.
+Sawal: Vikram Sarabhai ko kis kshetra ka janak kehte hain?
+Jawab: Vikram Sarabhai ko Bharat ke antariksh karyakram ka janak kehte hain.
+Sawal: Pehli Bharatiya mahila antariksh yatri kaun thi?
+Jawab: Pehli Bharatiya mool ki mahila antariksh yatri Kalpana Chawla thi.
+Sawal: Rakesh Sharma antariksh me kis saal gaye the?
+Jawab: Rakesh Sharma 1984 me antariksh me gaye the.
+Sawal: Aryabhatta ne ganit me kaun si mahatvapurna baat batayi thi?
+Jawab: Aryabhatta ne pi ka sahi maan aur dharti ke ghumne ki baat batayi thi.
+Sawal: Charaka kis vigyaan ke liye prasiddh hain?
+Jawab: Charaka Ayurveda ke liye prasiddh hain, unki kitaab Charaka Samhita hai.
+Sawal: Insaan ke shareer me sabse chhoti haddi kahan hoti hai?
+Jawab: Sabse chhoti haddi kaan me hoti hai, use stapes kehte hain.
+Sawal: Insaan ke shareer ki sabse lambi haddi kaun si hai?
+Jawab: Sabse lambi haddi jaangh ki femur hai.
+Sawal: Khoon me oxygen kaun le jata hai?
+Jawab: Khoon me laal koshikao me maujood hemoglobin oxygen le jata hai.
+Sawal: Fefdon ka mukhya kaam kya hai?
+Jawab: Fefde hawa se oxygen lete hain aur carbon dioxide bahar nikalte hain.
+Sawal: Gurda shareer me kya kaam karta hai?
+Jawab: Gurda khoon saaf karke gandagi peshab ke roop me bahar nikalta hai.
+Sawal: Jigar ka ek mukhya kaam kya hai?
+Jawab: Jigar shareer ke zehreele padarth saaf karta hai aur pitt banata hai.
+Sawal: Insulin shareer me kahan banta hai?
+Jawab: Insulin agnyashay yani pancreas me banta hai.
+Sawal: Diabetes me shareer me kya bigadta hai?
+Jawab: Diabetes me insulin ki kami ya asar kam hone se khoon me cheeni badh jati hai.
+Sawal: Haddiyon ko mazboot rakhne ke liye kaun sa tatva zaroori hai?
+Jawab: Haddiyon ke liye calcium aur vitamin D zaroori hain.
+Sawal: Aankh ke parde par banti tasveer kaisi hoti hai?
+Jawab: Aankh ke retina par tasveer ulti banti hai, dimaag use seedha samajhta hai.
+Sawal: Sunghne ki shakti naak ke kis hisse se judi hai?
+Jawab: Naak ke upari hisse me ghraan koshikayein hoti hain jo khushboo pehchanti hain.
+Sawal: Jeebh par swaad kaise pata chalta hai?
+Jawab: Jeebh par maujood swaad kalikayein meetha, namkeen, khatta aur kadwa pehchanti hain.
+Sawal: Machhli paani me saans kaise leti hai?
+Jawab: Machhli gills se paani me ghuli oxygen alag karke saans leti hai.
+Sawal: Mendhak ko ubhaychar kyun kehte hain?
+Jawab: Mendhak paani aur zameen dono par reh sakta hai, isliye use ubhaychar kehte hain.
+Sawal: Chamgadar andhere me raasta kaise dhundhta hai?
+Jawab: Chamgadar awaaz ki goonj sunkar raasta dhundhta hai, ise echolocation kehte hain.
+Sawal: Madhumakkhi phoolon ke liye kyun faydemand hai?
+Jawab: Madhumakkhi parag le jakar phoolon me paragaan karti hai, isse beej aur phal bante hain.
+Sawal: Resham ke keede se resham kaise milta hai?
+Jawab: Resham ke keede ke cocoon ke dhaagon se resham nikala jata hai.
+Sawal: Kangaroo ke pet par thaili kyun hoti hai?
+Jawab: Kangaroo apne chhote bachche ko pet ki thaili me rakhta hai jahan woh surakshit badhta hai.
+Sawal: Penguin ud kyun nahi sakta?
+Jawab: Penguin ke pankh tairne ke liye bane hain, udne ke liye nahi.
+Sawal: Oont registan me bina paani lambe samay tak kaise rehta hai?
+Jawab: Oont apne kubad me charbi jama karta hai aur shareer me paani bacha kar rakhta hai.
+Sawal: Baans ko ghaas kyun kehte hain?
+Jawab: Baans vanaspati vigyaan me ghaas parivaar ka paudha hai, ped nahi.
+Sawal: Kela ke ped par asal me tana kyun nahi hota?
+Jawab: Kela ka tana patton ke lapete hue hisse se banta hai, lakdi wala tana nahi hota.
+Sawal: Surajmukhi ka phool suraj ki or kyun ghumta hai?
+Jawab: Chhota surajmukhi roshni ki or badhta hai, isliye uska munh suraj ki or ghumta lagta hai.
+Sawal: Paudhon ki jadon ka mukhya kaam kya hai?
+Jawab: Jaden mitti se paani aur poshak tatva leti hain aur paudhe ko pakadti hain.
+Sawal: Patton ka hara rang kis karan hota hai?
+Jawab: Patton ka hara rang chlorophyll ke karan hota hai.
+Sawal: Dharti ke vaayumandal me ozone parat kya kaam karti hai?
+Jawab: Ozone parat suraj ki hanikarak ultraviolet kirnon ko rokti hai.
+Sawal: Greenhouse prabhav se dharti garam kyun hoti hai?
+Jawab: Carbon dioxide jaisi gasein garmi ko vaayumandal me rok leti hain, isse dharti garam hoti hai.
+Sawal: Acid baarish kis karan hoti hai?
+Jawab: Karkhanon aur gaadiyon ki sulfur aur nitrogen wali gasein baarish ko tezabi bana deti hain.
+Sawal: Chaand par hawa kyun nahi hai?
+Jawab: Chaand ka gurutvakarshan kam hai, isliye woh vaayumandal ko rok nahi pata.
+Sawal: Mangal grah laal kyun dikhta hai?
+Jawab: Mangal ki mitti me lohe ke oxide ke karan woh laal dikhta hai.
+Sawal: Shukra grah sabse garam grah kyun hai?
+Jawab: Shukra ka ghana vaayumandal garmi ko rok leta hai, isliye woh sabse garam hai.
+Sawal: Budh grah par din raat ka tapmaan bahut alag kyun hai?
+Jawab: Budh par vaayumandal lagbhag nahi hai, isliye din garam aur raat bahut thandi hoti hai.
+Sawal: Brihaspati ke chaaron or mashhoor laal dhabba kya hai?
+Jawab: Woh ek vishal toofan hai jo saikdon saalon se chal raha hai.
+Sawal: Dharti ka chumbakiya kshetra kis se banta hai?
+Jawab: Dharti ke andar pighle lohe ke ghumne se chumbakiya kshetra banta hai.
+Sawal: Compass ki sui uttar ki or kyun ishara karti hai?
+Jawab: Compass ki chumbakiya sui dharti ke chumbakiya kshetra ke saath jud jati hai.
+Sawal: Paani me namak milane se ubalne ka tapmaan kya hota hai?
+Jawab: Namak milane se paani ka ubalne ka tapmaan thoda badh jata hai.
+Sawal: Barf ko namak ke saath milane se kya hota hai?
+Jawab: Namak barf ko jaldi pighlata hai aur mishran aur thanda ho jata hai.
+Sawal: Lohe ko chumbak banane ka ek tareeka kya hai?
+Jawab: Lohe ke tukde ko chumbak se ek hi disha me baar baar ragadne se woh chumbak ban sakta hai.
+Sawal: Bijli ke taar par plastic kyun chadhaya jata hai?
+Jawab: Plastic bijli ka kuchalak hai, woh jhatke se bachata hai.
+Sawal: Sona sabse zyada istemal aabhushan me kyun hota hai?
+Jawab: Sona chamakta hai, zang nahi pakadta aur aasani se aakar le leta hai.
+Sawal: Heera sabse kathor prakritik padarth kyun mana jata hai?
+Jawab: Heere me carbon ke parmanu bahut mazbooti se jude hote hain.
+Sawal: Graphite pencil me kyun istemal hota hai?
+Jawab: Graphite naram hota hai aur kagaz par aasani se nishan chhodta hai.
+Sawal: Kaanch ret se kaise banta hai?
+Jawab: Ret ko bahut garam karke pighlane aur thanda karne se kaanch banta hai.
+Sawal: Cement me paani milane se woh sakht kyun hota hai?
+Jawab: Cement paani ke saath rasayanik kriya karke sakht jaali bana leta hai.
+Sawal: Cricket me LBW ka matlab kya hai?
+Jawab: LBW ka matlab Leg Before Wicket hai, jab gend pair se ruk kar wicket par lagne wali ho.
+Sawal: Football me offside kab hota hai?
+Jawab: Jab khiladi gend milne ke samay rakshakon se aage galat sthiti me ho to offside hota hai.
+Sawal: Badminton me shuttlecock kis se banti hai?
+Jawab: Asli shuttlecock hans ya batakh ke pankhon aur cork se banti hai.
+Sawal: Chess me sabse shaktishali mohra kaun sa hai?
+Jawab: Chess me wazir sabse shaktishali mohra hai, woh har disha me door tak chal sakta hai.
+Sawal: Bharat ne cricket vishwa cup pehli baar kis saal jeeta tha?
+Jawab: Bharat ne cricket vishwa cup pehli baar 1983 me jeeta tha.
+Sawal: Olympic me Bharat ka pehla vyaktigat swarn padak kisne jeeta tha?
+Jawab: Abhinav Bindra ne 2008 me nishanebazi me Bharat ka pehla vyaktigat Olympic swarn jeeta tha.
+Sawal: Python me indentation galat hone se kaun si error aati hai?
+Jawab: Python me galat indentation se IndentationError aati hai.
+Sawal: Python me list ke aakhir me cheez jodne ke liye kaun sa method hai?
+Jawab: List ke aakhir me cheez jodne ke liye append method istemal hota hai.
+Sawal: Python me dictionary ki keys kaise nikali jati hain?
+Jawab: Dictionary par keys method lagane se saari keys mil jati hain.
+Sawal: Python me set me duplicate value kyun nahi rehti?
+Jawab: Set har value ko ek hi baar rakhta hai, duplicate apne aap hat jata hai.
+Sawal: Python me len function kya batata hai?
+Jawab: Len function kisi list, string ya dictionary me kul cheezon ki sankhya batata hai.
+Sawal: Python me range(5) kaun se number deta hai?
+Jawab: Range(5) 0, 1, 2, 3 aur 4 deta hai, 5 nahi deta.
+Sawal: Python me if ke baad elif kab istemal hota hai?
+Jawab: Jab pehli shart galat ho aur dusri shart check karni ho tab elif istemal hota hai.
+Sawal: Python me break loop me kya karta hai?
+Jawab: Break loop ko beech me hi rok kar bahar nikal deta hai.
+Sawal: Python me continue loop me kya karta hai?
+Jawab: Continue us baari ka bacha kaam chhod kar agli baari par chala jata hai.
+Sawal: Python me function se value wapas bhejne ke liye kaun sa shabd hai?
+Jawab: Function se value wapas bhejne ke liye return shabd istemal hota hai.
+Sawal: Python me try aur except kis kaam aate hain?
+Jawab: Try aur except error aane par program ko girne se bachate hain.
+Sawal: Python me import ka matlab kya hai?
+Jawab: Import ka matlab dusri file ya library ka code apne program me lana hai.
+Sawal: Python me file padhne ke liye kaun sa function hai?
+Jawab: File padhne ke liye open function istemal hota hai.
+Sawal: Python me string ko chhote aksharon me badalne ka method kaun sa hai?
+Jawab: String ko chhote aksharon me badalne ke liye lower method hai.
+Sawal: Python me do string jodne ko kya kehte hain?
+Jawab: Do string jodne ko concatenation kehte hain aur jod ka nishan istemal hota hai.
+Sawal: Python me True aur False kis type ke hain?
+Jawab: True aur False boolean type ke hain.
+Sawal: Python me None ka matlab kya hai?
+Jawab: None ka matlab hai koi value nahi hai.
+Sawal: Python me list ki pehli cheez ka index kya hota hai?
+Jawab: List ki pehli cheez ka index 0 hota hai.
+Sawal: Python me negative index -1 kya deta hai?
+Jawab: Negative index -1 list ki aakhiri cheez deta hai.
+Sawal: Python me sorted function kya karta hai?
+Jawab: Sorted function cheezon ko kram me laga kar nayi list deta hai.
+Sawal: Python me input function hamesha kis type me jawab deta hai?
+Jawab: Input function jawab hamesha string ke roop me deta hai.
+Sawal: Python me int function string ko kis me badalta hai?
+Jawab: Int function number wali string ko poore number me badal deta hai.
+Sawal: Python me f-string kis kaam aati hai?
+Jawab: F-string se variable ki value seedha vaakya ke andar likhi ja sakti hai.
+Sawal: Python me class ke andar __init__ kya karta hai?
+Jawab: __init__ object bante hi uski shuruati values set karta hai.
+Sawal: Python me self ka matlab kya hai?
+Jawab: Self usi object ko dikhata hai jis par method chal raha hai.
+Sawal: JavaScript me const aur let me kya farak hai?
+Jawab: Const ki value dobara nahi badli ja sakti, let ki value badli ja sakti hai.
+Sawal: JavaScript me console.log kis kaam aata hai?
+Jawab: Console.log browser ke console me jaankari dikhata hai, galti dhundhne me kaam aata hai.
+Sawal: JavaScript me array ki lambai kaise pata chalti hai?
+Jawab: Array par length lagane se usme kul cheezon ki sankhya milti hai.
+Sawal: JavaScript me arrow function ka nishan kya hai?
+Jawab: Arrow function ka nishan => hai.
+Sawal: JavaScript me === aur == me kya farak hai?
+Jawab: === value ke saath type bhi check karta hai, == type badal kar tulna karta hai.
+Sawal: DOM ka poora naam kya hai?
+Jawab: DOM ka poora naam Document Object Model hai.
+Sawal: HTML me sabse badi heading ke liye kaun sa tag hai?
+Jawab: Sabse badi heading ke liye h1 tag istemal hota hai.
+Sawal: HTML me link banane ke liye kaun sa tag hai?
+Jawab: Link banane ke liye a tag istemal hota hai aur usme href likhte hain.
+Sawal: HTML me tasveer lagane ke liye kaun sa tag hai?
+Jawab: Tasveer lagane ke liye img tag istemal hota hai.
+Sawal: HTML me form ka data bhejne wala button kaise banta hai?
+Jawab: Button ka type submit rakhne se form ka data bheja jata hai.
+Sawal: CSS me rang badalne ki property kaun si hai?
+Jawab: CSS me aksharon ka rang badalne ke liye color property hai.
+Sawal: CSS me class chunne ke liye kaun sa nishan lagta hai?
+Jawab: CSS me class chunne ke liye bindu ka nishan lagta hai.
+Sawal: CSS me id chunne ke liye kaun sa nishan lagta hai?
+Jawab: CSS me id chunne ke liye hash ka nishan lagta hai.
+Sawal: CSS flexbox kis kaam aata hai?
+Jawab: Flexbox cheezon ko ek kataar ya stambh me aasani se sajane ke kaam aata hai.
+Sawal: Responsive design ka matlab kya hai?
+Jawab: Responsive design matlab website phone aur computer dono par sahi dikhe.
+Sawal: HTTP me 404 error ka matlab kya hai?
+Jawab: 404 ka matlab hai manga gaya page nahi mila.
+Sawal: HTTP me 200 status ka matlab kya hai?
+Jawab: 200 status ka matlab hai mang safal ho gayi.
+Sawal: HTTPS me S ka matlab kya hai?
+Jawab: HTTPS me S ka matlab Secure hai, data band karke bheja jata hai.
+Sawal: GET aur POST request me kya farak hai?
+Jawab: GET data mangta hai, POST data server ko bhejta hai.
+Sawal: Cookie website par kis kaam aati hai?
+Jawab: Cookie browser me chhoti jaankari rakhti hai, jaise login yaad rakhna.
+Sawal: Cache saaf karne se website par kya asar padta hai?
+Jawab: Cache saaf karne se purani rakhi filein hat jati hain aur taaza filein aati hain.
+Sawal: Frontend aur backend me kya farak hai?
+Jawab: Frontend woh hissa hai jo dikhta hai, backend peeche chalne wala hissa hai.
+Sawal: Framework coding me kis kaam aata hai?
+Jawab: Framework tayyar dhacha deta hai jisse app jaldi aur sahi tareeke se banta hai.
+Sawal: Library aur framework me mukhya farak kya hai?
+Jawab: Library ko code bulata hai, framework code ko bulata hai.
+Sawal: Open source software ka matlab kya hai?
+Jawab: Open source ka matlab hai code sabke liye khula hai, dekha aur badla ja sakta hai.
+Sawal: Git commit message achha kyun likhna chahiye?
+Jawab: Achha commit message batata hai ki code me kya badla aur kyun badla.
+Sawal: Git me push kis kaam aata hai?
+Jawab: Push apne computer ke commit GitHub jaise server par bhejta hai.
+Sawal: Git me pull kis kaam aata hai?
+Jawab: Pull server par hue naye badlav apne computer par lata hai.
+Sawal: Git me merge ka matlab kya hai?
+Jawab: Merge do branch ke badlav ko ek saath jod deta hai.
+Sawal: Git me clone kis kaam aata hai?
+Jawab: Clone kisi repository ki poori nakal apne computer par lata hai.
+Sawal: SQL me SELECT kis kaam aata hai?
+Jawab: SELECT database se data nikalne ke kaam aata hai.
+Sawal: SQL me WHERE kis kaam aata hai?
+Jawab: WHERE shart laga kar sirf chahiye wala data chunta hai.
+Sawal: Database me primary key kya hoti hai?
+Jawab: Primary key har kataar ki alag pehchan hoti hai, do kataar ki ek nahi hoti.
+Sawal: Table database me kis se banti hai?
+Jawab: Table kataaron aur stambhon se banti hai.
+Sawal: NoSQL database kab istemal hota hai?
+Jawab: Jab data ka dhacha baar baar badle ya bahut zyada ho tab NoSQL istemal hota hai.
+Sawal: Stack data structure kis niyam par chalta hai?
+Jawab: Stack LIFO par chalta hai, jo aakhir me gaya woh pehle bahar aata hai.
+Sawal: Queue data structure kis niyam par chalta hai?
+Jawab: Queue FIFO par chalta hai, jo pehle gaya woh pehle bahar aata hai.
+Sawal: Binary search kab kaam karta hai?
+Jawab: Binary search tab kaam karta hai jab data pehle se kram me laga ho.
+Sawal: Recursion coding me kya hota hai?
+Jawab: Recursion me function khud ko hi chhoti samasya ke saath bulata hai.
+Sawal: Sorting ka matlab coding me kya hai?
+Jawab: Sorting ka matlab cheezon ko chhote se bade ya kram me lagana hai.
+Sawal: Hash function kis kaam aata hai?
+Jawab: Hash function data ko ek nishchit lambai ke code me badal deta hai.
+Sawal: Encryption ka matlab kya hai?
+Jawab: Encryption data ko aise badalna hai ki bina chaabi ke padha na ja sake.
+Sawal: Two factor authentication kyun surakshit hai?
+Jawab: Isme password ke alawa dusra saboot bhi chahiye, isliye chori mushkil hoti hai.
+Sawal: SQL injection kya hota hai?
+Jawab: SQL injection me hamlaawar input ke zariye database ki query badal deta hai.
+Sawal: XSS hamla website par kaise hota hai?
+Jawab: XSS me hamlaawar page me buri script ghusa deta hai jo dusron ke browser me chalti hai.
+Sawal: Unit test kis kaam aata hai?
+Jawab: Unit test code ke chhote hisse ko alag se check karta hai ki woh sahi chale.
+Sawal: Code review kyun kiya jata hai?
+Jawab: Code review me dusra vyakti galti aur behtari ke mauke dhundhta hai.
+Sawal: Variable ka naam saaf rakhna kyun zaroori hai?
+Jawab: Saaf naam se code padhna aur galti dhundhna aasan ho jata hai.
+Sawal: DRY siddhant coding me kya kehta hai?
+Jawab: DRY kehta hai ek hi code baar baar mat likho, function bana lo.
+Sawal: Version number me 1.0 ka matlab aam taur par kya hai?
+Jawab: Version 1.0 aam taur par pehle tayyar release ko dikhata hai.
+Sawal: Machine learning me feature kya hota hai?
+Jawab: Feature data ki woh khaasiyat hai jise dekh kar model faisla seekhta hai.
+Sawal: Supervised learning me label kya hota hai?
+Jawab: Label sahi jawab hota hai jo training ke samay model ko bataya jata hai.
+Sawal: Overfitting model me kab hota hai?
+Jawab: Jab model training data rat leta hai aur naye data par galti karta hai tab overfitting hota hai.
+Sawal: Neural network me neuron kya karta hai?
+Jawab: Neuron number lekar hisaab karta hai aur aage sanket bhejta hai.
+Sawal: GPU training me CPU se tez kyun hai?
+Jawab: GPU ek saath hazaron chhote hisaab kar sakta hai, isliye training tez hoti hai.
+Sawal: Epoch training me kya hota hai?
+Jawab: Epoch matlab poora dataset ek baar model ko dikha dena.
+Sawal: Batch size training me kya batata hai?
+Jawab: Batch size batata hai ek baar me kitne udaharan dekh kar model seekhta hai.
+Sawal: Learning rate zyada rakhne se kya ho sakta hai?
+Jawab: Learning rate zyada ho to model sahi jawab ke aas paas uchhal sakta hai aur seekh nahi pata.
+Sawal: Transformer model me attention kya karta hai?
+Jawab: Attention model ko batata hai vaakya ke kin shabdon par zyada dhyaan dena hai.
+Sawal: Tokenizer text ko kis me todta hai?
+Jawab: Tokenizer text ko chhote tukdon yani tokens me todta hai.
+Sawal: Embedding shabdon ko kis roop me badalta hai?
+Jawab: Embedding shabdon ko numberon ki kataar me badalta hai jisme arth chhupa hota hai.
+Sawal: Prompt AI ko dete samay saaf kyun likhna chahiye?
+Jawab: Saaf prompt se AI ko samajh aata hai ki chahiye kya, jawab behtar milta hai.
+Sawal: CPU ke core ka matlab kya hai?
+Jawab: Core CPU ka woh hissa hai jo alag se hisaab kar sakta hai, zyada core matlab ek saath zyada kaam.
+Sawal: Motherboard computer me kya jodta hai?
+Jawab: Motherboard CPU, RAM aur baaki hisson ko aapas me jodta hai.
+Sawal: Power supply computer me kya kaam karti hai?
+Jawab: Power supply bijli ko computer ke hisson ke layak bana kar deti hai.
+Sawal: Operating system me kernel kya hai?
+Jawab: Kernel operating system ka kendra hai jo hardware se seedha baat karta hai.
+Sawal: Terminal ya command line kis kaam aati hai?
+Jawab: Command line me likh kar computer ko hukm diye jate hain.
+Sawal: File extension kya batata hai?
+Jawab: File extension batata hai file kis prakar ki hai, jaise .txt ya .jpg.
+Sawal: Zip file kis kaam aati hai?
+Jawab: Zip file kai fileon ko dabaa kar ek chhoti file me band kar deti hai.
+Sawal: PDF file kyun aam hai?
+Jawab: PDF har computer par ek jaisi dikhti hai, isliye dastavej ke liye aam hai.
+Sawal: IP address kis kaam aata hai?
+Jawab: IP address network par har device ki pehchan ka pata hai.
+Sawal: DNS website ke naam ko kis me badalta hai?
+Jawab: DNS website ke naam ko uske IP address me badalta hai.
+Sawal: Router ghar me kya kaam karta hai?
+Jawab: Router internet ko ghar ke sab deviceon me baantta hai.
+Sawal: Bluetooth kis doori ke liye bana hai?
+Jawab: Bluetooth kam doori par device jodne ke liye bana hai, jaise earphone.
+Sawal: QR code me jaankari kaise chhupi hoti hai?
+Jawab: QR code ke kaale safed khanon ke pattern me jaankari band hoti hai, camera use padh leta hai.
+Sawal: English me 'kitaab kholo' kaise kahenge?
+Jawab: English me 'kitaab kholo' ko Open the book kahenge.
+Sawal: English me 'darwaza band karo' kaise kahenge?
+Jawab: English me 'darwaza band karo' ko Close the door kahenge.
+Sawal: English me 'yahan baitho' kaise kahenge?
+Jawab: English me 'yahan baitho' ko Sit here kahenge.
+Sawal: English me 'dheere bolo' kaise kahenge?
+Jawab: English me 'dheere bolo' ko Speak slowly kahenge.
+Sawal: English me 'paani lao' kaise kahenge?
+Jawab: English me 'paani lao' ko Bring water kahenge.
+Sawal: English me 'kal phir aana' kaise kahenge?
+Jawab: English me 'kal phir aana' ko Come again tomorrow kahenge.
+Sawal: English me 'samay kya hua hai' kaise puchenge?
+Jawab: English me 'samay kya hua hai' ko What is the time puchenge.
+Sawal: English me 'tumhara naam kya hai' kaise puchenge?
+Jawab: English me 'tumhara naam kya hai' ko What is your name puchenge.
+Sawal: English me 'kahan ja rahe ho' kaise puchenge?
+Jawab: English me 'kahan ja rahe ho' ko Where are you going puchenge.
+Sawal: English me 'kitne baje school jaoge' kaise puchenge?
+Jawab: English me 'kitne baje school jaoge' ko At what time will you go to school puchenge.
+Sawal: English me 'bhook lagi hai' kaise kahenge?
+Jawab: English me 'bhook lagi hai' ko I am hungry kahenge.
+Sawal: English me 'thak gaya hu' kaise kahenge?
+Jawab: English me 'thak gaya hu' ko I am tired kahenge.
+Sawal: English me 'samajh nahi aaya' kaise kahenge?
+Jawab: English me 'samajh nahi aaya' ko I did not understand kahenge.
+Sawal: English me 'dobara kaho' kaise kahenge?
+Jawab: English me 'dobara kaho' ko Please say it again kahenge.
+Sawal: English me 'madad chahiye' kaise kahenge?
+Jawab: English me 'madad chahiye' ko I need help kahenge.
+Sawal: English me 'aaj mausam achha hai' kaise kahenge?
+Jawab: English me 'aaj mausam achha hai' ko The weather is good today kahenge.
+Sawal: English me 'baarish ho rahi hai' kaise kahenge?
+Jawab: English me 'baarish ho rahi hai' ko It is raining kahenge.
+Sawal: English me 'train late hai' kaise kahenge?
+Jawab: English me 'train late hai' ko The train is late kahenge.
+Sawal: English me 'khana tayyar hai' kaise kahenge?
+Jawab: English me 'khana tayyar hai' ko The food is ready kahenge.
+Sawal: English me 'jaldi karo' kaise kahenge?
+Jawab: English me 'jaldi karo' ko Hurry up kahenge.
+Sawal: English me 'dhyaan se suno' kaise kahenge?
+Jawab: English me 'dhyaan se suno' ko Listen carefully kahenge.
+Sawal: English me 'sach bolo' kaise kahenge?
+Jawab: English me 'sach bolo' ko Speak the truth kahenge.
+Sawal: English me 'jhooth mat bolo' kaise kahenge?
+Jawab: English me 'jhooth mat bolo' ko Do not tell a lie kahenge.
+Sawal: English me 'haath dho lo' kaise kahenge?
+Jawab: English me 'haath dho lo' ko Wash your hands kahenge.
+Sawal: English me 'kal chhutti hai' kaise kahenge?
+Jawab: English me 'kal chhutti hai' ko Tomorrow is a holiday kahenge.
+Sawal: English me present tense kya hota hai?
+Jawab: Present tense vartaman samay ki baat batata hai, jaise He plays daily.
+Sawal: English me past tense kya hota hai?
+Jawab: Past tense beete hue samay ki baat batata hai, jaise He played yesterday.
+Sawal: English me future tense kya hota hai?
+Jawab: Future tense aane wale samay ki baat batata hai, jaise He will play tomorrow.
+Sawal: English me 'vah roz school jata hai' kaise kahenge?
+Jawab: English me 'vah roz school jata hai' ko He goes to school every day kahenge.
+Sawal: English me 'vah kal school gaya tha' kaise kahenge?
+Jawab: English me 'vah kal school gaya tha' ko He went to school yesterday kahenge.
+Sawal: English me 'vah kal school jayega' kaise kahenge?
+Jawab: English me 'vah kal school jayega' ko He will go to school tomorrow kahenge.
+Sawal: English shabd go ka past form kya hai?
+Jawab: Go ka past form went hai.
+Sawal: English shabd eat ka past form kya hai?
+Jawab: Eat ka past form ate hai.
+Sawal: English shabd see ka past form kya hai?
+Jawab: See ka past form saw hai.
+Sawal: English shabd write ka past form kya hai?
+Jawab: Write ka past form wrote hai.
+Sawal: English shabd child ka plural kya hai?
+Jawab: Child ka plural children hai.
+Sawal: English shabd tooth ka plural kya hai?
+Jawab: Tooth ka plural teeth hai.
+Sawal: English shabd foot ka plural kya hai?
+Jawab: Foot ka plural feet hai.
+Sawal: English shabd mouse ka plural kya hai?
+Jawab: Mouse ka plural mice hai.
+Sawal: English shabd leaf ka plural kya hai?
+Jawab: Leaf ka plural leaves hai.
+Sawal: English me a aur an me kya antar hai?
+Jawab: A consonant sound se pehle lagta hai aur an vowel sound se pehle lagta hai.
+Sawal: English me an kab lagta hai?
+Jawab: An vowel sound se shuru hone wale shabd se pehle lagta hai, jaise an apple aur an hour.
+Sawal: English me the kab lagta hai?
+Jawab: The kisi khaas cheez ya pehle se jaani hui cheez ke liye lagta hai.
+Sawal: English me in aur on me kya antar hai?
+Jawab: In kisi cheez ke andar hone ko aur on kisi satah ke upar hone ko batata hai.
+Sawal: English shabd under ka matlab kya hai?
+Jawab: Under ka matlab neeche hai.
+Sawal: English shabd between ka matlab kya hai?
+Jawab: Between ka matlab do cheezon ke beech hai.
+Sawal: English shabd before ka vilom kya hai?
+Jawab: Before ka vilom after hai.
+Sawal: English shabd above ka vilom kya hai?
+Jawab: Above ka vilom below hai.
+Sawal: English shabd always ka vilom kya hai?
+Jawab: Always ka vilom never hai.
+Sawal: English shabd often ka matlab kya hai?
+Jawab: Often ka matlab aksar hai.
+Sawal: English shabd beautiful ka matlab kya hai?
+Jawab: Beautiful ka matlab sundar hai.
+Sawal: English shabd brave ka matlab kya hai?
+Jawab: Brave ka matlab bahadur hai.
+Sawal: English shabd clever ka matlab kya hai?
+Jawab: Clever ka matlab chatur hai.
+Sawal: English shabd honest ka matlab kya hai?
+Jawab: Honest ka matlab imaandar hai.
+Sawal: English shabd kind ka matlab kya hai?
+Jawab: Kind ka matlab dayalu hai.
+Sawal: English shabd angry ka matlab kya hai?
+Jawab: Angry ka matlab gusse me hai.
+Sawal: English shabd hungry ka matlab kya hai?
+Jawab: Hungry ka matlab bhooka hai.
+Sawal: English shabd thirsty ka matlab kya hai?
+Jawab: Thirsty ka matlab pyaasa hai.
+Sawal: English shabd tired ka matlab kya hai?
+Jawab: Tired ka matlab thaka hua hai.
+Sawal: English shabd strong ka matlab kya hai?
+Jawab: Strong ka matlab mazboot hai.
+Sawal: English shabd weak ka matlab kya hai?
+Jawab: Weak ka matlab kamzor hai.
+Sawal: English shabd young ka matlab kya hai?
+Jawab: Young ka matlab yuva hai.
+Sawal: English shabd old ka matlab kya hai?
+Jawab: Old ka matlab buddha ya purana hai.
+Sawal: English shabd new ka matlab kya hai?
+Jawab: New ka matlab naya hai.
+Sawal: English shabd clean ka matlab kya hai?
+Jawab: Clean ka matlab saaf hai.
+Sawal: English shabd dirty ka matlab kya hai?
+Jawab: Dirty ka matlab ganda hai.
+Sawal: English shabd easy ka matlab kya hai?
+Jawab: Easy ka matlab aasan hai.
+Sawal: English shabd difficult ka matlab kya hai?
+Jawab: Difficult ka matlab mushkil hai.
+Sawal: English shabd important ka matlab kya hai?
+Jawab: Important ka matlab mahatvapurna hai.
+Sawal: English shabd true ka matlab kya hai?
+Jawab: True ka matlab sach hai.
+Sawal: English shabd false ka matlab kya hai?
+Jawab: False ka matlab jhooth ya galat hai.
+Sawal: English shabd early ka matlab kya hai?
+Jawab: Early ka matlab samay se pehle ya jaldi hai.
+Sawal: English shabd late ka matlab kya hai?
+Jawab: Late ka matlab der se hai.
+Sawal: English shabd near ka matlab kya hai?
+Jawab: Near ka matlab paas hai.
+Sawal: English shabd far ka matlab kya hai?
+Jawab: Far ka matlab door hai.
+Sawal: English shabd good ka comparative form kya hai?
+Jawab: Good ka comparative form better hai.
+Sawal: English shabd good ka superlative form kya hai?
+Jawab: Good ka superlative form best hai.
+Sawal: English shabd bad ka comparative form kya hai?
+Jawab: Bad ka comparative form worse hai.
+Sawal: English shabd big ka comparative form kya hai?
+Jawab: Big ka comparative form bigger hai, isme g do baar aata hai.
+Sawal: English shabd happy ka comparative form kya hai?
+Jawab: Happy ka comparative form happier hai, isme y ki jagah i aata hai.
+Sawal: English vaakya I am a student ka matlab kya hai?
+Jawab: I am a student ka matlab hai, main ek chhatra hu.
+Sawal: English vaakya She is a teacher ka matlab kya hai?
+Jawab: She is a teacher ka matlab hai, vah ek shikshika hai.
+Sawal: English vaakya We are friends ka matlab kya hai?
+Jawab: We are friends ka matlab hai, hum dost hain.
+Sawal: English vaakya They are playing ka matlab kya hai?
+Jawab: They are playing ka matlab hai, ve khel rahe hain.
+Sawal: English vaakya He can swim ka matlab kya hai?
+Jawab: He can swim ka matlab hai, vah tair sakta hai.
+Sawal: English vaakya Do not run ka matlab kya hai?
+Jawab: Do not run ka matlab hai, mat daudo.
+Sawal: English vaakya Please wait here ka matlab kya hai?
+Jawab: Please wait here ka matlab hai, kripya yahan intezaar karo.
+Sawal: English me thank you kab kahte hain?
+Jawab: Kisi ki madad ya upkaar par dhanyavaad dene ke liye thank you kahte hain.
+Sawal: English me sorry kab kahte hain?
+Jawab: Galti par maafi maangne ke liye sorry kahte hain.
+Sawal: English me good morning kab kahte hain?
+Jawab: Subah kisi se milne par good morning kahte hain.
+Sawal: English me good night kab kahte hain?
+Jawab: Raat ko sone se pehle ya vida lete samay good night kahte hain.
+Sawal: English me question mark kab lagta hai?
+Jawab: Question mark sawal wale vaakya ke ant me lagta hai.
+Sawal: English me capital letter kab use hota hai?
+Jawab: Capital letter vaakya ki shuruaat me aur khaas naamon me use hota hai.
+Sawal: English me noun kya hota hai?
+Jawab: Noun kisi vyakti, jagah ya cheez ka naam hota hai, jaise Ram, Delhi aur book.
+Sawal: English me verb kya hota hai?
+Jawab: Verb kaam batane wala shabd hota hai, jaise run, eat aur read.
+Sawal: English me adjective kya hota hai?
+Jawab: Adjective noun ki visheshta batata hai, jaise big house me big adjective hai.
+Sawal: English me pronoun kya hota hai?
+Jawab: Pronoun noun ki jagah use hota hai, jaise he, she, it aur they.
+Sawal: English me sentence kya hota hai?
+Jawab: Sentence shabdon ka woh samooh hai jo poora arth deta hai.
+Sawal: English me synonym kya hota hai?
+Jawab: Synonym samaan arth wala shabd hota hai, jaise happy aur glad.
+Sawal: English me antonym kya hota hai?
+Jawab: Antonym ulta arth wala shabd hota hai, jaise hot aur cold.
+Sawal: Ek dukaan par 6 copy kharidi gayin aur har copy 45 rupaye ki hai, to kul kitne rupaye lage?
+Jawab: 6 guna 45 barabar 270, isliye kul 270 rupaye lage.
+Sawal: 8 kilo aalu 32 rupaye kilo ke bhaav se lene par kul keemat kya hogi?
+Jawab: 8 guna 32 barabar 256, isliye kul keemat 256 rupaye hogi.
+Sawal: 500 rupaye me se 275 rupaye ki kitaab lene ke baad kitne rupaye bache?
+Jawab: 500 ghata 275 barabar 225, isliye 225 rupaye bache.
+Sawal: 12 doston ko 7-7 toffee dene ke liye kul kitni toffee chahiye?
+Jawab: 12 guna 7 barabar 84, isliye kul 84 toffee chahiye.
+Sawal: 96 mithaas 8 dabbon me barabar baanti jaye to har dabbe me kitni mithaas hogi?
+Jawab: 96 bhaag 8 barabar 12, isliye har dabbe me 12 mithaas hogi.
+Sawal: 15 metre kapde ko 3 barabar tukdon me kaatne par har tukda kitne metre ka hoga?
+Jawab: 15 bhaag 3 barabar 5, isliye har tukda 5 metre ka hoga.
+Sawal: Ek bag me 24 aam hain to aise 4 bagon me kul kitne aam honge?
+Jawab: 24 guna 4 barabar 96, isliye kul 96 aam honge.
+Sawal: 9 litre doodh 3 parivaron me barabar baanta jaye to har parivar ko kitna doodh milega?
+Jawab: 9 bhaag 3 barabar 3, isliye har parivar ko 3 litre doodh milega.
+Sawal: 800 rupaye ki shirt par 25 pratishat chhoot mile to shirt kitne me milegi?
+Jawab: 800 ka 25 pratishat 200 hai, isliye shirt 600 rupaye me milegi.
+Sawal: 2000 rupaye par 10 pratishat saalana byaaj se ek saal ka byaaj kitna hoga?
+Jawab: 2000 ka 10 pratishat 200 hai, isliye ek saal ka byaaj 200 rupaye hoga.
+Sawal: Ek cycle 4500 rupaye me kharidkar 5000 rupaye me bechi jaye to kitna labh hoga?
+Jawab: 5000 ghata 4500 barabar 500, isliye 500 rupaye ka labh hoga.
+Sawal: Ek ghadi 1200 rupaye me kharidkar 900 rupaye me bechi jaye to kitni haani hogi?
+Jawab: 1200 ghata 900 barabar 300, isliye 300 rupaye ki haani hogi.
+Sawal: 5 pen kul 100 rupaye ke hain to ek pen ki keemat kitni hai?
+Jawab: 100 bhaag 5 barabar 20, isliye ek pen ki keemat 20 rupaye hai.
+Sawal: 3 kilo cheeni 180 rupaye ki hai to 5 kilo cheeni kitne ki hogi?
+Jawab: Ek kilo cheeni 60 rupaye ki hai, isliye 5 kilo cheeni 300 rupaye ki hogi.
+Sawal: Bus ka ek ticket 35 rupaye ka hai to 14 yatriyon ke ticket kul kitne ke honge?
+Jawab: 35 guna 14 barabar 490, isliye ticket kul 490 rupaye ke honge.
+Sawal: Ek chhatra ek ghante me 12 page padhta hai to 4 ghante me kitne page padhega?
+Jawab: 12 guna 4 barabar 48, isliye vah 48 page padhega.
+Sawal: 144 ande 12-12 ke pack me rakhe jayein to kitne pack banenge?
+Jawab: 144 bhaag 12 barabar 12, isliye 12 pack banenge.
+Sawal: 7 din me 350 rupaye ki bachat ho to roz ki ausat bachat kitni hai?
+Jawab: 350 bhaag 7 barabar 50, isliye roz ki ausat bachat 50 rupaye hai.
+Sawal: Ek darjan kele 60 rupaye ke hain to 4 darjan kele kitne ke honge?
+Jawab: 60 guna 4 barabar 240, isliye 4 darjan kele 240 rupaye ke honge.
+Sawal: 250 gram ke 4 packet milakar kul vajan kitna hoga?
+Jawab: 250 guna 4 barabar 1000 gram, matlab kul vajan 1 kilo hoga.
+Sawal: Ek train 60 kilometre prati ghanta ki raftaar se 3 ghante chale to kitni doori tay karegi?
+Jawab: 60 guna 3 barabar 180, isliye train 180 kilometre doori tay karegi.
+Sawal: Ek car 240 kilometre doori 4 ghante me tay kare to uski raftaar kya hai?
+Jawab: 240 bhaag 4 barabar 60, isliye car ki raftaar 60 kilometre prati ghanta hai.
+Sawal: Cycle 15 kilometre prati ghanta chale to 45 kilometre jaane me kitna samay lagega?
+Jawab: 45 bhaag 15 barabar 3, isliye 3 ghante lagenge.
+Sawal: School subah 8 bajkar 30 minute par shuru hota hai aur ghar se 45 minute pehle nikalna hai to nikalne ka samay kya hoga?
+Jawab: 8:30 se 45 minute pehle 7:45 hota hai, isliye 7 bajkar 45 minute par nikalna hoga.
+Sawal: Ek film shaam 6 baje shuru hokar 2 ghante 15 minute chale to kab khatm hogi?
+Jawab: 6 baje me 2 ghante 15 minute jodne par 8:15 hota hai, isliye film 8 bajkar 15 minute par khatm hogi.
+Sawal: 5 mazdoor ek kaam 10 din me karte hain to usi raftaar se 10 mazdoor wahi kaam kitne din me karenge?
+Jawab: Mazdoor dugne hone par samay aadha hoga, isliye 10 mazdoor kaam 5 din me karenge.
+Sawal: Ek nal se har minute 20 litre paani aata hai to 5 minute me kitna paani aayega?
+Jawab: 20 guna 5 barabar 100, isliye 5 minute me 100 litre paani aayega.
+Sawal: 500 litre ki tanki 25 litre prati minute wale nal se bharne me kitna samay lagega?
+Jawab: 500 bhaag 25 barabar 20, isliye tanki bharne me 20 minute lagenge.
+Sawal: Maidan ka ek chakkar 400 metre ka hai to 5 chakkar me kul kitni doori hogi?
+Jawab: 400 guna 5 barabar 2000 metre, matlab kul doori 2 kilometre hogi.
+Sawal: Ghar se bazaar ki doori 1.5 kilometre hai to yah doori metre me kitni hai?
+Jawab: 1.5 kilometre barabar 1500 metre hota hai.
+Sawal: 3 ghante 20 minute kul kitne minute hote hain?
+Jawab: 3 ghante barabar 180 minute, isliye kul 200 minute hote hain.
+Sawal: 90 minute ko ghante me likhne par kya milega?
+Jawab: 90 minute barabar 1.5 ghante hota hai.
+Sawal: Leap year me February ke kitne din hote hain?
+Jawab: Leap year me February ke 29 din hote hain.
+Sawal: 4 hafte me kul kitne din hote hain?
+Jawab: Ek hafte me 7 din hote hain, isliye 4 hafte me 28 din hote hain.
+Sawal: Ek bachcha ab 10 saal ka hai to 6 saal baad uski umr kitni hogi?
+Jawab: 10 jod 6 barabar 16, isliye 6 saal baad uski umr 16 saal hogi.
+Sawal: Maa ki umr 36 saal aur bachche ki umr 9 saal hai to maa bachche se kitne guna badi hai?
+Jawab: 36 bhaag 9 barabar 4, isliye maa bachche se 4 guna badi hai.
+Sawal: Ghadi me 3 baje ghante aur minute ki sui ke beech kitne degree ka kon banta hai?
+Jawab: Ghadi me 3 baje dono suiyon ke beech 90 degree ka kon banta hai.
+Sawal: Ek din me ghante ki sui ghadi ke kitne chakkar lagati hai?
+Jawab: Ek din me ghante ki sui ghadi ke 2 chakkar lagati hai.
+Sawal: Ek daudak 100 metre ki daud 20 second me poori kare to uski raftaar kya hai?
+Jawab: 100 bhaag 20 barabar 5, isliye uski raftaar 5 metre prati second hai.
+Sawal: Ek car 2 ghante me 140 kilometre chale to uski ausat raftaar kya hai?
+Jawab: 140 bhaag 2 barabar 70, isliye ausat raftaar 70 kilometre prati ghanta hai.
+Sawal: Ek varg ki bhuja 9 centimetre hai to uski paridhi kitni hogi?
+Jawab: Varg ki paridhi 4 guna bhuja hoti hai, isliye paridhi 36 centimetre hogi.
+Sawal: Ek varg ki bhuja 11 centimetre hai to uska kshetrafal kitna hoga?
+Jawab: 11 guna 11 barabar 121, isliye kshetrafal 121 varg centimetre hoga.
+Sawal: Ek aayat ki lambai 12 metre aur chaudi 5 metre hai to uska kshetrafal kitna hai?
+Jawab: 12 guna 5 barabar 60, isliye kshetrafal 60 varg metre hai.
+Sawal: Ek aayat ki lambai 13 metre aur chaudi 7 metre hai to uski paridhi kitni hai?
+Jawab: Paridhi 2 guna 20 barabar 40, isliye aayat ki paridhi 40 metre hai.
+Sawal: Ek tribhuj ka aadhar 10 centimetre aur unchai 6 centimetre hai to uska kshetrafal kitna hai?
+Jawab: Tribhuj ka kshetrafal aadha guna 10 guna 6 barabar 30 varg centimetre hai.
+Sawal: Ek vritt ki trijya 7 centimetre hai to uski paridhi lagbhag kitni hogi?
+Jawab: Paridhi 2 guna 22/7 guna 7 barabar 44, isliye paridhi lagbhag 44 centimetre hogi.
+Sawal: Ek vritt ki trijya 7 centimetre hai to uska kshetrafal lagbhag kitna hoga?
+Jawab: Kshetrafal 22/7 guna 7 guna 7 barabar 154, isliye kshetrafal lagbhag 154 varg centimetre hoga.
+Sawal: Samkon tribhuj ki do bhujaein 3 aur 4 centimetre hain to karn kitna hoga?
+Jawab: 3 ka varg jod 4 ka varg barabar 25 hai, isliye karn 5 centimetre hoga.
+Sawal: Ek tribhuj ke do kon 50 aur 60 degree hain to teesra kon kitne degree ka hoga?
+Jawab: Tribhuj ke konon ka yog 180 degree hota hai, isliye teesra kon 70 degree ka hoga.
+Sawal: Saral kon kitne degree ka hota hai?
+Jawab: Saral kon 180 degree ka hota hai.
+Sawal: Samkon kitne degree ka hota hai?
+Jawab: Samkon 90 degree ka hota hai.
+Sawal: Varg aakriti me kitni bhujaein aur kitne kon hote hain?
+Jawab: Varg aakriti me 4 bhujaein aur 4 kon hote hain.
+Sawal: Panchbhuj me kitni bhujaein hoti hain?
+Jawab: Panchbhuj me 5 bhujaein hoti hain.
+Sawal: Ek ghan ke kitne falak hote hain?
+Jawab: Ek ghan ke 6 falak hote hain.
+Sawal: 50 metre lamba aur 30 metre chauda khet ke chaaron or baad lagani hai to baad ki lambai kitni hogi?
+Jawab: Khet ki paridhi 2 guna 80 barabar 160, isliye baad ki lambai 160 metre hogi.
+Sawal: 4 metre lambe aur 3 metre chaude kamre ke farsh ka kshetrafal kitna hai?
+Jawab: 4 guna 3 barabar 12, isliye farsh ka kshetrafal 12 varg metre hai.
+Sawal: Ek varg bagh ki bhuja 20 metre hai to bagh ka kshetrafal kitna hai?
+Jawab: 20 guna 20 barabar 400, isliye bagh ka kshetrafal 400 varg metre hai.
+Sawal: 2.5 metre lambai centimetre me kitni hoti hai?
+Jawab: 2.5 metre barabar 250 centimetre hota hai.
+Sawal: 45 degree ka kon nyun kon kyun kehlata hai?
+Jawab: 45 degree 90 degree se kam hai, isliye yah nyun kon kehlata hai.
+Sawal: 120 degree ka kon adhik kon kyun kehlata hai?
+Jawab: 120 degree 90 se zyada aur 180 se kam hai, isliye yah adhik kon kehlata hai.
+Sawal: 80 rupaye ka aadha hissa dost ko dene par dost ko kitne rupaye milenge?
+Jawab: 80 ka aadha 40 hai, isliye dost ko 40 rupaye milenge.
+Sawal: 12 slice wale pizza ka ek tihaai hissa kitne slice hoga?
+Jawab: 12 ka ek tihaai 4 hai, isliye hissa 4 slice ka hoga.
+Sawal: Class me 40 chhatra hain aur unme 25 pratishat ladkiyan hain to ladkiyan kitni hain?
+Jawab: 40 ka 25 pratishat 10 hai, isliye class me 10 ladkiyan hain.
+Sawal: Pariksha kul 500 ank ki hai aur 80 pratishat ank mile to kul kitne ank mile?
+Jawab: 500 ka 80 pratishat 400 hai, isliye kul 400 ank mile.
+Sawal: Teen chaauthai kilo vajan gram me kitna hota hai?
+Jawab: 3/4 kilo barabar 750 gram hota hai.
+Sawal: Aadha litre paani millilitre me kitna hota hai?
+Jawab: Aadha litre barabar 500 millilitre hota hai.
+Sawal: Ladkon aur ladkiyon ka anupaat 3:2 hai aur kul chhatra 50 hain to ladke kitne hain?
+Jawab: Kul 5 hisso me ladkon ke 3 hisse hain, isliye ladke 30 hain.
+Sawal: Do hisson ka anupaat 2:3 hai aur kul yog 25 hai to bada hissa kitna hai?
+Jawab: Kul 5 hisso me bada hissa 3/5 hai, isliye bada hissa 15 hai.
+Sawal: Teen vishayon me 10, 20 aur 30 ank mile to ausat ank kitne hain?
+Jawab: Kul ank 60 hain, isliye ausat ank 20 hain.
+Sawal: Paanch din ke tapmaan 30, 32, 34, 36 aur 38 degree hain to ausat tapmaan kitna hai?
+Jawab: Kul yog 170 hai, isliye ausat tapmaan 34 degree hai.
+Sawal: Chaar sankhyaon ka ausat 15 hai to unka kul yog kitna hoga?
+Jawab: 15 guna 4 barabar 60, isliye kul yog 60 hoga.
+Sawal: Bhinn 1/2 aur 1/4 me kaun si bhinn badi hai?
+Jawab: 1/2 badi hai, kyunki aadha hissa chaauthai hisse se bada hota hai.
+Sawal: Ek bartan me 0.5 litre aur doosre me 0.25 litre doodh hai to kul doodh kitna hai?
+Jawab: 0.5 jod 0.25 barabar 0.75, isliye kul doodh 0.75 litre hai.
+Sawal: 75 pratishat ko sabse saral bhinn me kaise likhenge?
+Jawab: 75 pratishat ko saral bhinn me 3/4 likhenge.
+Sawal: Bhinn 1/5 pratishat me kitna hota hai?
+Jawab: Bhinn 1/5 pratishat me 20 pratishat hota hai.
+Sawal: 200 rupaye ki cheez par 15 pratishat chhoot ki rakam kitni hogi?
+Jawab: 200 ka 15 pratishat 30 hai, isliye chhoot ki rakam 30 rupaye hogi.
+Sawal: 1000 rupaye ki cheez par 18 pratishat kar lagne ke baad kul keemat kitni hogi?
+Jawab: Kar 180 rupaye hoga, isliye kul keemat 1180 rupaye hogi.
+Sawal: 40 ank ki pariksha me 32 ank mile to pratishat kitna bana?
+Jawab: 32 bhaag 40 guna 100 barabar 80, isliye pratishat 80 bana.
+Sawal: Doodh aur paani ka anupaat 4:1 hai aur kul mishran 10 litre hai to doodh kitna hai?
+Jawab: Kul 5 hisso me doodh ke 4 hisse hain, isliye doodh 8 litre hai.
+Sawal: 900 rupaye 3 doston me barabar baante jayein to har dost ko kitne rupaye milenge?
+Jawab: 900 bhaag 3 barabar 300, isliye har dost ko 300 rupaye milenge.
+Sawal: Abhaajya sankhya kise kehte hain?
+Jawab: Jo sankhya sirf 1 aur khud se poori tarah banti hai, use abhaajya sankhya kehte hain.
+Sawal: 17 abhaajya sankhya kyun hai?
+Jawab: 17 sirf 1 aur 17 se banta hai, isliye yah abhaajya sankhya hai.
+Sawal: Sam sankhya ki pehchan kya hai?
+Jawab: Jo sankhya 2 se poori tarah bant jaye, vah sam sankhya hoti hai.
+Sawal: Visham sankhya ki pehchan kya hai?
+Jawab: Jo sankhya 2 se poori tarah na bante, vah visham sankhya hoti hai.
+Sawal: Shunya sam sankhya hai ya visham sankhya?
+Jawab: Shunya sam sankhya hai, kyunki vah 2 se poori tarah bant jata hai.
+Sawal: 1 abhaajya sankhya kyun nahi hai?
+Jawab: 1 ka sirf ek hi gunank hai, isliye vah abhaajya sankhya nahi hai.
+Sawal: 36 ke saare gunank kaun se hain?
+Jawab: 36 ke gunank 1, 2, 3, 4, 6, 9, 12, 18 aur 36 hain.
+Sawal: 12 aur 18 ka sabse bada saajha gunank kitna hai?
+Jawab: 12 aur 18 ka sabse bada saajha gunank 6 hai.
+Sawal: 4 aur 6 ka sabse chhota saajha gunanak kitna hai?
+Jawab: 4 aur 6 ka sabse chhota saajha gunanak 12 hai.
+Sawal: 45 sankhya 5 se kyun bant jati hai?
+Jawab: 45 ka antim ank 5 hai, isliye yah 5 se bant jati hai.
+Sawal: 123 sankhya 3 se kyun bant jati hai?
+Jawab: 123 ke ankon ka yog 6 hai jo 3 se banta hai, isliye 123 bhi 3 se bant jata hai.
+Sawal: Sankhya 472 me ank 7 ka sthan maan kitna hai?
+Jawab: Sankhya 472 me 7 dahai ke sthan par hai, isliye uska sthan maan 70 hai.
+Sawal: Sabse chhoti teen ank wali sankhya kaun si hai?
+Jawab: Sabse chhoti teen ank wali sankhya 100 hai.
+Sawal: Sabse badi do ank wali sankhya kaun si hai?
+Jawab: Sabse badi do ank wali sankhya 99 hai.
+Sawal: 999 ke turant baad kaun si sankhya aati hai?
+Jawab: 999 ke turant baad 1000 aata hai.
+Sawal: Rinatmak sankhya kise kehte hain?
+Jawab: Shunya se chhoti sankhya ko rinatmak sankhya kehte hain.
+Sawal: Rinatmak sankhyaon -5 aur -2 me kaun si badi hai?
+Jawab: -2 badi hai, kyunki vah sankhya rekha par -5 ke dahine taraf hai.
+Sawal: Sankhya rekha par dahine jaane se sankhya kyun badhti hai?
+Jawab: Sankhya rekha par dahine taraf badi sankhyaein rakhi jati hain, isliye dahine jaane se sankhya badhti hai.
+Sawal: Ek sankhya me 7 jodne par 15 milta hai to vah sankhya kitni hai?
+Jawab: 15 ghata 7 barabar 8, isliye vah sankhya 8 hai.
+Sawal: Ek bachche ki umr ka dugna 26 saal hai to bachche ki umr kitni hai?
+Jawab: 26 ka aadha 13 hai, isliye bachche ki umr 13 saal hai.
+Sawal: Fridge me rakha doodh kitne din tak surakshit rehta hai?
+Jawab: Fridge me doodh aam taur par 2 se 3 din tak theek rehta hai, kholne ke baad jaldi istemal karna chahiye.
+Sawal: Pyaaz kaat-te samay aankhon me paani kyun aata hai?
+Jawab: Pyaaz katne par ek tez gas nikalti hai jo aankhon me jalan aur paani laati hai.
+Sawal: Chawal dhone se kya fayda hota hai?
+Jawab: Chawal dhone se upar ki dhool aur zyada starch nikal jata hai, chawal khila-khila banta hai.
+Sawal: Dal me namak kab dalna sabse achha hota hai?
+Jawab: Dal galne ke baad namak dalne se dal jaldi galti hai aur swaad bhi bana rehta hai.
+Sawal: Roti phulne ke liye tawa kitna garam hona chahiye?
+Jawab: Tawa achhi tarah garam hona chahiye, phir roti sek kar aanch par phulayi jati hai.
+Sawal: Adrak wali chai sardi me kyun achhi lagti hai?
+Jawab: Adrak shareer ko garmi deta hai aur gale ko aaram deta hai, isliye sardi me achha lagta hai.
+Sawal: Nimbu ka ras kapde ke daag par kyun lagaya jata hai?
+Jawab: Nimbu me halka acid hota hai jo kuch daagon ko halka karne me madad karta hai.
+Sawal: Bartan dhone ke baad ulta kyun rakha jata hai?
+Jawab: Bartan ulta rakhne se paani nikal jata hai aur bartan jaldi sookh jata hai.
+Sawal: Gas stove ki aanch neeli hona kyun achha hai?
+Jawab: Neeli aanch ka matlab hai gas poori tarah jal rahi hai aur bartan par kaalikh kam padegi.
+Sawal: Pressure cooker ki seeti kyun bajti hai?
+Jawab: Cooker ke andar bhaap ka dabav badhne par seeti se bhaap nikalti hai, isliye awaaz aati hai.
+Sawal: Sabzi ko zyada der pakane se kya nuksaan hota hai?
+Jawab: Zyada pakane se sabzi ke kuch poshak tatva kam ho jate hain aur swaad bhi bigad jata hai.
+Sawal: Kela fridge me rakhne se kaala kyun pad jata hai?
+Jawab: Thand se kele ke chilke ki koshikayein kharab ho jati hain, isliye chilka kaala pad jata hai.
+Sawal: Aloo ko pyaaz ke saath kyun nahi rakhna chahiye?
+Jawab: Pyaaz se nikalne wali gas aloo ko jaldi ankuraane aur kharab hone par majboor karti hai.
+Sawal: Paani ubalne se keetanu kaise marte hain?
+Jawab: Zyada garmi se zyadatar keetanu mar jate hain, isliye ubla paani peena surakshit hota hai.
+Sawal: Ghar me machhar kam karne ke liye paani kahan nahi rukna chahiye?
+Jawab: Gamlon, baltiyon aur naaliyon me ruka paani machharon ke ande dene ki jagah banta hai, use saaf rakhna chahiye.
+Sawal: Pankha chalane se kamra thanda kyun lagta hai?
+Jawab: Pankha hawa ko shareer par phenkta hai, paseena sookhta hai aur thandak mehsoos hoti hai.
+Sawal: AC ka filter saaf karna kyun zaroori hai?
+Jawab: Ganda filter hawa rokta hai, AC zyada bijli leta hai aur thandak kam deta hai.
+Sawal: Bijli ka bill kam karne ke liye bulb kaun sa achha hai?
+Jawab: LED bulb purane bulb ke muqable bahut kam bijli leta hai aur zyada chalta hai.
+Sawal: Phone ki battery jaldi khatm kyun hoti hai?
+Jawab: Zyada brightness, peeche chalte app aur kamzor network battery jaldi khatm karte hain.
+Sawal: Phone ko raat bhar charging par lagana theek hai kya?
+Jawab: Aajkal ke phone charging rok lete hain, phir bhi garam hone se bachane ke liye bistar par charge nahi karna chahiye.
+Sawal: WhatsApp par anjaan link kholna kyun khatarnak hai?
+Jawab: Anjaan link se paisa chori, account hack ya virus aa sakta hai, pehle bhejne wale se pushti karni chahiye.
+Sawal: UPI PIN kisi ko kyun nahi batana chahiye?
+Jawab: UPI PIN batane se koi bhi account se paisa nikal sakta hai, bank kabhi PIN nahi mangta.
+Sawal: ATM se paisa nikalte samay PIN chhupana kyun zaroori hai?
+Jawab: PIN dikh jaye to card chori hone par koi paisa nikal sakta hai, isliye haath se dhakna chahiye.
+Sawal: Online kharidari me cash on delivery kab faydemand hai?
+Jawab: Jab website par bharosa kam ho, tab samaan milne ke baad paisa dena zyada surakshit hota hai.
+Sawal: Samaan kharidne se pehle expiry date kyun dekhni chahiye?
+Jawab: Expiry date ke baad khana ya dawai kharab aur nuksaan-deh ho sakti hai.
+Sawal: Train me yatra se pehle ticket par kya check karna chahiye?
+Jawab: Train number, tareekh, seat number aur chadhne wala station ticket par check karna chahiye.
+Sawal: Bus me khade hokar safar karte samay handle kyun pakadna chahiye?
+Jawab: Bus ke achanak rukne ya mudne par girne se bachne ke liye handle pakadna chahiye.
+Sawal: Baarish me bike dheere kyun chalani chahiye?
+Jawab: Geeli sadak par tyre fisalta hai aur brake der se lagta hai, isliye gati kam rakhni chahiye.
+Sawal: Garmi me loo lagne se kaise bachein?
+Jawab: Dhoop me sir dhakna, paani peete rehna aur dopahar ki tez dhoop se bachna loo se bachata hai.
+Sawal: Sardi me honth phatne par kya lagana chahiye?
+Jawab: Honthon par vaseline ya nariyal tel lagane se nami bani rehti hai aur phatna kam hota hai.
+Sawal: Dhoop me chashma pehnne se aankhon ko kya fayda hai?
+Jawab: Achha chashma tez roshni aur ultraviolet kirnon se aankhon ki hifazat karta hai.
+Sawal: Zyada der baithne se kamar dard kyun hota hai?
+Jawab: Ek hi jagah baithe rehne se kamar ki manspeshi kamzor aur akad jati hai, beech me uthkar chalna chahiye.
+Sawal: Seedhi chadhna sehat ke liye kyun achha hai?
+Jawab: Seedhi chadhne se pair mazboot hote hain aur dil ki kasrat hoti hai.
+Sawal: Khana khane ke turant baad sona kyun theek nahi hai?
+Jawab: Turant sone se pachan dheema hota hai aur seene me jalan ho sakti hai.
+Sawal: Subah khali pet chai peene se kya ho sakta hai?
+Jawab: Khali pet tez chai se pet me jalan aur acidity ho sakti hai.
+Sawal: Zyada namak khane se sehat par kya asar padta hai?
+Jawab: Zyada namak se blood pressure badh sakta hai aur dil par bojh padta hai.
+Sawal: Protein shareer ke liye kyun zaroori hai?
+Jawab: Protein manspeshi banane, zakhm bharne aur shareer ki marammat ke liye zaroori hai.
+Sawal: Dal aur chawal saath khana kyun achha mana jata hai?
+Jawab: Dal aur chawal milkar shareer ko behtar protein aur urja dete hain.
+Sawal: Dahi khane se pet ko kya fayda hota hai?
+Jawab: Dahi me achhe jeevanu hote hain jo pachan me madad karte hain.
+Sawal: Aankh me kuch gir jaye to kya karna chahiye?
+Jawab: Aankh masalna nahi chahiye, saaf paani se dheere dhona chahiye aur takleef rahe to doctor ko dikhana chahiye.
+Sawal: Naak se khoon aaye to sir kaisa rakhna chahiye?
+Jawab: Sir halka aage jhukakar naak ke naram hisse ko kuch minute dabana chahiye.
+Sawal: Jal jane par turant kya lagana chahiye?
+Jawab: Jale hisse par thanda behata paani dalna chahiye, barf ya tel turant nahi lagana chahiye.
+Sawal: Ghar me first aid box me kya-kya hona chahiye?
+Jawab: Patti, antiseptic, thermometer, kainchi aur zaroori dawaiyan first aid box me honi chahiye.
+Sawal: Dawai ki expiry dekhna kyun zaroori hai?
+Jawab: Expiry ke baad dawai ka asar kam ho jata hai aur nuksaan bhi ho sakta hai.
+Sawal: Roz ka kharch note karne se bachat kaise badhti hai?
+Jawab: Kharch dikhne se faltu kharch pakda jata hai aur use kam karke bachat badhti hai.
+Sawal: Mahine ka budget banate samay pehle kya tay karna chahiye?
+Jawab: Pehle zaroori kharch jaise khana, kiraya aur bill tay karke bachi rakam bachat me rakhni chahiye.
+Sawal: Sasta samaan hamesha faydemand kyun nahi hota?
+Jawab: Sasta samaan jaldi kharab ho to dobara kharidna padta hai, isliye quality bhi dekhni chahiye.
+Sawal: Dukaan par bill lena kyun zaroori hai?
+Jawab: Bill se kharid ka saboot milta hai aur kharab samaan badalne me aasani hoti hai.
+Sawal: Warranty card sambhal kar kyun rakhna chahiye?
+Jawab: Warranty card se muft marammat ya badli ka haq milta hai, isliye sambhalna chahiye.
+Sawal: Ghar ka taala band karke chabi kahan nahi rakhni chahiye?
+Jawab: Chabi darwaze ke paas gamle ya chatai ke neeche nahi rakhni chahiye, chor wahi pehle dekhta hai.
+Sawal: Kapde dhone se pehle jeb check kyun karni chahiye?
+Jawab: Jeb me kagaz, paisa ya pen reh jaye to kapde aur samaan dono kharab ho sakte hain.
+Sawal: Safed kapde rangin kapdon se alag kyun dhone chahiye?
+Jawab: Rangin kapdon ka rang nikal kar safed kapdon par chadh sakta hai.
+Sawal: Joote geele ho jayein to kaise sukhayein?
+Jawab: Joote ke andar akhbaar bhar kar chhaon me rakhne se nami jaldi sookhti hai.
+Sawal: Baal dhone ke baad geele baal bandhna kyun theek nahi?
+Jawab: Geelay baal bandhne se baal toot sakte hain aur sir me khujli ya badboo ho sakti hai.
+Sawal: Nakhoon kaatna kyun zaroori hai?
+Jawab: Bade nakhoon me gandagi aur keetanu jama hote hain jo khane ke saath pet me ja sakte hain.
+Sawal: Rumaal saath rakhna kyun achhi aadat hai?
+Jawab: Rumaal paseena, chheenk aur gandagi ke samay safai banaye rakhta hai.
+Sawal: Ghar me hawa aane ke liye khidki kyun kholni chahiye?
+Jawab: Khidki khulne se taazi hawa aati hai aur kamre ki nami aur badboo kam hoti hai.
+Sawal: Bathroom ka farsh geela rehne se kya khatra hai?
+Jawab: Geelay farsh par pair fisal sakta hai aur keetanu bhi badhte hain.
+Sawal: Kooda jalana kyun nuksaan-deh hai?
+Jawab: Kooda jalne se zehreela dhuaan nikalta hai jo saans aur paryavaran dono ko kharab karta hai.
+Sawal: Paudhon ko subah paani dena kyun achha hai?
+Jawab: Subah paani dene se paudha din bhar nami leta hai aur dhoop me paani kam udta hai.
+Sawal: Gamle me chhed kyun hota hai?
+Jawab: Chhed se zyada paani nikal jata hai, jad sadne se bachi rehti hai.
+Sawal: Kutte ko garmi me zyada paani kyun chahiye?
+Jawab: Kutte paseene se thande nahi hote, paani aur chhaon unhe garmi se bachate hain.
+Sawal: Chidiyon ke liye paani rakhna kyun achha hai?
+Jawab: Garmi me chidiyon ko paani mushkil se milta hai, rakha paani unki jaan bachata hai.
+Sawal: Sadak par horn bina wajah kyun nahi bajana chahiye?
+Jawab: Bina wajah horn se shor badhta hai aur doosre chalak chaunk sakte hain.
+Sawal: Zebra crossing par paidal chalne walon ko pehle kyun jaane dena chahiye?
+Jawab: Zebra crossing paidal walon ke surakshit paar karne ki jagah hai, gaadi rokna niyam hai.
+Sawal: Gaadi me petrol kam ho to lambi yatra kyun nahi shuru karni chahiye?
+Jawab: Raaste me petrol khatm hone se gaadi ruk sakti hai aur pareshani ho sakti hai.
+Sawal: Cycle ke tyre me hawa kam ho to chalana mushkil kyun hota hai?
+Jawab: Hawa kam hone par tyre sadak se zyada ragad khata hai aur pairon par zyada zor padta hai.
+Sawal: Barish ke mausam me chhata geela band karke kyun nahi rakhna chahiye?
+Jawab: Geela chhata band rakhne se usme badboo aur phaphundi lag sakti hai.
+Sawal: Thand me garam kapde parat me pehnna kyun faydemand hai?
+Jawab: Kapdon ki paraton ke beech hawa rukti hai jo shareer ki garmi banaye rakhti hai.
+Sawal: Mausam ki jaankari dekh kar kapde chunna kyun achha hai?
+Jawab: Mausam dekhne se baarish ya garmi ke hisaab se sahi kapde pehne ja sakte hain.
+Sawal: Pahad par jaate samay kaan kyun band hote hain?
+Jawab: Unchai par hawa ka dabav badalta hai, isliye kaan band jaise lagte hain.
+Sawal: Samundar kinare ret par nange pair chalte samay kya dhyaan rakhein?
+Jawab: Ret me kaanch ya seepi ho sakti hai, pair dekh kar rakhna chahiye.
+Sawal: Bijli jaane par mombatti se zyada torch kyun surakshit hai?
+Jawab: Torch se aag lagne ka khatra nahi hota, mombatti girne se aag lag sakti hai.
+Sawal: Ghar me dhuaan bhar jaye to kya karna chahiye?
+Jawab: Turant bahar nikalna chahiye, khidki kholni chahiye aur aag ka srot band karna chahiye.
+Sawal: Anjaan number se bank ki jaankari mangne par kya karna chahiye?
+Jawab: Koi jaankari nahi deni chahiye, call kaat kar bank ke asli number par khud call karna chahiye.
+Sawal: Social media par ghar ka poora pata kyun nahi dalna chahiye?
+Jawab: Poora pata dalne se anjaan log ghar tak pahunch sakte hain aur suraksha khatre me padti hai.
+Sawal: Photo bhejne se pehle peeche dikhai dene wali cheezein kyun dekhni chahiye?
+Jawab: Photo ke peeche pata, kagaz ya number dikh sakta hai jo niji jaankari leak karta hai.
+Sawal: Dost se jhagda ho jaye to baat kaise suljhani chahiye?
+Jawab: Shant hokar baat sunni chahiye, galti ho to maan leni chahiye aur gusse me faisla nahi lena chahiye.
+Sawal: Kisi ki madad karte samay uski izzat ka dhyaan kyun rakhein?
+Jawab: Madad ke saath izzat milne se saamne wala sharminda nahi hota aur sambandh achha rehta hai.
+Sawal: Samay par pahunchna kyun achhi aadat hai?
+Jawab: Samay par pahunchne se doosron ka samay bachta hai aur bharosa banta hai.
+Sawal: Kaam ki list banane se din kaise aasan hota hai?
+Jawab: List se kaam bhoolte nahi aur pehle zaroori kaam niptaya ja sakta hai.
+Sawal: Subah bistar theek karne se din par kya asar padta hai?
+Jawab: Bistar theek karne se kamra saaf lagta hai aur din ki shuruaat vyavasthit hoti hai.
+Sawal: Raat ko kal ke kapde nikal kar rakhna kyun faydemand hai?
+Jawab: Subah kapde dhundhne ka samay bachta hai aur jaldbazi kam hoti hai.
+Sawal: Chabi, wallet aur phone ek jagah rakhna kyun achha hai?
+Jawab: Ek jagah rakhne se bahar nikalte samay cheezein bhoolne ki sambhavna kam hoti hai.
+Sawal: Zyada der screen dekhne ke baad door dekhna kyun chahiye?
+Jawab: Door dekhne se aankhon ki manspeshi ko aaram milta hai aur thakan kam hoti hai.
+Sawal: Kaan me earphone tez awaaz me sunne se kya hota hai?
+Jawab: Tez awaaz se sunne ki shakti dheere-dheere kam ho sakti hai.
+Sawal: Lambi baithak me paani ki bottle saath kyun rakhni chahiye?
+Jawab: Paani paas hone se shareer me paani ki kami nahi hoti aur dhyaan bana rehta hai.
+Sawal: Thakan ho to chai se zyada aaram kyun zaroori hai?
+Jawab: Chai thakan chhupa sakti hai, lekin shareer ko asal aaram neend aur vishram se milta hai.
+Sawal: Roz ek hi samay par khana khana kyun achha hai?
+Jawab: Tay samay par khane se pachan ki aadat banti hai aur bhookh sahi samay par lagti hai.
+Sawal: Khana achhi tarah chabana kyun zaroori hai?
+Jawab: Chabane se khana chhota hota hai, pachan aasan hota hai aur pet par bojh kam padta hai.
+Sawal: Meetha khane ke baad paani peene se swaad kyun badal jata hai?
+Jawab: Paani jeebh par jami mithaas dho deta hai, isliye swaad halka lagta hai.
+Sawal: Garam bartan pakadne ke liye kapda kyun istemal karein?
+Jawab: Kapda garmi ko haath tak kam pahunchata hai aur jalne se bachata hai.
+Sawal: Chaku chalate samay ungliyan kaise rakhni chahiye?
+Jawab: Ungliyan andar ki or mod kar rakhni chahiye taaki chaku ungli par na lage.
+Sawal: Sheeshe ka toota tukda haath se kyun nahi uthana chahiye?
+Jawab: Toota sheesha haath kaat sakta hai, use jhaadu ya kagaz se uthana chahiye.
+Sawal: Dawai bachon ki pahunch se door kyun rakhni chahiye?
+Jawab: Bachche dawai ko mithaas samajh kar kha sakte hain, isliye unchi band jagah par rakhni chahiye.
+Sawal: Safai ke chemical khane ki cheezon se alag kyun rakhein?
+Jawab: Alag rakhne se galti se chemical khane me milne ka khatra nahi rehta.
+Sawal: Ghar se lambe samay ke liye jayein to nal aur gas kyun band karein?
+Jawab: Nal aur gas band karne se paani bharne ya gas leak ka khatra kam hota hai.
+Sawal: Padosi se achha sambandh rakhna kyun faydemand hai?
+Jawab: Mushkil samay me padosi sabse pehle madad ke liye paas hota hai.
+Sawal: Kachra phenkne se pehle bandhna kyun chahiye?
+Jawab: Bandha kachra bikharta nahi, badboo kam hoti hai aur safai wale ko aasani hoti hai.
+Sawal: Roz thoda paidal chalna dil ke liye kyun achha hai?
+Jawab: Paidal chalne se khoon ka bahav behtar hota hai aur dil mazboot rehta hai.
+Sawal: Shunya se kisi sankhya ko guna karne par uttar shunya kyun aata hai?
+Jawab: Shunya baar jodna matlab kuch bhi nahi jodna, isliye uttar shunya aata hai.
+Sawal: Sam sankhya pehchanne ka sabse aasan niyam kya hai?
+Jawab: Jis sankhya ka aakhri ank 0, 2, 4, 6 ya 8 ho, woh sam sankhya hoti hai.
+Sawal: Abhajya sankhya kise kehte hain?
+Jawab: Jo sankhya sirf 1 aur khud se poori kat-ti hai, use abhajya sankhya kehte hain, jaise 7.
+Sawal: 1 abhajya sankhya kyun nahi hai?
+Jawab: 1 ke sirf ek hi gunankhand hai, jabki abhajya sankhya ke do gunankhand hote hain.
+Sawal: HCF nikalne ka matlab kya hota hai?
+Jawab: HCF do sankhyaon ko kaatne wali sabse badi saajhi sankhya hoti hai.
+Sawal: LCM roz ke kaam me kahan kaam aata hai?
+Jawab: LCM do cheezon ke dobara ek saath hone ka samay nikalne me kaam aata hai.
+Sawal: Bhinna jodte samay har barabar kyun karna padta hai?
+Jawab: Har barabar hone par hisse ek jaise bante hain, tabhi unhe sahi joda ja sakta hai.
+Sawal: Dashamlav me bindu ke baad pehla ank kya dikhata hai?
+Jawab: Dashamlav bindu ke baad pehla ank dasvaan hissa dikhata hai.
+Sawal: Pratishat ko bhinna me kaise badla jata hai?
+Jawab: Pratishat wali sankhya ko 100 ke har par rakhne se bhinna ban jati hai.
+Sawal: Saral byaj ka sutra kya hai?
+Jawab: Saral byaj barabar mool dhan guna dar guna samay bhage 100 hota hai.
+Sawal: Varg ka kshetraphal kaise nikalta hai?
+Jawab: Varg ka kshetraphal ek bhuja guna wahi bhuja hota hai.
+Sawal: Aayat ka parimap kaise nikalta hai?
+Jawab: Aayat ka parimap 2 guna lambai jod chaudai hota hai.
+Sawal: Tribhuj ke teeno konon ka yog kitna hota hai?
+Jawab: Tribhuj ke teeno konon ka yog hamesha 180 degree hota hai.
+Sawal: Samkon tribhuj me sabse lambi bhuja kaun si hoti hai?
+Jawab: Samkon ke saamne wali bhuja, karna, sabse lambi hoti hai.
+Sawal: Vritt ki paridhi ka sutra kya hai?
+Jawab: Vritt ki paridhi 2 guna pi guna trijya hoti hai.
+Sawal: Pi ka lagbhag maan kitna mana jata hai?
+Jawab: Pi ka lagbhag maan 3.14 ya 22 bhage 7 mana jata hai.
+Sawal: Samantar rekhaayein kabhi kyun nahi milti?
+Jawab: Samantar rekhaon ke beech ki doori har jagah barabar rehti hai, isliye woh nahi milti.
+Sawal: Beejganit me akshar ka istemal kyun hota hai?
+Jawab: Akshar anjaan sankhya ko dikhata hai, jiska maan nikalna hota hai.
+Sawal: Samikaran ke dono or ek hi sankhya jodne se kya hota hai?
+Jawab: Dono or ek hi sankhya jodne se samikaran ka santulan bana rehta hai.
+Sawal: Gati nikalne ka sutra kya hai?
+Jawab: Gati barabar doori bhage samay hoti hai.
+Sawal: Aausat nikalne ka tareeka kya hai?
+Jawab: Sab sankhyaon ke yog ko sankhyaon ki kul ginti se bhaag dene par ausat milta hai.
+Sawal: Graph me x-aksh aur y-aksh kya dikhate hain?
+Jawab: X-aksh aadi rekha hai aur y-aksh khadi rekha hai, dono milkar bindu ki jagah batate hain.
+Sawal: Paani 100 degree Celsius par kyun ubalta hai?
+Jawab: 100 degree par paani ke anu itne tez hilte hain ki woh bhaap ban jata hai.
+Sawal: Tel paani me kyun nahi ghulta?
+Jawab: Tel aur paani ke anu ek doosre ko pasand nahi karte, isliye tel alag parat bana leta hai.
+Sawal: Lohe par jung kyun lagta hai?
+Jawab: Loha hawa ki oxygen aur nami se milkar jung banata hai.
+Sawal: Chumbak lohe ko kyun kheenchta hai?
+Jawab: Chumbak ka chumbakiya kshetra lohe par bal lagata hai, isliye loha khinchta hai.
+Sawal: Aaina me chehra ulta kyun nahi dikhta?
+Jawab: Aaina aage-peeche ulta karta hai, upar-neeche nahi, isliye chehra seedha dikhta hai.
+Sawal: Roshni seedhi rekha me chalti hai, iska saboot kya hai?
+Jawab: Parachhai ka banna dikhata hai ki roshni seedhi rekha me chalti hai.
+Sawal: Awaaz hawa ke bina kyun nahi sunai deti?
+Jawab: Awaaz ko chalne ke liye madhyam chahiye, khali jagah me woh nahi chalti.
+Sawal: Battery me urja kis roop me rakhi hoti hai?
+Jawab: Battery me rasayanik urja rakhi hoti hai jo bijli ki urja me badalti hai.
+Sawal: Paudhe ki jad ka mukhya kaam kya hai?
+Jawab: Jad paani aur khanij sokhti hai aur paudhe ko mitti me jamaye rakhti hai.
+Sawal: Patte hare kyun hote hain?
+Jawab: Patton me hara padarth chlorophyll hota hai, isliye patte hare dikhte hain.
+Sawal: Phool paudhe ke liye kyun zaroori hai?
+Jawab: Phool se beej banta hai, jisse naya paudha ugta hai.
+Sawal: Manushya ke shareer me sabse badi granthi kaun si hai?
+Jawab: Manushya ke shareer me sabse badi granthi yakrit, matlab liver hai.
+Sawal: Fefde ka kaam kya hai?
+Jawab: Fefde hawa se oxygen lete hain aur carbon dioxide bahar nikalte hain.
+Sawal: Haddi tootne par plaster kyun bandha jata hai?
+Jawab: Plaster haddi ko hilne se rokta hai taaki woh sahi jagah jud sake.
+Sawal: Teeka lagwane se beemari se bachav kaise hota hai?
+Jawab: Teeka shareer ko pehle se ladna sikha deta hai, isliye asli beemari aane par bachav hota hai.
+Sawal: Acid aur kshar me kya antar hai?
+Jawab: Acid khatta hota hai aur neele litmus ko laal karta hai, kshar kadwa hota hai aur laal litmus ko neela karta hai.
+Sawal: Namak ka rasayanik naam kya hai?
+Jawab: Namak ka rasayanik naam sodium chloride hai.
+Sawal: Beej ugne ke liye kaun si teen cheezein chahiye?
+Jawab: Beej ugne ke liye paani, hawa aur sahi tapmaan chahiye.
+Sawal: Mitti ke prakar kheton ke liye kyun jaanna zaroori hai?
+Jawab: Alag mitti me alag fasal achhi hoti hai, isliye mitti jaanna zaroori hai.
+Sawal: Mausam aur jalvayu me kya antar hai?
+Jawab: Mausam kuch din ki haalat hai, jalvayu lambe samay ka aam mausam hai.
+Sawal: Pahadon par thand zyada kyun hoti hai?
+Jawab: Unchai badhne par hawa patli aur thandi hoti jati hai.
+Sawal: Samundar ke paas mausam zyada badalta kyun nahi?
+Jawab: Paani dheere garam aur dheere thanda hota hai, isliye kinare ka mausam santulit rehta hai.
+Sawal: Din aur raat kyun hote hain?
+Jawab: Dharti apni dhuri par ghumti hai, jo hissa suraj ke saamne hota hai wahan din hota hai.
+Sawal: Rituayein kyun badalti hain?
+Jawab: Dharti ki dhuri tedhi hai aur woh suraj ke chaaron or ghumti hai, isliye rituayein badalti hain.
+Sawal: Chaand ki kalaayein kyun dikhti hain?
+Jawab: Chaand ka roshan hissa dharti se alag-alag dikhta hai, isliye kalaayein badalti lagti hain.
+Sawal: Grahan kab lagta hai?
+Jawab: Jab suraj, dharti aur chaand ek seedh me aa jate hain, tab grahan lagta hai.
+Sawal: Sangya ke kitne mukhya bhed hote hain?
+Jawab: Sangya ke paanch bhed hote hain, vyaktivachak, jativachak, samuhvachak, dravyavachak aur bhavvachak.
+Sawal: Karta karak ka chinh kya hai?
+Jawab: Karta karak ka chinh ne hai, kai vaakyon me yeh chhupa bhi rehta hai.
+Sawal: Kaal ke kitne bhed hote hain?
+Jawab: Kaal ke teen bhed hote hain, vartaman, bhoot aur bhavishya kaal.
+Sawal: Upsarg kise kehte hain?
+Jawab: Shabd ke aage judkar arth badalne wale hisse ko upsarg kehte hain, jaise anpadh me an.
+Sawal: Pratyay kise kehte hain?
+Jawab: Shabd ke peeche judkar naya shabd banane wale hisse ko pratyay kehte hain, jaise padhai me ai.
+Sawal: Sandhi ka matlab vyakaran me kya hai?
+Jawab: Do varnon ke mel se hone wale badlav ko sandhi kehte hain.
+Sawal: Samas me kya hota hai?
+Jawab: Samas me do ya zyada shabd judkar ek chhota shabd bante hain.
+Sawal: Muhavare aur lokokti me kya antar hai?
+Jawab: Muhavara vaakya ka hissa banta hai, lokokti poori baat keh kar seekh deti hai.
+Sawal: Patra me dinank kahan likha jata hai?
+Jawab: Patra me dinank aam taur par upar dahine or likha jata hai.
+Sawal: Anucched likhte samay pehli pankti kaisi honi chahiye?
+Jawab: Pehli pankti me vishay ki mukhya baat saaf taur par aani chahiye.
+Sawal: English me noun kise kehte hain?
+Jawab: Kisi vyakti, jagah ya cheez ke naam ko noun kehte hain.
+Sawal: English me verb kya dikhata hai?
+Jawab: Verb kaam ya hone ko dikhata hai, jaise run, eat aur is.
+Sawal: He ke saath is kyun lagta hai aur they ke saath are kyun?
+Jawab: He ek vyakti hai isliye is lagta hai, they zyada hain isliye are lagta hai.
+Sawal: Past tense kab istemal hota hai?
+Jawab: Past tense beete hue samay ki baat ke liye istemal hota hai.
+Sawal: Article a aur an me kya antar hai?
+Jawab: A vyanjan dhwani se pehle aur an swar dhwani se pehle lagta hai.
+Sawal: Plural banane ka aam niyam kya hai?
+Jawab: Aam taur par shabd ke peeche s lagane se plural banta hai, jaise book se books.
+Sawal: Adjective vaakya me kya kaam karta hai?
+Jawab: Adjective noun ki visheshata batata hai, jaise bada ghar.
+Sawal: Preposition kya batata hai?
+Jawab: Preposition sambandh batata hai, jaise on, in aur under jagah dikhate hain.
+Sawal: English vaakya me karta pehle kyun aata hai?
+Jawab: English ka aam kram karta, kriya aur karm hota hai, isliye karta pehle aata hai.
+Sawal: Spelling yaad karne ka achha tareeka kya hai?
+Jawab: Shabd ko tod kar bolna, likhna aur vaakya me istemal karna spelling yaad karata hai.
+Sawal: Samvidhan ka prastavana kya batata hai?
+Jawab: Prastavana samvidhan ke uddeshya batata hai, jaise nyay, swatantrata aur samanta.
+Sawal: Nagar palika ka kaam kya hai?
+Jawab: Nagar palika sheher me safai, paani aur sadak jaisi suvidhaayein dekhti hai.
+Sawal: Gram panchayat ka mukhiya kaun hota hai?
+Jawab: Gram panchayat ka mukhiya sarpanch hota hai.
+Sawal: Chunav me vote dena kyun zaroori hai?
+Jawab: Vote se janata apna pratinidhi chunti hai, yahi loktantra ki neev hai.
+Sawal: Nyayalaya ka kaam kya hai?
+Jawab: Nyayalaya kanoon ke hisaab se vivaad suljhata hai aur nyay deta hai.
+Sawal: Mughal samrajya ki sthapna kisne ki thi?
+Jawab: Mughal samrajya ki sthapna Babar ne 1526 me ki thi.
+Sawal: Ashok ne Kalinga yuddh ke baad kya badlav kiya?
+Jawab: Ashok ne hinsa chhod kar dhamma aur shanti ka raasta apnaya.
+Sawal: Sindhu ghati sabhyata ki khaas baat kya thi?
+Jawab: Wahan ke sheher yojana se bane the aur naaliyon ki vyavastha bahut achhi thi.
+Sawal: Bharat chhodo andolan kab shuru hua?
+Jawab: Bharat chhodo andolan August 1942 me shuru hua.
+Sawal: Jallianwala Bagh hatyakand kab hua tha?
+Jawab: Jallianwala Bagh hatyakand 13 April 1919 ko hua tha.
+Sawal: Naksha me paimana kya batata hai?
+Jawab: Paimana naksha ki doori aur asal doori ka sambandh batata hai.
+Sawal: Akshansh rekhaayein kya dikhati hain?
+Jawab: Akshansh rekhaayein bhoomadhya rekha se uttar ya dakshin ki doori dikhati hain.
+Sawal: Deshantar rekha se samay kaise juda hai?
+Jawab: Deshantar badalne se sthaniya samay badalta hai, poorab me samay aage hota hai.
+Sawal: Fasalon ke liye sinchai kyun zaroori hai?
+Jawab: Baarish kam ho to sinchai se fasal ko samay par paani milta hai.
+Sawal: Udyog shehron ke paas kyun lagte hain?
+Jawab: Sheher ke paas mazdoor, bazaar aur parivahan aasani se milta hai.
+Sawal: Padhai me pehle mushkil vishay kyun padhna chahiye?
+Jawab: Taaza dimaag mushkil baat jaldi samajhta hai, isliye mushkil vishay pehle padhna achha hai.
+Sawal: Jawab likhne se pehle sawal do baar padhna kyun chahiye?
+Jawab: Do baar padhne se sawal ki asal mang samajh aati hai aur galat jawab se bachav hota hai.
+Sawal: Pariksha me pehle aasan sawal kyun hal karne chahiye?
+Jawab: Aasan sawal pehle karne se number pakke hote hain aur aatmavishwas badhta hai.
+Sawal: Ganit ke sawal me kadam likhna kyun zaroori hai?
+Jawab: Kadam likhne se galti pakdi jati hai aur aadhe number bhi mil sakte hain.
+Sawal: Diagram saaf banana kyun faydemand hai?
+Jawab: Saaf diagram jawab ko samjhata hai aur parikshak par achha prabhav padta hai.
+Sawal: Yaad ki hui baat bol kar dohrana kyun kaam karta hai?
+Jawab: Bolne se kaan aur munh dono judte hain, isliye baat zyada der yaad rehti hai.
+Sawal: Padhai ke beech chhota viram kyun lena chahiye?
+Jawab: Chhota viram dimaag ko taaza karta hai aur dhyaan dobara jamta hai.
+Sawal: Ek din me saara syllabus padhna kyun mushkil hota hai?
+Jawab: Dimaag ek din me seemit jaankari leta hai, isliye baant kar padhna behtar hai.
+Sawal: Purane pariksha patra hal karna kyun faydemand hai?
+Jawab: Purane patra se sawalon ka dhang aur samay ki gati samajh aati hai.
+Sawal: Class ke note usi din dohrana kyun achha hai?
+Jawab: Usi din dohrane se baat taazi rehti hai aur bhool kam hoti hai.
+Sawal: Samajh na aaye to udaharan mangna kyun achha hai?
+Jawab: Udaharan se mushkil baat roz ki zindagi se jud jati hai aur saaf ho jati hai.
+Sawal: Kitaab ke aakhir ke abhyaas sawal kyun karne chahiye?
+Jawab: Abhyaas sawal batate hain ki paath kitna samajh aaya aur kahan kami hai.
+Sawal: Shabd ka arth vaakya se samajhna kaise seekhein?
+Jawab: Aas-paas ke shabdon ko dekhne se anjaan shabd ka arth andaze se samajh aata hai.
+Sawal: Padhai ki jagah tay hone se kya fayda hai?
+Jawab: Tay jagah par baithte hi dimaag padhai ke mood me aa jata hai.
+Sawal: Lakshya chhota rakhna padhai me kyun kaam karta hai?
+Jawab: Chhota lakshya poora hone par hosla badhta hai aur agla kadam aasan lagta hai.
+Sawal: Dil me kul kitne khaane hote hain?
+Jawab: Dil me chaar khaane hote hain, do upar wale atrium aur do neeche wale ventricle.
+Sawal: Fefde shareer me kya kaam karte hain?
+Jawab: Fefde hawa se oxygen lete hain aur carbon dioxide bahar nikaalte hain.
+Sawal: Kaleja yani liver ka mukhya kaam kya hai?
+Jawab: Liver khoon saaf karta hai, pitta banata hai aur poshak tatva jama rakhta hai.
+Sawal: Gurde yani kidney khoon ko kaise saaf karte hain?
+Jawab: Gurde khoon se fazla paani aur gandagi chhaan kar peshaab ke roop me bahar nikaalte hain.
+Sawal: Laal khoon koshikaon ka jeevan kitna lamba hota hai?
+Jawab: Laal khoon koshikaen lagbhag 120 din jeeti hain.
+Sawal: Safed khoon koshikaen shareer ki raksha kaise karti hain?
+Jawab: Safed khoon koshikaen keetanuon se ladti hain aur sankraman rokne me madad karti hain.
+Sawal: Platelets khoon me kya kaam karte hain?
+Jawab: Platelets chot lagne par khoon ka thakka banakar khoon behna rokne me madad karte hain.
+Sawal: Khoon ke mukhya samooh kaun se hain?
+Jawab: Khoon ke mukhya samooh A, B, AB aur O hain.
+Sawal: Sarvadaata khoon samooh kise kehte hain?
+Jawab: O negative khoon ko sarvadaata kehte hain kyunki woh zyadaatar logon ko diya ja sakta hai.
+Sawal: Sarvagraahi khoon samooh kise kehte hain?
+Jawab: AB positive khoon samooh wale ko sarvagraahi kehte hain.
+Sawal: Shareer ki sabse lambi haddi kaun si hai?
+Jawab: Jaangh ki femur haddi shareer ki sabse lambi haddi hai.
+Sawal: Shareer ki sabse chhoti haddi kahan hoti hai?
+Jawab: Sabse chhoti haddi stapes kaan ke andar hoti hai.
+Sawal: Bade insaan ke munh me aam taur par kitne daant hote hain?
+Jawab: Bade insaan ke munh me aam taur par 32 daant hote hain.
+Sawal: Bachchon ke doodh ke daant kitne hote hain?
+Jawab: Bachchon ke doodh ke daant aam taur par 20 hote hain.
+Sawal: Jeebh par swaad kaise pehchana jata hai?
+Jawab: Jeebh ki swaad kaliyan meetha, namkeen, khatta, kadwa aur umami swaad pehchanti hain.
+Sawal: Bade insaan ke dimaag ka wazan lagbhag kitna hota hai?
+Jawab: Bade insaan ke dimaag ka wazan lagbhag 1.4 kilo hota hai.
+Sawal: Reedh ki haddi ke andar kya hota hai?
+Jawab: Reedh ki haddi ke andar spinal cord hoti hai jo dimaag aur shareer ke beech sandesh le jati hai.
+Sawal: Saans lete samay diaphragm kya karta hai?
+Jawab: Saans lete samay diaphragm neeche khisakta hai jisse fefdon me hawa bharti hai.
+Sawal: Fefdon me gas ka adaan-pradaan kahan hota hai?
+Jawab: Fefdon ki chhoti hawa thailiyon, alveoli, me oxygen aur carbon dioxide ka adaan-pradaan hota hai.
+Sawal: Pet me khana pachane me kaun sa acid madad karta hai?
+Jawab: Pet me hydrochloric acid khana pachane aur keetanu maarne me madad karta hai.
+Sawal: Chhoti aant ka mukhya kaam kya hai?
+Jawab: Chhoti aant pache hue khane se poshak tatva khoon me sokhti hai.
+Sawal: Badi aant shareer me kya karti hai?
+Jawab: Badi aant bache hue khane se paani sokhti hai aur fazla bahar nikaalne ke liye taiyaar karti hai.
+Sawal: Agnaashay yani pancreas kaun sa hormone banata hai?
+Jawab: Pancreas insulin hormone banata hai jo khoon me shakkar ka star sambhalta hai.
+Sawal: Thyroid granthi ke liye kaun sa tatva zaroori hai?
+Jawab: Thyroid granthi ke sahi kaam ke liye iodine zaroori hai.
+Sawal: Pituitary granthi ko master granthi kyun kehte hain?
+Jawab: Pituitary doosri kai granthiyon ke kaam ko niyantrit karti hai, isliye use master granthi kehte hain.
+Sawal: Darr ya achanak khatre me kaun sa hormone shareer ko taiyaar karta hai?
+Jawab: Adrenaline hormone shareer ko achanak khatre se ladne ya bhaagne ke liye taiyaar karta hai.
+Sawal: Vitamin A aankhon ke liye kyun zaroori hai?
+Jawab: Vitamin A kam roshni me dekhne aur aankhon ki sehat ke liye zaroori hai.
+Sawal: Vitamin K khoon ke liye kya karta hai?
+Jawab: Vitamin K khoon ka thakka banne ki prakriya me madad karta hai.
+Sawal: Vitamin B12 kin khaane ki cheezon me milta hai?
+Jawab: Vitamin B12 doodh, anda, machhli aur maans jaise khaanon me milta hai.
+Sawal: Iron ki kami se khoon par kya asar pad sakta hai?
+Jawab: Iron ki kami se hemoglobin kam ho sakta hai aur anaemia ho sakta hai.
+Sawal: Calcium haddiyon ke alawa aur kahan kaam aata hai?
+Jawab: Calcium daanton, maanspeshiyon ke sikudne aur naso ke sandeshon me bhi kaam aata hai.
+Sawal: Carbohydrate se shareer ko kya milta hai?
+Jawab: Carbohydrate shareer ko roz ke kaam ke liye mukhya urja deta hai.
+Sawal: Fiber wala khana pachan me kaise madad karta hai?
+Jawab: Fiber aant ko sahi chalata hai aur kabz rokne me madad karta hai.
+Sawal: Shareer me paani ka hissa lagbhag kitna hota hai?
+Jawab: Bade insaan ke shareer me lagbhag 60 pratishat paani hota hai.
+Sawal: Paani ki kami ke aam sanket kya hain?
+Jawab: Zyada pyaas, munh sookhna, thakaan aur gehra peela peshaab paani ki kami ke sanket ho sakte hain.
+Sawal: Saabun se haath kam se kam kitni der ragadna chahiye?
+Jawab: Saabun se haath lagbhag 20 second tak achhi tarah ragadna chahiye.
+Sawal: Toothbrush aam taur par kab badalna chahiye?
+Jawab: Toothbrush aam taur par har teen se chaar mahine me ya bristle kharab hone par badalna chahiye.
+Sawal: Dhoop me sunscreen kyun lagaya jata hai?
+Jawab: Sunscreen twacha ko suraj ki haanikaarak ultraviolet kirno se bachane me madad karta hai.
+Sawal: REM neend me kya hota hai?
+Jawab: REM neend me aankhein tezi se hilti hain aur aksar sapne aate hain.
+Sawal: Shareer ki ghadi yani circadian rhythm kya hai?
+Jawab: Circadian rhythm shareer ka lagbhag 24 ghante ka chakkar hai jo neend aur jaagne ko sambhalta hai.
+Sawal: BMI nikaalne ka formula kya hai?
+Jawab: BMI barabar wazan kilo me, banta unchaai metre ke varg se hota hai.
+Sawal: Calorie kise kehte hain?
+Jawab: Calorie khane se milne wali urja ko naapne ki ikai hai.
+Sawal: Santulit thali me kya-kya hona chahiye?
+Jawab: Santulit thali me anaaj, daal ya protein, sabzi, phal aur thoda sehatmand tel hona chahiye.
+Sawal: Zyada namak khane se sehat par kya asar pad sakta hai?
+Jawab: Zyada namak khane se khoon ka dabav badhne ka khatra badh sakta hai.
+Sawal: Tambaaku se fefdon ko kya nuksaan hota hai?
+Jawab: Tambaaku ka dhuaan fefdon ko nuksaan pahunchata hai aur saans ki bimariyon ka khatra badhata hai.
+Sawal: Sharaab zyada peene se kaun sa ang sabse zyada prabhavit hota hai?
+Jawab: Zyada sharaab peene se liver ko gambheer nuksaan ho sakta hai.
+Sawal: Malaria kis machhar ke kaatne se failta hai?
+Jawab: Malaria sankramit maada Anopheles machhar ke kaatne se failta hai.
+Sawal: Dengue kis machhar se failta hai?
+Jawab: Dengue sankramit Aedes machhar ke kaatne se failta hai.
+Sawal: Typhoid aam taur par kaise failta hai?
+Jawab: Typhoid gande paani ya gande khane se fail sakta hai.
+Sawal: Haija yani cholera kis cheez se failta hai?
+Jawab: Cholera aam taur par sankramit paani ya khane se failta hai.
+Sawal: TB yani kshay rog zyadaatar kis ang ko prabhavit karta hai?
+Jawab: TB zyadaatar fefdon ko prabhavit karta hai, halanki doosre angon me bhi ho sakta hai.
+Sawal: Hepatitis me shareer ka kaun sa ang soojta hai?
+Jawab: Hepatitis me liver me soojan hoti hai.
+Sawal: Diabetes me khoon ki shakkar kyun badh jati hai?
+Jawab: Diabetes me insulin kam banta hai ya sahi kaam nahi karta, isliye khoon ki shakkar badh jati hai.
+Sawal: Asthma me saans lene me takleef kyun hoti hai?
+Jawab: Asthma me saans ki naliyan sankri aur sooji hui ho jati hain, isliye saans lene me takleef hoti hai.
+Sawal: Allergy me shareer kya karta hai?
+Jawab: Allergy me shareer ki raksha pranali kisi aam cheez par zyada pratikriya deti hai.
+Sawal: Bukhar khud bimari hai ya sanket hai?
+Jawab: Bukhar aam taur par shareer ke sankraman se ladne ka sanket hota hai, khud alag bimari nahi.
+Sawal: Khaansi shareer ke liye kyun hoti hai?
+Jawab: Khaansi saans ki naali se dhool, balgam ya pareshan karne wali cheez bahar nikaalne ki koshish hai.
+Sawal: Chheenk aane ka kaaran kya hai?
+Jawab: Naak me dhool ya jalan hone par shareer chheenk se use bahar nikaalta hai.
+Sawal: Hichki kyun aati hai?
+Jawab: Diaphragm ke achanak sikudne se hichki aati hai.
+Sawal: Paseena shareer ko thanda kaise karta hai?
+Jawab: Twacha par paseena sookhne se shareer ki garmi bahar nikalti hai aur shareer thanda hota hai.
+Sawal: Thand me shareer kaanpta kyun hai?
+Jawab: Thand me maanspeshiyan tezi se hilkar garmi paida karti hain, isliye shareer kaanpta hai.
+Sawal: Aankhein baar-baar jhapakna kyun zaroori hai?
+Jawab: Palak jhapakne se aankhon par nami failti hai aur dhool saaf hoti hai.
+Sawal: Ungliyon ke nishaan har insaan ke alag kyun hote hain?
+Jawab: Har insaan ke fingerprint ka namuna alag hota hai, judwaon ke bhi poori tarah ek jaise nahi hote.
+Sawal: Cholesterol shareer me kahan se aata hai?
+Jawab: Cholesterol liver banata hai aur kuch khaanon se bhi milta hai.
+Sawal: Antibody kya hoti hai?
+Jawab: Antibody raksha pranali ka protein hai jo keetanuon ko pehchankar unse ladta hai.
+Sawal: Jal jaane par pehle kya karna chahiye?
+Jawab: Jale hue hisse ko behte thande paani ke neeche kuch minute rakho, barf seedha mat lagao.
+Sawal: Naak se khoon aaye to sir kis disha me rakhna chahiye?
+Jawab: Naak se khoon aaye to thoda aage jhuko aur naak ke naram hisse ko dabao.
+Sawal: Bharat me aapatkaaleen madad ke liye kaun sa number hai?
+Jawab: Bharat me aapatkaal ke liye 112 number par call kiya jata hai.
+Sawal: Aankh daan me aankh ka kaun sa hissa kaam aata hai?
+Jawab: Aankh daan me aam taur par cornea kisi doosre ki roshni lautane ke kaam aata hai.
+Sawal: Screen dekhte samay 20-20-20 niyam kya hai?
+Jawab: Har 20 minute me 20 second ke liye lagbhag 20 feet door dekho, isse aankhon ko aaram milta hai.
+Sawal: Tez awaaz kaanon ko kaise nuksaan pahunchati hai?
+Jawab: Bahut tez awaaz kaan ke andar ki nazuk koshikaon ko nuksaan pahunchakar sunne ki shakti kam kar sakti hai.
+Sawal: Kasrat se pehle warm-up kyun karna chahiye?
+Jawab: Warm-up se maanspeshiyan garam hoti hain aur chot ka khatra kam hota hai.
+Sawal: Kasrat ke baad cool-down kyun zaroori hai?
+Jawab: Cool-down se dil ki dhadkan aur saans dheere-dheere aam hoti hai aur shareer ko aaram milta hai.
+Sawal: Roz kitni der tez chalana sehat ke liye achha mana jata hai?
+Jawab: Bade logon ke liye roz lagbhag 30 minute tez chalna sehat ke liye achha mana jata hai.
+Sawal: Maanspeshiyan banane ke liye aaram kyun zaroori hai?
+Jawab: Kasrat ke baad aaram ke samay maanspeshiyan marammat hokar mazboot banti hain.
+Sawal: Haddiyan mazboot rakhne ke liye kaun si kasrat madad karti hai?
+Jawab: Chalna, daudna aur wazan uthane jaisi kasrat haddiyan mazboot rakhne me madad karti hai.
+Sawal: Baith kar kaam karne walon ko beech-beech me kyun uthna chahiye?
+Jawab: Beech-beech me uthkar chalne se khoon ka bahav behtar hota hai aur kamar ka dard kam ho sakta hai.
+Sawal: Gehri saans lene se mann shaant kyun hota hai?
+Jawab: Dheere gehri saans lene se shareer ki ghabrahat wali pratikriya kam hoti hai aur mann shaant hota hai.
+Sawal: Dhool-mitti se allergy walon ko baahar kya pehna chahiye?
+Jawab: Dhool se pareshani ho to baahar mask pehnna madad kar sakta hai.
+Sawal: Garmi me loo se bachne ke liye kya karna chahiye?
+Jawab: Garmi me paani peete raho, halke kapde pehno aur tez dhoop me zyada der mat raho.
+Sawal: Thande paani se nahaane se shareer par kya asar hota hai?
+Jawab: Thanda paani shareer ko taaza mehsoos karata hai aur kuch der ke liye khoon ki naliyan sikudti hain.
+Sawal: Raat ko bhaari khana khane se kya pareshani ho sakti hai?
+Jawab: Raat ko bhaari khana khane se pet me jalan aur neend me pareshani ho sakti hai.
+Sawal: Chai aur coffee me neend udaane wala tatva kaun sa hai?
+Jawab: Chai aur coffee me caffeine hota hai jo neend uda sakta hai.
+Sawal: Hari sabziyon me kaun sa vitamin bharpoor hota hai?
+Jawab: Hari sabziyon me vitamin K aur folate bharpoor hota hai.
+Sawal: Daal khane se shareer ko kya milta hai?
+Jawab: Daal se protein, fiber, iron aur folate milta hai.
+Sawal: Anda khane se kaun se poshak tatva milte hain?
+Jawab: Ande se protein, vitamin B12 aur vitamin D jaise poshak tatva milte hain.
+Sawal: Machhli khane se kaun sa sehatmand tel milta hai?
+Jawab: Kai machhliyon se omega-3 naam ka sehatmand tel milta hai.
+Sawal: Akhrot aur badam khane ke fayde kya hain?
+Jawab: Akhrot aur badam se sehatmand tel, protein aur fiber milta hai.
+Sawal: Gajar khane se aankhon ko kya fayda hota hai?
+Jawab: Gajar me beta-carotene hota hai jo shareer me vitamin A banata hai.
+Sawal: Palak me kaun se poshak tatva hote hain?
+Jawab: Palak me iron, folate, vitamin K aur fiber hota hai.
+Sawal: Kela khane se turant urja kyun milti hai?
+Jawab: Kele me prakritik shakkar aur potassium hota hai jo turant urja deta hai.
+Sawal: Santra khane se raksha pranali ko kaise madad milti hai?
+Jawab: Santre me vitamin C hota hai jo raksha pranali ke sahi kaam me madad karta hai.
+Sawal: Haldi me paaya jaane wala mukhya tatva kaun sa hai?
+Jawab: Haldi me curcumin naam ka tatva paaya jata hai.
+Sawal: Adrak pet ki pareshani me kaise madad kar sakta hai?
+Jawab: Adrak kuch logon me matli aur pet ki gadbad kam karne me madad kar sakta hai.
+Sawal: Lehsun me kaun sa khaas tatva hota hai?
+Jawab: Lehsun me allicin naam ka tatva hota hai.
+Sawal: Aam khoon ka dabav lagbhag kitna mana jata hai?
+Jawab: Bade insaan ka aam khoon ka dabav lagbhag 120/80 mana jata hai.
+Sawal: Saans ki aam gati bade insaan me kitni hoti hai?
+Jawab: Aaram ki haalat me bade insaan ki saans lagbhag 12 se 20 baar prati minute chalti hai.
+Sawal: Cricket pitch ki lambai kitni hoti hai?
+Jawab: Cricket pitch ki lambai 22 gaj yani lagbhag 20.12 metre hoti hai.
+Sawal: Cricket team me kitne khiladi maidan par hote hain?
+Jawab: Cricket me ek team ke 11 khiladi maidan par hote hain.
+Sawal: Cricket me stumps ke upar kitni bails hoti hain?
+Jawab: Teen stumps ke upar do bails rakhi jati hain.
+Sawal: LBW ka poora matlab kya hai?
+Jawab: LBW ka matlab hai Leg Before Wicket.
+Sawal: Cricket me shatak kise kehte hain?
+Jawab: Ek ballebaaz ke 100 run banane ko shatak kehte hain.
+Sawal: Cricket me duck par out hona kya hai?
+Jawab: Bina koi run banaye out hone ko duck par out hona kehte hain.
+Sawal: Hat-trick cricket me kab hoti hai?
+Jawab: Gendbaaz lagataar teen gendon par teen wicket le to hat-trick hoti hai.
+Sawal: Maiden over kise kehte hain?
+Jawab: Jis over me koi run na bane use maiden over kehte hain.
+Sawal: T20 cricket match me har team kitne over khelti hai?
+Jawab: T20 match me har team 20 over khelti hai.
+Sawal: ODI cricket me har team ko kitne over milte hain?
+Jawab: ODI match me har team ko 50 over milte hain.
+Sawal: Test cricket match zyada se zyada kitne din chalta hai?
+Jawab: Test cricket match zyada se zyada paanch din chalta hai.
+Sawal: IPL ki shuruaat kis saal hui thi?
+Jawab: IPL ki shuruaat 2008 me hui thi.
+Sawal: Pehla Cricket World Cup kis saal hua tha?
+Jawab: Pehla Cricket World Cup 1975 me hua tha.
+Sawal: Bharat ne pehla Cricket World Cup kis saal jeeta tha?
+Jawab: Bharat ne pehla Cricket World Cup 1983 me jeeta tha.
+Sawal: Sachin Tendulkar ne antarrashtriya cricket me kitne shatak banaye?
+Jawab: Sachin Tendulkar ne antarrashtriya cricket me 100 shatak banaye.
+Sawal: DRS cricket me kis kaam aata hai?
+Jawab: DRS se team umpire ke faisle ko technology se dobara jaanchne ki maang karti hai.
+Sawal: Yorker gend kise kehte hain?
+Jawab: Ballebaaz ke pairon ke paas girne wali tez gend ko yorker kehte hain.
+Sawal: Googly gend kis prakar ke gendbaaz ki chaal hai?
+Jawab: Googly leg-spinner ki woh gend hai jo aam leg-break ke ulti disha me ghumti hai.
+Sawal: Football match aam taur par kitni der ka hota hai?
+Jawab: Football match 90 minute ka hota hai, 45-45 minute ke do bhaag me.
+Sawal: Football me penalty spot goal se kitni door hota hai?
+Jawab: Football me penalty spot goal se 11 metre door hota hai.
+Sawal: Football me offside ka niyam kya hai?
+Jawab: Hamlaawar khiladi gend milne ke samay aakhri rakshak se aage ho to offside ho sakta hai.
+Sawal: Football me laal card milne par kya hota hai?
+Jawab: Laal card milne par khiladi ko maidan chhodna padta hai aur team ek khiladi kam khelti hai.
+Sawal: Pehla Football World Cup kis desh ne jeeta tha?
+Jawab: Pehla Football World Cup 1930 me Uruguay ne jeeta tha.
+Sawal: Pele ne Brazil ke saath kitne Football World Cup jeete?
+Jawab: Pele ne Brazil ke saath teen Football World Cup jeete.
+Sawal: Lionel Messi ne Argentina ke saath World Cup kis saal jeeta?
+Jawab: Lionel Messi ne Argentina ke saath 2022 me Football World Cup jeeta.
+Sawal: FIFA ka mukhyaalaya kis sheher me hai?
+Jawab: FIFA ka mukhyaalaya Switzerland ke Zurich sheher me hai.
+Sawal: Hockey team me maidan par kitne khiladi hote hain?
+Jawab: Hockey me ek team ke 11 khiladi maidan par hote hain.
+Sawal: Hockey me penalty corner kab diya jata hai?
+Jawab: Raksha kshetra me jaanboojh kar foul ya niyam todne par penalty corner diya jata hai.
+Sawal: Bharat ne hockey me kitne Olympic sone ke padak jeete hain?
+Jawab: Bharat ne purush hockey me aath Olympic sone ke padak jeete hain.
+Sawal: Dhyan Chand kis khel ke mashhoor khiladi the?
+Jawab: Dhyan Chand hockey ke mashhoor khiladi the, unhe hockey ka jaadugar kaha jata hai.
+Sawal: Badminton ki shuttlecock me aam taur par kitne pankh hote hain?
+Jawab: Badminton ki shuttlecock me aam taur par 16 pankh hote hain.
+Sawal: Badminton match jeetne ke liye ek game me kitne ank chahiye?
+Jawab: Badminton ka ek game aam taur par 21 ank par jeeta jata hai.
+Sawal: PV Sindhu ne Olympic me kaun se padak jeete hain?
+Jawab: PV Sindhu ne 2016 me chaandi aur 2020 Olympic me kaansya padak jeeta.
+Sawal: Saina Nehwal ne Olympic padak kis saal jeeta tha?
+Jawab: Saina Nehwal ne 2012 Olympic me badminton me kaansya padak jeeta tha.
+Sawal: Wimbledon tennis kis satah par khela jata hai?
+Jawab: Wimbledon tennis ghaas ke court par khela jata hai.
+Sawal: French Open tennis kis satah par hota hai?
+Jawab: French Open mitti yani clay court par khela jata hai.
+Sawal: Tennis me Grand Slam me kitne bade tournament hote hain?
+Jawab: Tennis ke Grand Slam me chaar bade tournament hote hain.
+Sawal: Tennis me ace kise kehte hain?
+Jawab: Aisi serve jise pratidwandi chhoo bhi na paye use ace kehte hain.
+Sawal: Tennis me deuce kab hota hai?
+Jawab: Jab dono khiladiyon ke ank 40-40 barabar ho jayein to deuce hota hai.
+Sawal: Table tennis ka ek game kitne ank ka hota hai?
+Jawab: Table tennis ka ek game aam taur par 11 ank ka hota hai.
+Sawal: Volleyball team me maidan par kitne khiladi hote hain?
+Jawab: Volleyball me ek team ke chhah khiladi maidan par hote hain.
+Sawal: Basketball me hoop zameen se kitna uncha hota hai?
+Jawab: Basketball ka hoop zameen se 10 feet uncha hota hai.
+Sawal: Basketball me teen ank wala shot kahan se lagta hai?
+Jawab: Teen ank wala shot three-point line ke peeche se lagane par milta hai.
+Sawal: Kabaddi me ek team ke kitne khiladi maidan par hote hain?
+Jawab: Kabaddi me ek team ke saat khiladi maidan par hote hain.
+Sawal: Kabaddi me raid karne wale ko kya karna hota hai?
+Jawab: Raider ko saans roke hue kabaddi bolte hue virodhi ko chhoona aur wapas aana hota hai.
+Sawal: Pro Kabaddi League ki shuruaat kis saal hui?
+Jawab: Pro Kabaddi League ki shuruaat 2014 me hui thi.
+Sawal: Kho-kho me peeche baithi team ke kitne khiladi hote hain?
+Jawab: Kho-kho me ek team ke nau khiladi maidan par hote hain.
+Sawal: Kushti ke do Olympic prakar kaun se hain?
+Jawab: Kushti ke do Olympic prakar freestyle aur Greco-Roman hain.
+Sawal: Mary Kom kis khel ki khiladi hain?
+Jawab: Mary Kom mukkebaazi yani boxing ki khiladi hain.
+Sawal: Marathon daud ki lambai kitni hoti hai?
+Jawab: Marathon daud 42.195 kilometre lambi hoti hai.
+Sawal: Usain Bolt ka 100 metre daud ka vishwa record kitna hai?
+Jawab: Usain Bolt ka 100 metre ka vishwa record 9.58 second hai.
+Sawal: Neeraj Chopra ne Olympic sone ka padak kis khel me jeeta?
+Jawab: Neeraj Chopra ne bhaala phenk yani javelin throw me Olympic sona jeeta.
+Sawal: Milkha Singh ko kis naam se jana jata hai?
+Jawab: Milkha Singh ko Flying Sikh ke naam se jana jata hai.
+Sawal: PT Usha kis khel se judi hain?
+Jawab: PT Usha daud yani athletics se judi hain.
+Sawal: Olympic ke paanch chhalle kya darshate hain?
+Jawab: Olympic ke paanch chhalle duniya ke paanch bade bhaagon ki ekta darshate hain.
+Sawal: Pehle aadhunik Olympic khel kahan hue the?
+Jawab: Pehle aadhunik Olympic khel 1896 me Athens me hue the.
+Sawal: Bharat ke pehle vyaktigat Olympic sone ke padak vijeta kaun hain?
+Jawab: Abhinav Bindra Bharat ke pehle vyaktigat Olympic sone ke padak vijeta hain.
+Sawal: Paralympic khel kin khiladiyon ke liye hote hain?
+Jawab: Paralympic khel divyaang khiladiyon ke liye hote hain.
+Sawal: Shatranj ke board me kul kitne khaane hote hain?
+Jawab: Shatranj ke board me 64 khaane hote hain.
+Sawal: Shatranj me har khiladi ke paas shuruaat me kitne mohre hote hain?
+Jawab: Shatranj me har khiladi ke paas shuruaat me 16 mohre hote hain.
+Sawal: Shatranj me checkmate kise kehte hain?
+Jawab: Jab raja par hamla ho aur bachne ka koi chaal na bache to checkmate hota hai.
+Sawal: Shatranj me castling ki chaal me kaun se mohre hilte hain?
+Jawab: Castling me raja aur rook ek saath khaas tareeke se hilte hain.
+Sawal: Viswanathan Anand kis khel ke vishwa champion rahe hain?
+Jawab: Viswanathan Anand shatranj ke vishwa champion rahe hain.
+Sawal: D Gukesh kis khel ke vishwa champion bane?
+Jawab: D Gukesh shatranj ke vishwa champion bane.
+Sawal: Carrom me laal goti ko kya kehte hain?
+Jawab: Carrom me laal goti ko queen kehte hain.
+Sawal: Snooker me kaali gend ke kitne ank milte hain?
+Jawab: Snooker me kaali gend ke saat ank milte hain.
+Sawal: Golf ke ek aam course me kitne hole hote hain?
+Jawab: Golf ke aam course me 18 hole hote hain.
+Sawal: Golf me birdie kise kehte hain?
+Jawab: Par se ek shot kam me hole poora karne ko birdie kehte hain.
+Sawal: Tairaaki ki chaar mukhya shailiyan kaun si hain?
+Jawab: Tairaaki ki chaar shailiyan freestyle, backstroke, breaststroke aur butterfly hain.
+Sawal: Olympic tairaaki pool ki lambai kitni hoti hai?
+Jawab: Olympic tairaaki pool 50 metre lamba hota hai.
+Sawal: Bhaarotolan me do mukhya uthaan kaun se hain?
+Jawab: Bhaarotolan me snatch aur clean and jerk do mukhya uthaan hain.
+Sawal: Mirabai Chanu ne Olympic chaandi kis khel me jeeti?
+Jawab: Mirabai Chanu ne bhaarotolan me Olympic chaandi ka padak jeeta.
+Sawal: Teerandaazi me nishaane ke beech wale hisse ka rang kya hota hai?
+Jawab: Teerandaazi ke nishaane ka beech wala hissa sunehra peela hota hai.
+Sawal: Formula One me gaadi chalane wale ko kya kehte hain?
+Jawab: Formula One me gaadi chalane wale ko driver kehte hain.
+Sawal: Asian Games kitne saal me hote hain?
+Jawab: Asian Games har chaar saal me hote hain.
+Sawal: Commonwealth Games me kaun se desh bhaag lete hain?
+Jawab: Commonwealth Games me Commonwealth samooh ke desh bhaag lete hain.
+Sawal: Ranji Trophy kis khel se judi hai?
+Jawab: Ranji Trophy Bharat ki gharelu cricket pratiyogita hai.
+Sawal: Santosh Trophy kis khel me di jati hai?
+Jawab: Santosh Trophy football me di jati hai.
+Sawal: Durand Cup kis khel ka purana tournament hai?
+Jawab: Durand Cup football ka purana tournament hai.
+Sawal: Davis Cup kis khel ki team pratiyogita hai?
+Jawab: Davis Cup purush tennis ki team pratiyogita hai.
+Sawal: Thomas Cup kis khel se juda hai?
+Jawab: Thomas Cup purush badminton ki team pratiyogita hai.
+Sawal: Uber Cup kis khel me hota hai?
+Jawab: Uber Cup mahila badminton ki team pratiyogita hai.
+Sawal: Lambi daud me paani peena kyun zaroori hai?
+Jawab: Lambi daud me paseene se paani nikalta hai, isliye paani peene se shareer me kami nahi hoti.
+Sawal: Khel me team bhaavna kyun zaroori hai?
+Jawab: Team bhaavna se khiladi ek doosre ki madad karte hain aur jeetna aasan hota hai.
+Sawal: Referee ka khel me kya kaam hota hai?
+Jawab: Referee niyam lagu karta hai aur khel ko sahi tareeke se chalata hai.
+Sawal: Khel me doping kyun mana hai?
+Jawab: Doping se khiladi ko galat fayda milta hai aur sehat ko bhi nuksaan ho sakta hai.
+Sawal: Cricket me powerplay kya hota hai?
+Jawab: Powerplay me maidan par rakshak khiladiyon ki jagah par khaas pabandi hoti hai.
+Sawal: Football me corner kick kab milti hai?
+Jawab: Jab rakshak team gend ko apni goal line ke peeche bhej de to hamlaawar team ko corner kick milti hai.
+Sawal: Football me throw-in kaise liya jata hai?
+Jawab: Throw-in dono haathon se sir ke peeche se gend phenk kar liya jata hai.
+Sawal: Hockey me green card ka matlab kya hai?
+Jawab: Hockey me green card chetaavni hai aur khiladi ko kuch minute bahar baithna pad sakta hai.
+Sawal: Badminton me net ko chhoona kyun foul hai?
+Jawab: Khel ke dauran shareer ya racket se net chhoona niyam ke khilaf hai.
+Sawal: Tennis me tie-break kab khela jata hai?
+Jawab: Set me ank 6-6 barabar hone par aksar tie-break khela jata hai.
+Sawal: Basketball me foul zyada karne par kya hota hai?
+Jawab: Basketball me nishchit foul ke baad khiladi ko khel se bahar hona padta hai.
+Sawal: Kabaddi me bonus ank kab milta hai?
+Jawab: Raider bonus line paar karke wapas aaye to bonus ank mil sakta hai.
+Sawal: Kushti me akhaade ki mitti kyun naram rakhi jati hai?
+Jawab: Naram mitti se girne par chot kam lagti hai aur pakad banana aasan hota hai.
+Sawal: Boxing me ghanti bajne ka matlab kya hai?
+Jawab: Boxing me ghanti round ke shuru ya khatm hone ka sanket hai.
+Sawal: Lambi kood me khiladi kahan girta hai?
+Jawab: Lambi kood me khiladi ret ke gaddhe me girta hai.
+Sawal: Unchi kood me khiladi kis cheez ke upar se koodta hai?
+Jawab: Unchi kood me khiladi ek unchi rakhi chhad ke upar se koodta hai.
+Sawal: Gola phenk me gole ko kaise phenka jata hai?
+Jawab: Gola phenk me bhaari gole ko gardan ke paas se dhakel kar phenka jata hai.
+Sawal: Relay daud me khiladi ek doosre ko kya dete hain?
+Jawab: Relay daud me khiladi ek doosre ko baton dete hain.
+Sawal: Chandragupta Maurya ne kis samrajya ki neev rakhi thi?
+Jawab: Chandragupta Maurya ne Maurya samrajya ki neev rakhi thi.
+Sawal: Photosynthesis me paudha kaun si gas bahar chhodta hai?
+Jawab: Photosynthesis me paudha oxygen gas bahar chhodta hai.
+Sawal: Cricket me LBW ka poora naam kya hai?
+Jawab: Cricket me LBW ka poora naam Leg Before Wicket hai.
+Sawal: Computer me cache memory kis kaam aati hai?
+Jawab: Cache memory tez istemal hone wala data CPU ke paas rakhti hai.
+Sawal: English me library shabd ka matlab kya hai?
+Jawab: Library ka matlab pustakalaya hai.
+Sawal: Aausat nikalne ka sootra kya hai?
+Jawab: Aausat barabar kul yog bhag kul sankhya hoti hai.
